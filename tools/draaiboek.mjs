@@ -99,6 +99,14 @@ function aanvraagAanvaard() {
 }
 // Vóór hoofdstuk 5: weer op Rapportage, zoals de veldapp het in de clip zette (hoofdstuk 2 plande het opnieuw).
 function naarRapportage() { demoSql(`update dossiers.dossiers set status = 'rapportage' where id = '${RL.dossier}';`); }
+// De portaalaanvraag van Scheldester open, met de knop Aanvaarden aangewezen (NIET geklikt: aanvaarden maakt een nieuw dossier, en het filmdossier
+// bestaat al). Geen terugval: staat het blok er niet (aanvraag al beslist, of geen recht), dan valt de scène.
+async function wijsAanvaardenAan(p) {
+  await p.goto(`${BASIS}/aanvragen/${RL.aanvraag}`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(700);
+  const aanvaarden = knop(p, 'aanvraag_aanvaarden').first();
+  if (!await aanvaarden.count()) throw new Error('de knop Aanvaarden staat niet op de aanvraag: is ze nog Ingediend (filmstand)?');
+  await beweegNaar(p, aanvaarden);
+}
 
 // De schermtaal uit de cultuurcookie (c=fr-BE|uic=fr-BE). Die is HttpOnly, maar de browsercontext geeft ze wel. Geen terugval: een onbekende waarde
 // laat de scène vallen in plaats van stil de Nederlandse kaart te tonen.
@@ -1320,7 +1328,9 @@ export const FILMS = [
         } },
       { naam: 'voorgevuld', kop: { nl: 'De opdracht komt binnen', fr: 'La mission arrive', en: 'An instruction comes in' },
         // Het formulier met een ✦ bij elk veld dat de AI invulde. NIET bewaren: het dossier van de film bestaat al (met het veldwerk uit de clip).
-        // Hoofdstuk 2 laadt de planning met een nieuwe pagina; de vraag over onbewaard werk komt dan niet.
+        // Dan terug naar de aanvraag, en de knop Aanvaarden AANWIJZEN, niet klikken (content-hub, 09/12/2026: de stem zegt "U aanvaardt", dus het
+        // blok Aanvaarden of weigeren moet in beeld; aanvaarden zelf doet de filmstand bij hoofdstuk 2, want het filmdossier bestaat al).
+        // p.goto laadt een nieuwe pagina: de vraag over onbewaard werk komt dan niet.
         doe: async (p) => {
           await p.locator('[data-uitdoc="gelezen"], [data-uitdoc-fout]').first().waitFor({ timeout: 120000 });
           if (await p.locator('[data-uitdoc-fout]').count()) throw new Error(`Document lezen faalde: ${await p.locator('[data-uitdoc-fout]').innerText()}`);
@@ -1328,11 +1338,11 @@ export const FILMS = [
           await beweegNaar(p, p.locator('.qm-gelezen').first());
           await p.waitForTimeout(700);
           await beweegNaar(p, p.locator('.qm-gelezen').nth(2));
-          await p.waitForTimeout(500);
-          await beweegNaar(p, p.getByRole('button', { name: BEWAREN }).first());
+          await p.waitForTimeout(900);
+          await wijsAanvaardenAan(p);
         },
-        // De samenvatting van het lezen ("Gelezen uit …: n veld(en) ingevuld"), met de naam van de opdrachtbrief erin: bestaat pas na het lezen.
-        merk: /Letter of instruction ZEEKLAVER\.pdf/,
+        // De kop van het blok Aanvaarden of weigeren: staat enkel op een aanvraag die nog niet beslist is (de filmstand zet ze op Ingediend).
+        merk: Q('aanvraag_aanvaarden_kop'),
         rondleiding: {
           nl: 'U aanvaardt, en het dossier staat klaar.',
           fr: 'Vous acceptez, et le dossier est prêt.',
@@ -1565,12 +1575,13 @@ export const FILMS = [
           await naarTab(p, 'tijd_kosten');
           await beweegNaar(p, p.getByRole('row').filter({ hasText: 'Demo Surveyor' }).first());
         },
-        // De prestatie van de klok in de veldapp: de rij van de proefsurveyor, met zijn uren. Enkel na de clip.
+        // De prestatie die de surveyor in de veldapp ingaf (Tijd ingeven, 1:00; geen klok: die geeft tijdens een opname enkele minuten): de rij van de
+        // proefsurveyor, met zijn uren. Enkel na de clip. De zin is van content-hub (09/12/2026, i.p.v. "met de klok in de app").
         merk: /Demo Surveyor[\s\S]{0,200}\d+[.,]\d\d/,
         rondleiding: {
-          nl: 'De tijd die de surveyor met de klok in de app bijhield, staat al bij het dossier.',
-          fr: 'Le temps que l\'expert a chronométré dans l\'application figure déjà dans le dossier.',
-          en: 'The time the surveyor tracked with the timer in the app is already on the file.',
+          nl: 'De tijd die de surveyor in de app registreerde, staat al bij het dossier.',
+          fr: 'Le temps que l\'expert a saisi dans l\'application figure déjà dans le dossier.',
+          en: 'The time the surveyor logged in the app is already on the file.',
         } },
       { naam: 'factuur', kop: { nl: 'De factuur', fr: 'La facture', en: 'The invoice' },
         doe: async (p) => {
@@ -1591,15 +1602,21 @@ export const FILMS = [
           fr: 'Proposer une facture en fait une facture, que vous envoyez via Peppol ou par e-mail.',
           en: 'Propose invoice turns it into an invoice, which you send via Peppol or by email.',
         } },
-      { naam: 'betalingen', kop: { nl: 'De factuur', fr: 'La facture', en: 'The invoice' },
+      // De lijst Facturen, NIET Betalingen (content-hub, 09/12/2026): Betalingen draagt bovenaan "Nog geen bankrekening gekoppeld … portaal van ADM One",
+      // en een verkoopfilm toont niet dat er niets gekoppeld is, en noemt ADM One niet. De lijst toont de status (Open, Betaald) en de kolom Openstaand.
+      // "Vervallen" staat er niet: elke factuur van de proefklant is in de ronde uitgegeven, met een vervaldag in de toekomst.
+      { naam: 'facturen', kop: { nl: 'De factuur', fr: 'La facture', en: 'The invoice' },
         doe: async (p) => {
-          await p.goto(`${BASIS}/betalingen`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(1200);
-          await beweegNaar(p, p.getByRole('row').filter({ hasText: /F-HQ-2026-\d{4}/ }).first());
-          await p.waitForTimeout(900);
-          await beweegNaar(p, p.getByRole('row').filter({ hasText: 'Bank transfer, full amount' }).first());
+          await p.goto(`${BASIS}/facturen`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(1200);
+          const rij = nummer => p.getByRole('row').filter({ hasText: nummer }).first();
+          await beweegNaar(p, rij('HQ-2026-0011').getByRole('gridcell').last());           // de factuur van de film (op haar dossier): Open
+          await p.waitForTimeout(800);
+          await beweegNaar(p, rij('F-HQ-2026-0002').getByRole('gridcell').last());          // volledig betaald
+          await p.waitForTimeout(800);
+          await beweegNaar(p, rij('F-ZB-2026-0001').getByRole('gridcell').filter({ hasText: /^\s*701[.,]01\s*$/ }).first());   // deels betaald
         },
-        // De betaling die proefklant-vullen.py zaait (op een factuur die vóór de ronde in de app werd uitgegeven): een gegeven, geen opschrift.
-        merk: /Bank transfer, full amount/,
+        // Het openstaande saldo van de deels betaalde factuur (de eerste schijf die proefklant-vullen.py zaait): een gegeven, geen opschrift.
+        merk: /F-ZB-2026-0001[\s\S]{0,300}701[.,]01/,
         rondleiding: {
           nl: 'En Quaymark houdt bij wat betaald is en wat nog openstaat.',
           fr: 'Et Quaymark suit ce qui est payé et ce qui reste dû.',
