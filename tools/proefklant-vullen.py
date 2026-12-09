@@ -125,8 +125,36 @@ sql.append(f'delete from dossiers.aanvragen where id = {lit(FILM_AANVRAAG)};')
 if film_dossiers:
     sql.append(f'delete from dossiers.dossiers where id in ({fl});')
 
+# ── De rondleidingsfilm (09/12/2026): het dossier van de ZEEKLAVER (dossier 18) krijgt zijn veldwerk ECHT, uit de veldapp in de simulator (de clip
+# van hoofdstuk 3 en 4), en dus met ids die dit script niet kent. Daarom zoals hierboven: elke tabel met een dossier_id, en het journaal. Een
+# uitgegeven factuur blijft (die is vast): staat er een, dan stoppen we, want dan liep er een filmronde zonder terugzetten (zie draaiboek.mjs, film
+# quaymark). De portaalaanvraag van dezelfde survey en haar bijlage (de opdrachtbrief) gaan mee weg. ──
+RL = vid('dossier/18')
+RL_AANVRAAG = vid('aanvraag/rl')
+uitgegeven = q(f"select string_agg(coalesce(nummer, '?'), ', ') from financieel.facturen where dossier_id = {lit(RL)} and status <> 'klad'")
+if uitgegeven:
+    raise SystemExit(f'⛔ Het dossier van de rondleiding heeft een uitgegeven factuur ({uitgegeven}): zet eerst de basisdump van de filmronde terug '
+                     '(draaiboek.mjs, film quaymark). Gestopt; niets geschreven.')
+for t in q("select table_schema || '.' || table_name from information_schema.columns where column_name = 'dossier_id' "
+           "and table_schema not in ('pg_catalog', 'information_schema', 'financieel') and table_name not in ('aanvragen', 'dossiers') "
+           "and table_name in (select table_name from information_schema.tables where table_type = 'BASE TABLE')").splitlines():
+    sql.append(f'delete from {t} where dossier_id = {lit(RL)};')
+sql.append(f"delete from financieel.prestaties where dossier_id = {lit(RL)} and {VAST};")
+sql.append(f"delete from financieel.kosten where dossier_id = {lit(RL)} and {VAST};")
+sql.append(f"delete from financieel.facturen where dossier_id = {lit(RL)} and status = 'klad';")
+for t in q("select c.table_schema || '.' || c.table_name from information_schema.columns c join information_schema.columns d "
+           "on d.table_schema = c.table_schema and d.table_name = c.table_name and d.column_name = 'owner_type' "
+           "where c.column_name = 'owner_id'").splitlines():
+    sql.append(f"delete from {t} where (owner_type = 'dossier' and owner_id::text = {lit(RL)}) or (owner_type = 'aanvraag' and owner_id::text = {lit(RL_AANVRAAG)});")
+for t in q("select c.table_schema || '.' || c.table_name from information_schema.columns c join information_schema.columns d "
+           "on d.table_schema = c.table_schema and d.table_name = c.table_name and d.column_name = 'entity_type' "
+           "where c.column_name = 'entity_id' and c.table_schema = 'journaal'").splitlines():
+    sql.append(f"delete from {t} where entity_type = 'dossier' and entity_id::text = {lit(RL)};")
+sql.append(f'delete from dossiers.aanvraag_lezingen where aanvraag_id = {lit(RL_AANVRAAG)};')
+sql.append(f'delete from dossiers.aanvragen where id = {lit(RL_AANVRAAG)};')
+
 # Eerst opruimen wat dit script vroeger maakte (kinderen eerst). De ids zijn vast, dus dit raakt niets anders.
-eigen_dossiers = [vid(f'dossier/{i}') for i in range(3, 18)] + [vid('dossier/zb1')]
+eigen_dossiers = [vid(f'dossier/{i}') for i in range(3, 19)] + [vid('dossier/zb1')]
 lijst = ', '.join(lit(i) for i in eigen_dossiers)
 for t in ['dossiers.handtekeningen', 'dossiers.notitie_plaatsingen', 'dossiers.spraaknotities', 'dossiers.gezamenlijke_antwoorden', 'dossiers.gezamenlijke_verzoeken', 'dossiers.gezamenlijke_vastleggingen', 'dossiers.gezamenlijke_surveys',
           'dossiers.vergelijking_oordelen', 'dossiers.bewijs_annotaties', 'dossiers.boorddocumenten', 'dossiers.scan_codes', 'dossiers.bericht_lezingen', 'dossiers.bericht_bijlagen', 'dossiers.berichten', 'dossiers.bewijs_zichtbaarheid', 'dossiers.bewijsstukken', 'dossiers.checklist_antwoorden',
@@ -141,8 +169,8 @@ sql.append(f'delete from dossiers.verwijderregister where dossier_id in ({lijst}
 eigen_relaties = ', '.join(lit(vid(f'relatie/{k}')) for k in range(1, 12))
 sql.append(f'delete from relaties.contactpersonen where relatie_id in ({eigen_relaties});')
 sql.append(f'delete from relaties.relaties where id in ({eigen_relaties});')
-sql.append(f"delete from berekeningen.ijkbrieven where schip_id in ({', '.join(lit(vid(f'schip/{k}')) for k in range(1, 8))});")   # D9
-sql.append(f"delete from dossiers.schepen where id in ({', '.join(lit(vid(f'schip/{k}')) for k in range(1, 8))});")
+sql.append(f"delete from berekeningen.ijkbrieven where schip_id in ({', '.join(lit(vid(f'schip/{k}')) for k in range(1, 9))});")   # D9
+sql.append(f"delete from dossiers.schepen where id in ({', '.join(lit(vid(f'schip/{k}')) for k in range(1, 9))});")
 sql.append(f"delete from rapporten.standaardteksten where id in ({', '.join(lit(vid(f'standaardtekst/{k}')) for k in range(1, 4))});")
 sql.append(f"delete from rapporten.woordenlijst where id in ({', '.join(lit(vid(f'woordterm/{k}')) for k in range(1, 4))});")
 
@@ -200,6 +228,8 @@ SCHEPEN = [
     (5, 'zeevaart', 'DUINROOS', '1112135', None, 'PT', 'Product tanker', 2018, 29700, 49900, 'ABS', None, 12),
     (6, 'binnenvaart', 'JOHANNA-W', None, '06099991', 'BE', 'Motorvrachtschip', 2004, None, 3200, None, 2, None),
     (7, 'zeevaart', 'NOORDKAAI PIONEER', '1001178', None, 'MT', 'General cargo', 2016, 9800, 12650, 'BV', 3, None),
+    # De rondleidingsfilm (09/12/2026): het bulkschip van de on-hire survey. Dezelfde gegevens als in de opdrachtbrief (demodocumenten/opdrachtbrief.mjs).
+    (8, 'zeevaart', 'ZEEKLAVER', '1090806', None, 'MT', 'Bulk carrier', 2014, 33100, 58200, 'BV', 5, None),
 ]
 SCHIP = {}
 for k, soort, naam, imo, eni, vlag, typ, bj, gt, dwt, klasse, ruimen, tanks in SCHEPEN:
@@ -247,6 +277,11 @@ DOSSIERS = [
     ('16', HQ, 'HQ-2026-0009', 'draft', 'pioneer', 'peeters', 'BEANR', 'Kaai 1333', 'nieuw', 1,
      {'lading': 'Steel coils', 'soort_meting': 'initieel', 'densiteit': '1.015'}, 'Draft survey before loading'),
     ('17', HQ, 'HQ-2026-0010', 'condition', 1, 1, None, None, 'nieuw', 0, {'doel': 'P&I', 'weer': None}, 'Condition survey for P&I entry'),
+    # De rondleidingsfilm (09/12/2026): de on-hire conditiesurvey op de ZEEKLAVER voor Scheldester Chartering, vandaag om 08:00 bij de proefsurveyor.
+    # Zo staat hij in de veldapp onder Vandaag voor de clip. Het veldwerk komt ECHT uit die clip (opgeruimd bovenaan); de film zet het dossier
+    # daarna zelf terug op Nieuw zonder tijdstip, om het in hoofdstuk 2 in te plannen (draaiboek.mjs, film quaymark).
+    ('18', HQ, 'HQ-2026-0011', 'condition', 8, 8, 'BEANR', 'Kaai 1333', 'gepland', 0, {'doel': 'charter', 'weer': None},
+     'On-hire condition survey on delivery into time charter'),
 ]
 # D9 (15/11/2026): een meting op ijkschalen op het binnenschip JOHANNA-W. Enkel als het bureau de binnenvaarttypes heeft (de knop in Instellingen,
 # Soorten survey): de catalogus van de app is de enige bron van die soorten, dit script maakt ze niet zelf.
@@ -299,6 +334,8 @@ for k, vest, nr, soort, schip, opdr, haven, terminal, status, dagen, velden, oms
 sql.append(f"update dossiers.dossiers set gepland_op = null where id in ({lit(DOS['15'])}, {lit(DOS['17'])});")
 sql.append(f"update dossiers.dossiers set surveyor_id = null where id = {lit(DOS['17'])};")
 sql.append(f"update dossiers.dossiers set gepland_op = {lit(om(1, 8))} where id = {lit(DOS['16'])};")
+# 18: vandaag 08:00, met de referentie uit de opdrachtbrief.
+sql.append(f"update dossiers.dossiers set gepland_op = {lit(om(0, 8))}, referentie_opdrachtgever = 'TC-207' where id = {lit(DOS['18'])};")
 
 # Partijen bij het hoofddossier en de off-hire.
 for k, rel, rol, ref in [('3', 1, 'reder', 'KM-OPS-2211'), ('3', 4, 'terminal', None), ('3', 3, 'pi_club', 'HK/26/0912'), ('3', 6, 'tegenexpert', None),
@@ -478,7 +515,9 @@ KLAD = vid('factuur/klad-1')
 REGELS = [dict(omschrijving='Fixed fee: Bunker survey', aantal=1, eenheid='C62', eenheidsprijs=450.00, btwCategorie='S', btwProcent=21),
           dict(omschrijving='Travel: Mileage Antwerp port, 26 km', aantal=1, eenheid='C62', eenheidsprijs=38.50, btwCategorie='S', btwProcent=21)]
 sql.append(f"delete from financieel.facturen where id = {lit(KLAD)} and status = 'klad';")
-sql.append(rij('financieel.facturen', dict(id=KLAD, soort='factuur', status='klad', nummer=None, vestiging_id=HQ, dossier_id=vid('dossier/9'),
+# Is het klad intussen in de app uitgegeven (zoals vóór een filmronde, 09/12/2026), dan ligt het vast en blijft het: tot dan faalde een tweede run hier
+# op de sleutel ("duplicate key pk_facturen"), en kon het script de betalingen op die factuur nooit zaaien.
+sql.append(rij_tenzij_vast('financieel.facturen', dict(id=KLAD, soort='factuur', status='klad', nummer=None, vestiging_id=HQ, dossier_id=vid('dossier/9'),
            klant_id=SCHELDEMOND, datum=VANDAAG, vervaldatum=None, taal='en', munt='EUR', referentie='SB-2026-118', opmerking=None,
            gecorrigeerde_factuur_id=None, forfait=True, regels=REGELS, totaal_excl=488.50, btw=102.59, totaal_incl=591.09, mededeling=None, verkoper=None, koper=None,
            iban=None, bic=None, pdf_storage_key=None, pdf_sha256=None, pdf_grootte=None, momentopname=None, momentopname_sha256=None,
@@ -963,6 +1002,42 @@ METING_TOESTELLEN = [  # (k, moment, dossier, toestel, geldende kalibratie, dag 
 for k, moment, dossier, t, kal, dag in METING_TOESTELLEN:
     sql.append(rij('berekeningen.meting_toestellen', dict(id=vid(f'metingtoestel/{k}'), dossier_id=dossier, moment=moment, toestel_id=vid(f'toestel/{t}'),
                dag=dag.isoformat(), kopie=toestelkopie(t, kal, dag), gewijzigd_op=om(-1, 10, k), gewijzigd_door=SURVEYOR_NAAM, created_at=om(-1, 10, k))))
+
+# ── De rondleidingsfilm (09/12/2026, content-hub/merken/quaymark/rondleiding-film.md): wat dossier 18 (de ZEEKLAVER) nodig heeft buiten het veldwerk.
+#    1. De opdrachtbrief (verzonnen PDF, demodocumenten/opdrachtbrief.mjs) met de datum van vandaag: als bijlage bij de portaalaanvraag, en als bestand
+#       voor "Document lezen" in tools/.films-uit/rondleiding/ (niet in git).
+#    2. Een portaalaanvraag van Scheldester voor dezelfde survey, nog te beslissen: hoofdstuk 1 opent ze, hoofdstuk 8 telt ze bij "Aanvragen te beslissen".
+#    3. Een inleiding met een FOUT IMO-nummer (1090807 in plaats van 1090806): de controle van het rapport vindt precies wat de stem zegt.
+#    4. Een kost op Doorrekenen; de prestatie komt van de klok in de veldapp. ──
+BRIEF_NAAM = 'Letter of instruction ZEEKLAVER.pdf'
+BRIEF_MAP = pathlib.Path(__file__).resolve().parent / '.films-uit' / 'rondleiding'
+BRIEF_MAP.mkdir(parents=True, exist_ok=True)
+r = subprocess.run(['node', str(pathlib.Path(__file__).resolve().parent / 'demodocumenten' / 'opdrachtbrief.mjs'), str(BRIEF_MAP / BRIEF_NAAM),
+                    VANDAAG.isoformat()], capture_output=True, text=True)
+if r.returncode:
+    raise SystemExit(f'⛔ De opdrachtbrief kon niet gemaakt worden: {r.stderr.strip()}. Gestopt; niets geschreven.')
+brief = (BRIEF_MAP / BRIEF_NAAM).read_bytes()
+BRIEF_BIJLAGE = vid('bijlage/aanvraag/rl')
+brief_sleutel = f"bureau-{TENANT_N}/bijlagen/{BRIEF_BIJLAGE.replace('-', '')}_{BRIEF_NAAM}"
+_, brief_grootte = bestand(brief_sleutel, brief)
+sql.append(rij('dossiers.aanvragen', dict(
+    id=RL_AANVRAAG, relatie_id=REL[8], ingediend_door_id=None, ingediend_door_naam='Eva de Vries', ingediend_door_email='eva@scheldester.example',
+    ingediend_op=om(-2, 10, 40), survey_type_id=SOORT['condition'], schip_naam='ZEEKLAVER', schip_imo='1090806', schip_eni=None,
+    haven_locode='BEANR', terminal='Kaai 1333', gewenst_op=om(0, 8), referentie='TC-207',
+    omschrijving='On-hire condition survey on delivery into time charter: holds, hatch covers, deck and bunkers on board. Letter of instruction attached.',
+    status='ingediend', beslist_op=None, beslist_door=None, reden=None, dossier_id=None, bron='portaal', formulier=None, indiener_bedrijf=None,
+    indiener_telefoon=None, lead_id=None, taal='en', voorstel_relatie_id=None)))
+sql.append(rij('journaal.adm_attachments', dict(id=BRIEF_BIJLAGE, owner_type='aanvraag', owner_id=RL_AANVRAAG, owner_ref=None, file_name=BRIEF_NAAM,
+           content_type='application/pdf', size_bytes=brief_grootte, storage_key=brief_sleutel, description=None, category=None, folder_id=None,
+           visible_to_customer=False, legacy_source=None, legacy_id=None, archived_on_utc=None, created_at_utc=om(-2, 10, 40), created_by_user_id=None,
+           created_by_name='Eva de Vries')))
+sql.append(rij('rapporten.rubriek_teksten', dict(id=vid('rubriek/18/inleiding'), dossier_id=DOS['18'], sleutel='inleiding', taal='en',
+           html='<p>At the request of <strong>Scheldester Chartering BV</strong>, as time charterers, the undersigned surveyor attended on board the '
+                'm.v. ZEEKLAVER (IMO 1090807) at Antwerp, Kaai 1333, to ascertain her condition on delivery into time charter.</p>',
+           gewijzigd_op=om(0, 7, 30), gewijzigd_door=SURVEYOR_NAAM)))
+sql.append(rij('financieel.kosten', dict(id=vid('kost/rl'), dossier_id=DOS['18'], datum=VANDAAG, soort='reis',
+           omschrijving='Mileage office to Antwerp, Kaai 1333 and return, 28 km', bedrag=11.76, doorrekenen=True, bijlage_id=None, factuur_id=None,
+           created_at=om(0, 7, 30))))
 
 # ── De nummerteller: het volgende dossier dat de app maakt, mag niet botsen met deze nummers. ──
 for vest, laatste in [(HQ, 8 if 'ijkmeting' in SOORT else 7), (ZB, 3)]:

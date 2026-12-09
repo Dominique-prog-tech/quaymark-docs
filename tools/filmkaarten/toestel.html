@@ -1,0 +1,53 @@
+<!doctype html>
+<!--
+  Een clip van de veldapp in een telefoonkader, voor de rondleidingsfilm (draaiboek.mjs, film `quaymark`, hoofdstukken 3 en 4). 09/12/2026.
+    ?clip=../.films-uit/rondleiding/clips/nl-1.webm      het pad t.o.v. deze map
+  Waarom zo: de veldapp is Flutter en de filmmotor neemt één browserpagina op. De clip komt uit de iOS-simulator (`xcrun simctl io <toestel>
+  recordVideo`), per taal en per scène geknipt op de duur van de zin (ffmpeg), en speelt hier af terwijl de stem spreekt: de stem begint pas
+  als de handeling (deze pagina laden) klaar is, dus de clip loopt tijdens de zin. Eindigt ze vroeger, dan blijft het laatste beeld staan.
+  ⚠️ WebM (VP9), geen mp4: de Chromium van Playwright speelt geen H.264.
+  ⚠️ Eerste keer in de vloot dat een film een app-clip toont: wil een andere app het ook, dan hoort deze pagina in adm-appkit/tools/filmgenerator.
+-->
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Quaymark</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; }
+  body {
+    background: radial-gradient(1100px 760px at 50% 45%, #ffffff 0%, #f0f9ff 62%, #e0f2fe 100%);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .toestel {
+    height: 1010px; padding: 16px; border-radius: 70px; background: #11161c;
+    box-shadow: 0 30px 80px rgba(7, 89, 133, .28), inset 0 0 0 2px #2a323c;
+  }
+  video { display: block; height: 978px; border-radius: 56px; background: #000; }
+  .fout { font: 32px -apple-system, Helvetica, sans-serif; color: #b00020; }
+  /* Het merkteken voor de filmmotor (die wacht op TEKST in de pagina): pas gezet als de clip echt speelt, buiten beeld. */
+  .merk { position: absolute; left: -9999px; }
+</style>
+</head>
+<body>
+  <div class="toestel"><video muted playsinline preload="auto"></video></div>
+  <span class="merk"></span>
+<script>
+  const q = new URLSearchParams(location.search);
+  const clip = q.get('clip');
+  const v = document.querySelector('video');
+  // Geen terugval: geen of een onleesbare clip geeft de reden in beeld, en het draaiboek wacht dan vergeefs op data-klaar (de scène valt).
+  const fout = t => { document.body.innerHTML = `<div class="fout">FOUT: ${t}</div>`; };
+  if (!clip) fout('geen clip opgegeven');
+  else {
+    v.addEventListener('error', () => fout(`clip onleesbaar: ${clip}`));
+    v.addEventListener('playing', () => {
+      document.querySelector('.merk').textContent = `clip speelt: ${clip.split('/').pop()}`;
+      document.body.dataset.klaar = 'ja';
+    }, { once: true });
+    v.src = clip;
+    v.play().catch(e => fout(`clip speelt niet: ${e.message}`));
+  }
+</script>
+</body>
+</html>

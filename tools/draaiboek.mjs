@@ -6,6 +6,8 @@
 // ⚠️ De eerste scène van een film navigeert zelf: `await p.goto(`${BASIS}/…`)`.
 // ⚠️ Knoppen en tabbladen zoek je met QX('sleutel') uit qtekst.mjs: dan vindt de film ze in elke taal. NIET met een vrije tekst: het
 //    Duitse woord voor rapport is "Bericht", en dat vindt in het Nederlands het tabblad Berichten.
+import { execFileSync } from 'node:child_process';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { BASIS } from './app.mjs';
 import { Q, QX } from './qtekst.mjs';
 import { beweegNaar, klik, tabblad } from '/Users/dominique/projects/adm-appkit/tools/schermmachinerie/browser.mjs';
@@ -62,6 +64,90 @@ const SCHIL = {
 };
 const menu = (p, adres) => p.locator(`nav a[href="${adres}"]`).first();
 const sluitPaneel = async (p) => { await klik(p, p.locator('button.prefs-close:visible').first()); await p.waitForTimeout(T(800)); };
+
+// ── Hulp voor de rondleiding (film `quaymark`, 09/12/2026) ─────────────────────────────────────────────────────────────────────────────────────
+// De vaste id's van het filmdossier en zijn portaalaanvraag: uuid5 van 'qm-demo/dossier/18' en 'qm-demo/aanvraag/rl' (proefklant-vullen.py, vid()).
+const RL = { dossier: '5d64edeb-0c52-589f-8cb2-7fc2b5ec11b8', aanvraag: '66af3e9b-8c86-5a6c-ab4a-ee90fb789ca6' };
+const RL_MAP = new URL('./.films-uit/rondleiding/', import.meta.url).pathname;     // niet in git: opdrachtbrief, clips, voorbeeld
+const KAARTEN = new URL('./filmkaarten/', import.meta.url).pathname;
+// De link op de slotkaart: het gesprek van twintig minuten. Vaste adressen op quaymark.eu die doorverwijzen naar de contactpagina van die taal,
+// beslist met content-hub op 09/12/2026 (rondleiding-film.md, "De vaste adressen"). Zonder https:// en zonder slash: leesbaar en over te tikken.
+// ⚠️ Ze staan pas live als content-hub de doorverwijzing op de site zet (tak feat/rondleiding van quaymark-website), en dat moet vóór de film uitgaat.
+const RONDLEIDING_LINK = { nl: 'www.quaymark.eu/gesprek', fr: 'www.quaymark.eu/fr/entretien', en: 'www.quaymark.eu/en/call' };
+
+// SQL in de databank van de proefklant (container quaymark-db). Enkel voor de filmstand van de rondleiding: de film vertelt een volgorde (plannen,
+// dan aan boord, dan het rapport) die het veldwerk uit de clip al voorbij is. ON_ERROR_STOP: een fout stopt de scène, in plaats van stil verder te filmen.
+function demoSql(sql) {
+  return execFileSync('docker', ['exec', '-i', 'quaymark-db', 'psql', '-U', 'postgres', '-d', 'tenant_quaymark_qm_demo', '-v', 'ON_ERROR_STOP=1', '-At', '-c', sql],
+    { encoding: 'utf8' }).trim();
+}
+// De stand bij het begin van de film. Het dossier heeft zijn veldwerk al (de clip, die het ook naar Rapportage zette), maar het verhaal plant het pas
+// in hoofdstuk 2: terug naar Nieuw, zonder uur (met de surveyor: dan staat het onder Te plannen). De portaalaanvraag weer Ingediend, want hoofdstuk 1
+// opent ze. ⚠️ Geen terugval: zonder vaststellingen is de clip niet gemaakt, en dan tonen de hoofdstukken 5 tot 7 een leeg dossier.
+function filmstand() {
+  const veldwerk = Number(demoSql(`select count(*) from dossiers.vaststellingen where dossier_id = '${RL.dossier}'`));
+  if (!veldwerk && process.env.FILM_PROEF !== '1')
+    throw new Error('HQ-2026-0011 heeft geen vaststellingen: eerst de veldappclip opnemen (die legt het veldwerk vast); FILM_PROEF=1 voor een proef');
+  demoSql(`update dossiers.dossiers set status = 'nieuw', gepland_op = null, gepland_tot = null where id = '${RL.dossier}';
+           update dossiers.aanvragen set status = 'ingediend', beslist_op = null, beslist_door = null, dossier_id = null where id = '${RL.aanvraag}';`);
+}
+// Na hoofdstuk 1: de aanvraag aanvaard, met het filmdossier als haar dossier. Dan geldt het dossier als bevestigd (een portaalaanvraag, beslissing 4
+// van 23/11/2026), vraagt het uitgeven geen verantwoording, en staat de ZEEKLAVER in hoofdstuk 8 niet meer bij de aanvragen te beslissen.
+function aanvraagAanvaard() {
+  demoSql(`update dossiers.aanvragen set status = 'aanvaard', beslist_op = now(), beslist_door = 'Demo Surveyor', dossier_id = '${RL.dossier}'
+           where id = '${RL.aanvraag}';`);
+}
+// Vóór hoofdstuk 5: weer op Rapportage, zoals de veldapp het in de clip zette (hoofdstuk 2 plande het opnieuw).
+function naarRapportage() { demoSql(`update dossiers.dossiers set status = 'rapportage' where id = '${RL.dossier}';`); }
+
+// De schermtaal uit de cultuurcookie (c=fr-BE|uic=fr-BE). Die is HttpOnly, maar de browsercontext geeft ze wel. Geen terugval: een onbekende waarde
+// laat de scène vallen in plaats van stil de Nederlandse kaart te tonen.
+async function taalUitCookie(p) {
+  const k = (await p.context().cookies()).find(c => c.name === '.AspNetCore.Culture');
+  const taal = decodeURIComponent(k?.value ?? '').match(/c=(nl|fr|en)-BE/)?.[1];
+  if (!taal) throw new Error(`taal van de opname onbekend (cultuurcookie: "${k?.value ?? ''}")`);
+  return taal;
+}
+async function toonKaart(p, soort) {
+  const taal = await taalUitCookie(p);
+  await p.goto(`file://${KAARTEN}kaart.html?soort=${soort}&taal=${taal}&link=${encodeURIComponent(RONDLEIDING_LINK[taal])}`);
+  await p.locator('.kaart[data-klaar="ja"]').waitFor({ timeout: 5000 });
+  await p.mouse.move(1900, 1060);                          // de cursor uit het midden van de kaart
+  await p.waitForTimeout(900);                             // de kaart schuift in (0,9 s)
+}
+// Een clip van de veldapp in het telefoonkader. Geen terugval naar een andere taal of een oude clip: ontbreekt ze, dan valt de scène.
+async function toonClip(p, naam) {
+  const taal = await taalUitCookie(p);
+  let clip = `${RL_MAP}clips/${taal}-${naam}.webm`;
+  if (!existsSync(clip)) {
+    if (process.env.FILM_PROEF !== '1') throw new Error(`clip ontbreekt: ${clip} (eerst de veldapp opnemen in de simulator); FILM_PROEF=1 voor een proefbeeld`);
+    clip = `${RL_MAP}clips/proef.webm`;
+    if (!existsSync(clip)) execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'lavfi', '-i', 'testsrc=size=590x1280:rate=30:duration=6',
+      '-c:v', 'libvpx-vp9', '-b:v', '1M', clip]);
+  }
+  await p.goto(`file://${KAARTEN}toestel.html?clip=${encodeURIComponent(clip)}`);
+  await p.locator('body[data-klaar="ja"]').waitFor({ timeout: 8000 });
+  await p.mouse.move(1900, 1060);
+}
+// Het voorbeeld van het rapport zoals de app het NU maakt (met de aanmelding van de opname), eerste blad als beeld. De motor toont geen PDF.
+async function toonVoorbeeld(p) {
+  const taal = await taalUitCookie(p);
+  // De koekjes zelf meegeven: het aanmeldkoekje is Secure, en het verzoekkanaal van Playwright stuurt een Secure-koekje niet over http://127.0.0.1
+  // (de browser wel). Zonder deze kop kwam de aanmeldpagina terug (200 text/html, gemeten 09/12/2026). ctx.cookies(BASIS) filtert het om dezelfde
+  // reden weg: daarom op domein.
+  const host = new URL(BASIS).hostname;
+  const koekjes = (await p.context().cookies()).filter(k => k.domain === host).map(k => `${k.name}=${k.value}`).join('; ');
+  const antwoord = await p.request.get(`${BASIS}/quaymark/rapport/${RL.dossier}/voorbeeld.pdf`, { headers: { cookie: koekjes } });
+  if (!antwoord.ok() || !(antwoord.headers()['content-type'] ?? '').includes('pdf'))
+    throw new Error(`het voorbeeld kwam niet als PDF (${antwoord.status()} ${antwoord.headers()['content-type'] ?? ''})`);
+  mkdirSync(RL_MAP, { recursive: true });
+  const pdf = `${RL_MAP}voorbeeld-${taal}.pdf`;
+  writeFileSync(pdf, await antwoord.body());
+  execFileSync('pdftoppm', ['-png', '-r', '130', '-f', '1', '-l', '1', '-singlefile', pdf, `${RL_MAP}voorbeeld-${taal}`]);
+  await p.goto(`file://${KAARTEN}document.html?beeld=${encodeURIComponent(`${RL_MAP}voorbeeld-${taal}.png`)}`);
+  await p.locator('body[data-klaar="ja"]').waitFor({ timeout: 8000 });
+  await p.mouse.move(1900, 1060);
+}
 
 // ── EEN RONDE MET FILMS DIE SCHRIJVEN (26/11/2026: rapport-uitgeven, bewijspakket, factureren, draft-survey). Een uitgegeven factuur of document
 // is in de app niet te wissen, en proefklant-vullen.py kent ze niet. Werkwijze die op 26/11 voor vijf films in vier talen werkte:
@@ -1135,6 +1221,415 @@ export const FILMS = [
         fr: 'Le draft survey report prévoit la signature du capitaine. Émettre le fige avec son empreinte, parmi les lettres et certificats du dossier et dans le dossier de preuves.',
         en: 'The draft survey report has room for the master’s signature. Issuing fixes it with its fingerprint, with the letters and certificates of the file and in the evidence package.',
         de: 'Der Draft Survey Report hat Platz für die Unterschrift des Kapitäns. Herausgeben legt ihn mit seinem Fingerabdruck fest, bei den Schreiben und Bescheinigungen der Akte und im Beweispaket.' },
+    ],
+  }],
+
+  // ── DE RONDLEIDING (09/12/2026) ────────────────────────────────────────────────────────────────────────────────────────────────────
+  // Een derde soort film naast handleiding en website, naar het model van de CreditSoft-rondleiding (creditsoft-docs/tools/draaiboek.mjs): ± 3½ tot
+  // 4 min voor een prospect die al reageerde op een eerste contact, meegestuurd in een persoonlijk bericht. Scenario en beslissingen:
+  // content-hub/merken/quaymark/rondleiding-film.md, NL, FR en EN goedgekeurd door Dominique op 09/12/2026. ⚠️ DE ZINNEN STAAN ER LETTERLIJK; wijzig
+  // ze daar, niet hier. Een alinea is over meerdere scènes verdeeld, op een zinsgrens, omdat de stem pas begint als de handeling klaar is. Eén keer op
+  // een dubbele punt (hoofdstuk 3): de Engelse tekst maakt van de eerste twee zinnen één zin, en de dubbele punt is in de drie talen dezelfde grens.
+  //
+  // Eén survey van opdracht tot betaling: de on-hire conditiesurvey op de ZEEKLAVER, HQ-2026-0011 (proefklant-vullen.py, dossier 18), met de verzonnen
+  // opdrachtbrief van Scheldester (demodocumenten/opdrachtbrief.mjs). Opgenomen als de proefsurveyor, een gewone bureaugebruiker zonder klantpil.
+  //
+  // ⚠️ DE VELDAPP (hoofdstukken 3 en 4) IS GEEN WEBPAGINA. Per taal een clip uit de iOS-simulator, per scène geknipt, als WebM in
+  //    tools/.films-uit/rondleiding/clips/<taal>-<scène>.webm (niet in git), en hier getoond in een telefoonkader (filmkaarten/toestel.html). Die clip
+  //    legt het veldwerk ECHT vast op HQ-2026-0011 (vaststellingen, foto's met tijd, positie en vingerafdruk, de klok, de handtekening). Daarom eerst
+  //    de clip, dan deze film, in dezelfde taal, op dezelfde basis.
+  // ⚠️ DEZE FILM SCHRIJFT (een rapportversie, een bewijspakket, een uitgegeven factuur) en zet de stand van het dossier rechtstreeks in de databank
+  //    (filmstand hieronder): het veldwerk is er al, maar het verhaal plant het dossier pas in hoofdstuk 2. Werkwijze per taal, zoals bij de andere
+  //    films die schrijven (bovenaan dit bestand): de basisdump van de ronde terugzetten → de veldappclip opnemen → deze film. Na de ronde de dump van
+  //    VÓÓR de ronde terugzetten en film-opruimen.py.
+  // ⚠️ NIET ECHT, ENKEL AANGEWEZEN (beslist met content-hub, 09/12/2026): Via Peppol versturen (lokaal biedt de app niets aan Peppol aan) en Verzenden
+  //    van het rapport (in Development vertrekt geen mail). De stem beweert van geen van beide dat het hier gebeurt.
+  // ⚠️ HET VOORBEELD (PDF) toont de motor niet (Chromium zonder scherm): de scène sjabloon haalt de echte PDF op en toont haar eerste blad als beeld.
+  // ⚠️ DE AI (Document lezen, Ontwerp voorstellen) is echt, via de hub, op de sleutel en met de toestemming van qm-demo op QUAYMARK-DEV. De motor
+  //    filmt de wachttijd mee en kan niet knippen: de zin vóór het resultaat wordt gesproken TERWIJL de AI werkt (het merkteken is het bezig-zijn).
+  //
+  // Opnemen:  node tools/films.mjs quaymark --uitvoering=rondleiding --taal=nl
+  // Repetitie zonder stem en zonder clips:  FILM_PROEF=1 node tools/films.mjs quaymark --uitvoering=rondleiding --taal=nl --meet --stem=say
+  ['quaymark', {
+    pagina: null,                                  // hoort op quaymark.eu/rondleiding/, niet in de handleiding
+    titel: {
+      nl: 'Rondleiding door Quaymark: van opdracht tot factuur',
+      fr: 'Visite guidée de Quaymark : de la mission à la facture',
+      en: 'A tour of Quaymark: from instruction to invoice',
+    },
+    omschrijving: {
+      nl: 'Eén survey in Quaymark: de opdracht uit het portaal of uit een opdrachtbrief, de planning, de veldapp aan boord, de verklaring die de '
+        + 'kapitein tekent, het rapport met een ontwerp van de AI en de controle, het bewijspakket, de factuur en het startscherm.',
+      fr: 'Une expertise dans Quaymark : la mission depuis le portail ou une lettre de mission, le planning, l’application de terrain à bord, la '
+        + 'déclaration signée par le capitaine, le rapport avec un projet de l’IA et le contrôle, le dossier de preuves, la facture et le tableau de bord.',
+      en: 'One survey in Quaymark: the instruction from the portal or a letter of instruction, the schedule, the field app on board, the statement '
+        + 'the master signs, the report with an AI draft and the check, the evidence package, the invoice and the dashboard.',
+    },
+    uitvoeringen: {
+      rondleiding: { stem: true, talen: [{ ui: 'nl-BE', tekst: 'nl' }, { ui: 'fr-BE', tekst: 'fr' }, { ui: 'en-BE', tekst: 'en' }] },
+    },
+    scenes: [
+      // 0 · Opening
+      { naam: 'opening', kop: { nl: 'Opening', fr: 'Ouverture', en: 'Opening' },
+        doe: async (p) => { filmstand(); await toonKaart(p, 'opening'); },
+        merk: /Quaymark/,
+        rondleiding: {
+          nl: 'Quaymark is software voor maritieme survey- en expertisebureaus. In een paar minuten ziet u hoe één survey erin loopt: van de opdracht tot de factuur.',
+          fr: 'Quaymark est un logiciel pour les bureaux d\'expertise maritime. En quelques minutes, vous allez voir comment une expertise y avance : de la mission jusqu\'à la facture.',
+          en: 'Quaymark is software for marine survey and loss adjusting firms. In a few minutes you will see how one survey runs through it: from instruction to invoice.',
+        } },
+
+      // 1 · De opdracht komt binnen
+      { naam: 'aanvraag', kop: { nl: 'De opdracht komt binnen', fr: 'La mission arrive', en: 'An instruction comes in' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/aanvragen`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(800);
+          // De kolom Bron: Portaal en Website, een gegeven per aanvraag. Dan de aanvraag van Scheldester open, met de opdrachtbrief als bijlage.
+          const rij = p.getByRole('row').filter({ hasText: 'ZEEKLAVER' }).first();
+          await beweegNaar(p, rij.getByRole('gridcell').nth(2));
+          await p.waitForTimeout(700);
+          await rij.dblclick();
+          await p.waitForURL(/\/aanvragen\/[0-9a-f-]{36}/, { timeout: 15000 });
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(600);
+          await beweegNaar(p, p.getByText('Letter of instruction ZEEKLAVER.pdf').first());
+        },
+        // De bijlage van de aanvraag: een gegeven dat enkel op deze fiche staat.
+        merk: /Letter of instruction ZEEKLAVER\.pdf/,
+        rondleiding: {
+          nl: 'Alles begint met een opdracht, via het portaal van uw opdrachtgever of het formulier op uw website.',
+          fr: 'Tout commence par une mission, envoyée depuis le portail de votre donneur d\'ordre ou par le formulaire de votre site.',
+          en: 'It all starts with an instruction, sent through your principal\'s portal or the form on your website.',
+        } },
+      { naam: 'lezen', kop: { nl: 'De opdracht komt binnen', fr: 'La mission arrive', en: 'An instruction comes in' },
+        // Een nieuw dossier, Document lezen met dezelfde opdrachtbrief (proefklant-vullen.py zet ze bij elke run in .films-uit/rondleiding/). De zin
+        // wordt gesproken TERWIJL de AI leest: het merkteken is het bezig-zijn (of al het resultaat, als de AI sneller is dan het kijken).
+        doe: async (p) => {
+          const brief = `${RL_MAP}Letter of instruction ZEEKLAVER.pdf`;
+          if (!existsSync(brief)) throw new Error(`de opdrachtbrief ontbreekt (${brief}): draai eerst proefklant-vullen.py`);
+          await p.goto(`${BASIS}/dossiers/nieuw`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(600);
+          const open = p.locator('.uitdoc-open').first();
+          if (!await open.count()) throw new Error('Document lezen staat niet aan voor qm-demo: AI-sleutel en toestemming op QUAYMARK-DEV nodig.');
+          await klik(p, open); await p.waitForTimeout(800);
+          await p.locator('input[type=file]').last().setInputFiles(brief); await p.waitForTimeout(900);
+          await klik(p, p.getByRole('button', { name: QX('uitdoc_lezen') }).last());
+        },
+        merk: new RegExp(`${Q('ontwerp_bezig').source}|${Q('uitdoc_nakijken').source}`),
+        rondleiding: {
+          nl: 'Komt ze per mail, dan leest Quaymark de opdrachtbrief en vult het dossier voor.',
+          fr: 'Si elle arrive par e-mail, Quaymark lit la lettre de mission et pré-remplit le dossier.',
+          en: 'If it arrives by email, Quaymark reads the letter of instruction and pre-fills the file.',
+        } },
+      { naam: 'voorgevuld', kop: { nl: 'De opdracht komt binnen', fr: 'La mission arrive', en: 'An instruction comes in' },
+        // Het formulier met een ✦ bij elk veld dat de AI invulde. NIET bewaren: het dossier van de film bestaat al (met het veldwerk uit de clip).
+        // Hoofdstuk 2 laadt de planning met een nieuwe pagina; de vraag over onbewaard werk komt dan niet.
+        doe: async (p) => {
+          await p.locator('[data-uitdoc="gelezen"], [data-uitdoc-fout]').first().waitFor({ timeout: 120000 });
+          if (await p.locator('[data-uitdoc-fout]').count()) throw new Error(`Document lezen faalde: ${await p.locator('[data-uitdoc-fout]').innerText()}`);
+          await p.waitForTimeout(500);
+          await beweegNaar(p, p.locator('.qm-gelezen').first());
+          await p.waitForTimeout(700);
+          await beweegNaar(p, p.locator('.qm-gelezen').nth(2));
+          await p.waitForTimeout(500);
+          await beweegNaar(p, p.getByRole('button', { name: BEWAREN }).first());
+        },
+        // De samenvatting van het lezen ("Gelezen uit …: n veld(en) ingevuld"), met de naam van de opdrachtbrief erin: bestaat pas na het lezen.
+        merk: /Letter of instruction ZEEKLAVER\.pdf/,
+        rondleiding: {
+          nl: 'U aanvaardt, en het dossier staat klaar.',
+          fr: 'Vous acceptez, et le dossier est prêt.',
+          en: 'You accept, and the file is ready.',
+        } },
+
+      // 2 · De planning
+      { naam: 'slepen', kop: { nl: 'De planning', fr: 'Le planning', en: 'The schedule' },
+        doe: async (p) => {
+          aanvraagAanvaard();
+          await p.goto(`${BASIS}/planning`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(1500);
+          // Vandaag om 08:00 bij de proefsurveyor: data-start = de wandklok van de cel in epoch-ms (adm-scheduler-drop.js), resource 0 = Demo Surveyor.
+          const d = new Date();
+          const cel = p.locator(`.dxbl-sc-time-cell[data-start="${Date.UTC(d.getFullYear(), d.getMonth(), d.getDate(), 8, 0)}"][data-resource="0"]`).first();
+          const kaart = p.locator('[draggable=true][data-dossier-id]').filter({ hasText: 'ZEEKLAVER' }).first();
+          await beweegNaar(p, kaart);
+          await p.waitForTimeout(500);
+          await kaart.dragTo(cel);
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(1500);
+        },
+        // Het blok op de planning: ZEEKLAVER om 08:00. Vóór het slepen staat de ZEEKLAVER enkel onder Te plannen, zonder uur.
+        merk: /ZEEKLAVER · [^0-9]*08:00/,
+        rondleiding: {
+          nl: 'Op de planning sleept u het dossier naar een surveyor en een uur.',
+          fr: 'Dans le planning, vous glissez le dossier vers un expert et une heure.',
+          en: 'On the schedule, you drag the file to a surveyor and a time.',
+        } },
+      { naam: 'rood', kop: { nl: 'De planning', fr: 'Le planning', en: 'The schedule' },
+        doe: async (p) => {
+          await beweegNaar(p, p.getByText(/overlapt met|chevauche|overlaps with/).first());
+          await p.waitForTimeout(800);
+        },
+        // De uitleg in een rood blok (QText conflict_overlap), met het nummer van het andere dossier erachter.
+        merk: /(overlapt met|chevauche|overlaps with) [A-Z]{2}-2026-\d{4}/,
+        rondleiding: {
+          nl: 'Valt het op een afwezigheid of een ander dossier, dan kleurt het blok rood.',
+          fr: 'S\'il tombe sur une absence ou sur un autre dossier, le bloc passe au rouge.',
+          en: 'If it falls on an absence or another job, the block turns red.',
+        } },
+
+      // 3 · Aan boord (clips van de veldapp)
+      { naam: 'boord', kop: { nl: 'Aan boord', fr: 'À bord', en: 'On board' },
+        doe: async (p) => { await toonClip(p, 'boord'); },
+        merk: /clip speelt:/,
+        rondleiding: {
+          nl: 'Aan boord werkt de surveyor met de veldapp. Hij beantwoordt de checklist en legt elke vaststelling vast met foto\'s:',
+          fr: 'À bord, l\'expert travaille avec l\'application de terrain. Il remplit la check-list et enregistre chaque constatation avec des photos :',
+          en: 'On board, the surveyor works in the field app, completes the checklist and records every finding with photos:',
+        } },
+      { naam: 'foto', kop: { nl: 'Aan boord', fr: 'À bord', en: 'On board' },
+        doe: async (p) => { await toonClip(p, 'foto'); },
+        merk: /clip speelt:/,
+        rondleiding: {
+          nl: 'bij elke foto bewaart het toestel het tijdstip, de GPS-positie en een digitale vingerafdruk.',
+          fr: 'pour chaque photo, l\'appareil garde l\'heure, la position GPS et une empreinte numérique.',
+          en: 'for each photo, the device stores the time, the GPS position and a digital fingerprint.',
+        } },
+      { naam: 'inspreken', kop: { nl: 'Aan boord', fr: 'À bord', en: 'On board' },
+        doe: async (p) => { await toonClip(p, 'inspreken'); },
+        merk: /clip speelt:/,
+        rondleiding: {
+          nl: 'Notities spreekt hij in.',
+          fr: 'Ses notes, il les dicte.',
+          en: 'Notes can be dictated instead of typed.',
+        } },
+      { naam: 'bereik', kop: { nl: 'Aan boord', fr: 'À bord', en: 'On board' },
+        doe: async (p) => { await toonClip(p, 'bereik'); },
+        merk: /clip speelt:/,
+        rondleiding: {
+          nl: 'En diep in een ruim, zonder bereik, werkt de app gewoon verder: alles vertrekt zodra er weer bereik is.',
+          fr: 'Et au fond d\'une cale, sans réseau, l\'application continue de fonctionner : tout part dès que le réseau revient.',
+          en: 'And deep in a hold, with no signal, the app keeps working: everything is sent as soon as the connection is back.',
+        } },
+
+      // 4 · De kapitein tekent (clips van de veldapp)
+      { naam: 'tekenen', kop: { nl: 'De kapitein tekent', fr: 'Le capitaine signe', en: 'The master signs' },
+        doe: async (p) => { await toonClip(p, 'tekenen'); },
+        merk: /clip speelt:/,
+        rondleiding: {
+          nl: 'Voor hij van boord gaat, laat hij de kapitein een verklaring tekenen, met de vaststellingen van dat moment.',
+          fr: 'Avant de quitter le bord, il fait signer au capitaine une déclaration, avec les constatations de ce moment.',
+          en: 'Before the surveyor leaves the vessel, the master signs a statement with the findings of that moment.',
+        } },
+      { naam: 'weigering', kop: { nl: 'De kapitein tekent', fr: 'Le capitaine signe', en: 'The master signs' },
+        doe: async (p) => { await toonClip(p, 'weigering'); },
+        merk: /clip speelt:/,
+        rondleiding: {
+          nl: 'Een weigering legt hij vast, met de reden.',
+          fr: 'Un refus, il l\'enregistre avec son motif.',
+          en: 'A refusal is recorded, with the reason.',
+        } },
+      { naam: 'klaar', kop: { nl: 'De kapitein tekent', fr: 'Le capitaine signe', en: 'The master signs' },
+        doe: async (p) => { await toonClip(p, 'klaar'); },
+        merk: /clip speelt:/,
+        rondleiding: {
+          nl: 'Met één tik gaat het dossier naar rapportage.',
+          fr: 'D\'un geste, le dossier passe au rapport.',
+          en: 'One tap, and the file moves to reporting.',
+        } },
+
+      // 5 · Het rapport
+      { naam: 'kantoor', kop: { nl: 'Het rapport', fr: 'Le rapport', en: 'The report' },
+        doe: async (p) => {
+          naarRapportage();
+          await p.goto(`${BASIS}/dossiers/${RL.dossier}?tab=vaststellingen`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(1000);
+          await beweegNaar(p, p.locator('a[href*="/quaymark/bewijs/"]').first());
+        },
+        // Het nummer met de status Rapportage erachter: die status zette de veldapp (en de filmstand na hoofdstuk 2 opnieuw).
+        merk: /HQ-2026-0011\s*(Rapportage|Rapport|Reporting)/,
+        rondleiding: {
+          nl: 'Op kantoor staat alles al in het dossier.',
+          fr: 'Au bureau, tout se trouve déjà dans le dossier.',
+          en: 'Back at the office, everything is already in the file.',
+        } },
+      { naam: 'ontwerp', kop: { nl: 'Het rapport', fr: 'Le rapport', en: 'The report' },
+        // Ontwerp voorstellen: de zin loopt TERWIJL de AI schrijft (met foto's tot een minuut, zegt het scherm zelf).
+        doe: async (p) => {
+          await naarTab(p, 'rapport_tab');
+          await klik(p, knop(p, 'ontwerp_voorstellen').first());
+        },
+        merk: new RegExp(`${Q('ontwerp_bezig').source}|${Q('ontwerp_voorstel').source}`),
+        rondleiding: {
+          nl: 'Wilt u, dan stelt de AI per rubriek een ontwerp voor, uit de vaststellingen, de checklist, de notities en de foto\'s.',
+          fr: 'Si vous le souhaitez, l\'IA propose un projet par rubrique, à partir des constatations, de la check-list, des notes et des photos.',
+          en: 'If you wish, the AI proposes a draft for each section, from the findings, the checklist, the notes and the photos.',
+        } },
+      { naam: 'overnemen', kop: { nl: 'Het rapport', fr: 'Le rapport', en: 'The report' },
+        // Overnemen in de Bevindingen (de derde rubriek), NIET in de Inleiding: daar staat het foute IMO-nummer dat de controle straks vindt.
+        doe: async (p) => {
+          await p.getByText(Q('ontwerp_voorstel')).first().waitFor({ timeout: 120000 });
+          await p.waitForTimeout(600);
+          // Het voorstel staat onder zijn editor: de tekst in [data-voorstel=<sleutel>], de knoppen ernaast in hetzelfde vak (RapportTab.razor).
+          const blok = p.locator('[data-voorstel="bevindingen"]').locator('xpath=..');
+          await beweegNaar(p, blok);
+          await p.waitForTimeout(800);
+          await klik(p, blok.getByRole('button', { name: QX('ontwerp_overnemen') }));
+          await p.waitForTimeout(900);
+          await beweegNaar(p, p.getByRole('button', { name: QX('ontwerp_negeren') }).first());
+        },
+        merk: Q('ontwerp_voorstel'),
+        rondleiding: {
+          nl: 'U neemt het over, past het aan, of laat het weg.',
+          fr: 'Vous le reprenez, vous l\'adaptez ou vous l\'ignorez.',
+          en: 'You take it over, adapt it or ignore it.',
+        } },
+      { naam: 'sjabloon', kop: { nl: 'Het rapport', fr: 'Le rapport', en: 'The report' },
+        // Bewaren, dan het voorbeeld zoals de app het NU maakt, als beeld (de motor toont geen PDF; zie filmkaarten/document.html).
+        doe: async (p) => {
+          await klik(p, knop(p, 'rubrieken_bewaren'));
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(1000);
+          await beweegNaar(p, knop(p, 'voorbeeld_pdf').first());
+          await toonVoorbeeld(p);
+        },
+        merk: /document: voorbeeld-/,
+        rondleiding: {
+          nl: 'De opmaak komt uit uw eigen Word-sjabloon.',
+          fr: 'La mise en page vient de votre propre modèle Word.',
+          en: 'The layout comes from your own Word template.',
+        } },
+      { naam: 'controle', kop: { nl: 'Het rapport', fr: 'Le rapport', en: 'The report' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/dossiers/${RL.dossier}?tab=rapport`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(800);
+          await klik(p, tabblad(p, tabNaam('rapport_deel_uitgifte'))); await p.waitForLoadState('networkidle'); await p.waitForTimeout(900);
+          // De zin van de bevinding, niet enkel het nummer: dat staat ook in de Inleiding, in het verborgen tabblad Tekst (y=-9430, 09/12/2026).
+          await beweegNaar(p, p.getByText(/IMO 1090807[^0-9]+IMO 1090806/).first());
+        },
+        // De bevinding van de controle (QText ctl_imo_in_tekst): het IMO uit de tekst, dan dat van het schip. Enkel samen in die zin.
+        merk: /IMO 1090807[^0-9]+IMO 1090806/,
+        rondleiding: {
+          nl: 'Een controle legt het rapport naast het dossier, en ziet bijvoorbeeld een ander IMO-nummer in de tekst.',
+          fr: 'Un contrôle compare le rapport au dossier et repère, par exemple, un autre numéro IMO dans le texte.',
+          en: 'A check compares the report with the file and flags, for instance, a different IMO number in the text.',
+        } },
+      { naam: 'uitgeven', kop: { nl: 'Het rapport', fr: 'Le rapport', en: 'The report' },
+        // Eén venster (sinds 0.57.0): de soort blijft Eindrapport, het vinkje bij de bevindingen. GEEN verantwoording: het dossier kwam uit een
+        // portaalaanvraag en geldt als bevestigd (aanvraagAanvaard). Staat het vak er toch, dan klopt de filmstand niet: stoppen, niet invullen.
+        doe: async (p) => {
+          await klik(p, knop(p, 'uitgeven').first());
+          await p.locator('.uitgifte-soort:visible').first().waitFor({ state: 'visible', timeout: 15000 });
+          await p.waitForTimeout(700);
+          if (await p.locator('.bevestiging-reden textarea:visible').count())
+            throw new Error('het venster vraagt een verantwoording: het dossier geldt niet als bevestigd (aanvraagAanvaard in de filmstand?)');
+          await klik(p, p.getByText(Q('ctl_gezien')).first()); await p.waitForTimeout(500);
+          await klik(p, knop(p, 'uitgeven').last());
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(1000);
+          await klik(p, knop(p, 'niet_nu'));
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(800);
+          await beweegNaar(p, p.locator('[data-versie-soort]').first());
+        },
+        // De soort in de lijst van de versies, met de vingerafdruk van die versie erachter: bestaat pas na het uitgeven.
+        merk: new RegExp(`(${Q('rapportsoort_final').source})[\\s\\S]{0,400}[0-9a-f]{12}`),
+        rondleiding: {
+          nl: 'Uitgegeven krijgt het rapport een vingerafdruk en verandert het niet meer.',
+          fr: 'Une fois émis, le rapport reçoit une empreinte et ne change plus.',
+          en: 'Once issued, the report gets a fingerprint and never changes.',
+        } },
+      { naam: 'verzenden', kop: { nl: 'Het rapport', fr: 'Le rapport', en: 'The report' },
+        doe: async (p) => { await beweegNaar(p, knop(p, 'verzenden').first()); await p.waitForTimeout(600); },
+        merk: /[0-9a-f]{12}/,
+        rondleiding: {
+          nl: 'Uw opdrachtgever krijgt het per mail, en in zijn portaal.',
+          fr: 'Votre donneur d\'ordre le reçoit par e-mail et dans son portail.',
+          en: 'Your principal receives it by email and in their portal.',
+        } },
+
+      // 6 · Als het een claim wordt
+      { naam: 'bewijspakket', kop: { nl: 'Als het een claim wordt', fr: 'Si cela devient une réclamation', en: 'When it becomes a claim' },
+        doe: async (p) => {
+          await naarTab(p, 'bewijspakket');
+          const knopZip = p.locator('a[href$="/bewijspakket.zip"]:visible').first();
+          await beweegNaar(p, knopZip);
+          // Een download: de pagina blijft staan, en het tabblad leest de lijst opnieuw tot de vingerafdruk er staat.
+          const [download] = await Promise.all([p.waitForEvent('download', { timeout: 60000 }), klik(p, knopZip)]);
+          await download.path();
+          await p.locator('code:visible').filter({ hasText: /^[0-9a-f]{64}$/ }).first().waitFor({ state: 'visible', timeout: 60000 });
+          await p.waitForTimeout(600);
+          await beweegNaar(p, p.getByText(/bewijsstukken ·|pièces de preuve ·|evidence items ·/).first());
+        },
+        // De volledige SHA-256 van het pakket: staat enkel in de lijst van de pakketten.
+        merk: /[0-9a-f]{64}/,
+        rondleiding: {
+          nl: 'Wordt er later over de schade gediscussieerd, dan maakt u met één klik een bewijspakket: de originele foto\'s, een manifest en de rapporten, na te trekken zonder Quaymark.',
+          fr: 'Si les dommages sont contestés plus tard, un clic suffit pour constituer un dossier de preuves : les photos originales, un manifeste et les rapports, vérifiables sans Quaymark.',
+          en: 'If the damage is disputed later, one click puts together an evidence package: the original photos, a manifest and the reports, verifiable without Quaymark.',
+        } },
+
+      // 7 · De factuur
+      { naam: 'tijd', kop: { nl: 'De factuur', fr: 'La facture', en: 'The invoice' },
+        doe: async (p) => {
+          await naarTab(p, 'tijd_kosten');
+          await beweegNaar(p, p.getByRole('row').filter({ hasText: 'Demo Surveyor' }).first());
+        },
+        // De prestatie van de klok in de veldapp: de rij van de proefsurveyor, met zijn uren. Enkel na de clip.
+        merk: /Demo Surveyor[\s\S]{0,200}\d+[.,]\d\d/,
+        rondleiding: {
+          nl: 'De tijd die de surveyor met de klok in de app bijhield, staat al bij het dossier.',
+          fr: 'Le temps que l\'expert a chronométré dans l\'application figure déjà dans le dossier.',
+          en: 'The time the surveyor tracked with the timer in the app is already on the file.',
+        } },
+      { naam: 'factuur', kop: { nl: 'De factuur', fr: 'La facture', en: 'The invoice' },
+        doe: async (p) => {
+          await klik(p, knop(p, 'factuur_voorstellen').first());
+          await p.waitForURL(/\/facturen\/[0-9a-f-]{36}$/, { timeout: 20000 });
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(1200);
+          await klik(p, knop(p, 'factuur_uitgeven').first());
+          await p.waitForTimeout(900);
+          // De bevestiging (onomkeerbaar) draagt dezelfde tekst als de knop op de pagina: de LAATSTE zichtbare.
+          await klik(p, knop(p, 'factuur_uitgeven').last());
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(1500);
+          await beweegNaar(p, knop(p, 'peppol_versturen').first());
+        },
+        // Het nummer dat het uitgeven trok: bestaat pas daarna.
+        merk: /F-HQ-2026-\d{4}/,
+        rondleiding: {
+          nl: 'Factuur voorstellen maakt er een factuur van, die u via Peppol of per mail verstuurt.',
+          fr: 'Proposer une facture en fait une facture, que vous envoyez via Peppol ou par e-mail.',
+          en: 'Propose invoice turns it into an invoice, which you send via Peppol or by email.',
+        } },
+      { naam: 'betalingen', kop: { nl: 'De factuur', fr: 'La facture', en: 'The invoice' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/betalingen`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(1200);
+          await beweegNaar(p, p.getByRole('row').filter({ hasText: /F-HQ-2026-\d{4}/ }).first());
+          await p.waitForTimeout(900);
+          await beweegNaar(p, p.getByRole('row').filter({ hasText: 'Bank transfer, full amount' }).first());
+        },
+        // De betaling die proefklant-vullen.py zaait (op een factuur die vóór de ronde in de app werd uitgegeven): een gegeven, geen opschrift.
+        merk: /Bank transfer, full amount/,
+        rondleiding: {
+          nl: 'En Quaymark houdt bij wat betaald is en wat nog openstaat.',
+          fr: 'Et Quaymark suit ce qui est payé et ce qui reste dû.',
+          en: 'And Quaymark keeps track of what is paid and what is still outstanding.',
+        } },
+
+      // 8 · Elke ochtend
+      { naam: 'ochtend', kop: { nl: 'Elke ochtend', fr: 'Chaque matin', en: 'Every morning' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(1200);
+          await beweegNaar(p, p.getByRole('row').filter({ hasText: 'HQ-2026-0003' }).first().or(p.getByText(/HQ-2026-0003 ·/).first()).first());
+        },
+        // De termijn van HQ-2026-0003 (raamafspraak van Polderwacht) en de webaanvraag onder Aanvragen te beslissen: gegevens van de proefklant.
+        merk: /Scheldemond Bevrachting NV · POLDERWIND/,
+        rondleiding: {
+          nl: 'Elke ochtend toont het startscherm waar uw dossiers staan, wat er te factureren is, en wat aandacht vraagt, zoals een rapport waarvan de termijn vervalt.',
+          fr: 'Chaque matin, le tableau de bord montre où en sont vos dossiers, ce qui reste à facturer et ce qui demande votre attention, comme un rapport dont le délai expire.',
+          en: 'Every morning, the dashboard shows where your files stand, what is still to invoice and what needs attention, such as a report whose deadline is due.',
+        } },
+
+      // 9 · Slot
+      { naam: 'slot', kop: { nl: 'Slot', fr: 'Fin', en: 'Close' },
+        doe: async (p) => { await toonKaart(p, 'slot'); },
+        merk: /Quaymark/,
+        aanloop: 1.2, adem: 2.5,
+        rondleiding: {
+          nl: 'Van opdracht tot factuur, in één platform. Wilt u zien hoe dit voor uw bureau werkt? Plan een gesprek van twintig minuten.',
+          fr: 'De la mission à la facture, sur une seule plateforme. Vous voulez voir comment cela fonctionnerait pour votre bureau ? Prenons vingt minutes pour en parler.',
+          en: 'From instruction to invoice, in one platform. Would you like to see how this works for your firm? Book a twenty-minute call.',
+        } },
     ],
   }],
 ];
