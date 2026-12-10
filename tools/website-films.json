@@ -68,6 +68,32 @@
         "miniatuur": "https://vz-11fa6718-bbd.b-cdn.net/bbf5dfd3-c3d5-4c0c-8e78-1d48f2bdcde6/thumbnail.jpg",
         "gepubliceerdOp": "2026-11-26T19:47:42.461Z"
       }
+    },
+    "rondleiding": {
+      "nl": {
+        "guid": "b65009ae-7aab-41e2-aaa9-7d516dda16a9",
+        "lengte": 242.44,
+        "titel": "Rondleiding door Quaymark: van opdracht tot factuur",
+        "omschrijving": "Eén survey in Quaymark: de opdracht uit het portaal of uit een opdrachtbrief, de planning, de veldapp aan boord, de verklaring die de kapitein tekent, het rapport met een ontwerp van de AI en de controle, het bewijspakket, de factuur en het startscherm.",
+        "miniatuur": "https://vz-11fa6718-bbd.b-cdn.net/b65009ae-7aab-41e2-aaa9-7d516dda16a9/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-10T09:36:39.166Z"
+      },
+      "fr": {
+        "guid": "a7ce7136-b803-426d-a2f4-3550c1947fe8",
+        "lengte": 224.2,
+        "titel": "Visite guidée de Quaymark : de la mission à la facture",
+        "omschrijving": "Une expertise dans Quaymark : la mission depuis le portail ou une lettre de mission, le planning, l’application de terrain à bord, la déclaration signée par le capitaine, le rapport avec un projet de l’IA et le contrôle, le dossier de preuves, la facture et le tableau de bord.",
+        "miniatuur": "https://vz-11fa6718-bbd.b-cdn.net/a7ce7136-b803-426d-a2f4-3550c1947fe8/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-10T09:40:50.809Z"
+      },
+      "en": {
+        "guid": "f9175414-8d5e-4be2-9215-db431af25c0d",
+        "lengte": 239.16,
+        "titel": "A tour of Quaymark: from instruction to invoice",
+        "omschrijving": "One survey in Quaymark: the instruction from the portal or a letter of instruction, the schedule, the field app on board, the statement the master signs, the report with an AI draft and the check, the evidence package, the invoice and the dashboard.",
+        "miniatuur": "https://vz-11fa6718-bbd.b-cdn.net/f9175414-8d5e-4be2-9215-db431af25c0d/thumbnail.jpg",
+        "gepubliceerdOp": "2026-12-10T09:45:10.395Z"
+      }
     }
   }
 }
