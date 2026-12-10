@@ -137,7 +137,7 @@ Wijzigt u de survey na het vastleggen, leg dan een nieuwe versie vast. Een antwo
 
 ### Handtekeningen
 
-Ter plaatse laat de surveyor de kapitein, de chief officer of de terminal een verklaring tekenen: in de veldapp met **Tekenen** op de kaart **Handtekeningen** ([Laten tekenen](veldapp/laten-tekenen.md)), of op kantoor op het tabblad **Handtekeningen** met **Laten tekenen** (bijvoorbeeld op een tablet aan de balie).
+Ter plaatse laat de surveyor de kapitein, de eerste stuurman of de terminal een verklaring tekenen: in de veldapp met **Tekenen** op de kaart **Handtekeningen** ([Laten tekenen](veldapp/laten-tekenen.md)), of op kantoor op het tabblad **Handtekeningen** met **Laten tekenen** (bijvoorbeeld op een tablet aan de balie).
 
 1. Vul de **Naam van de ondertekenaar** in, kies de **Functie** en eventueel de partij namens wie hij tekent.
 2. Kies de **Clausule**: **Voor ontvangst, zonder erkenning van aansprakelijkheid** (standaard), **Voor akkoord** of **Gezien**. De verklaring staat erbij in de taal van het dossier, met de vaststellingen van dat moment.

@@ -1,10 +1,10 @@
 ---
-description: "Laten tekenen in de veldapp: de kapitein of de chief officer tekent een verklaring met de vaststellingen van dat moment, of weigert met een reden."
+description: "Laten tekenen in de veldapp: de kapitein of de eerste stuurman tekent een verklaring met de vaststellingen van dat moment, of weigert met een reden."
 ---
 
 # Laten tekenen
 
-Aan boord laat u de kapitein, de chief officer of de terminal een verklaring tekenen, met de vaststellingen van dat moment erbij. Weigert hij, dan legt u de weigering vast, met de reden. Het werkt ook zonder bereik.
+Aan boord laat u de kapitein, de eerste stuurman of de terminal een verklaring tekenen, met de vaststellingen van dat moment erbij. Weigert hij, dan legt u de weigering vast, met de reden. Het werkt ook zonder bereik.
 
 ## Laten tekenen
 
