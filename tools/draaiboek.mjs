@@ -1290,14 +1290,14 @@ export const FILMS = [
       // 1 · De opdracht komt binnen
       { naam: 'aanvraag', kop: { nl: 'De opdracht komt binnen', fr: 'La mission arrive', en: 'An instruction comes in' },
         doe: async (p) => {
-          await p.goto(`${BASIS}/aanvragen`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(800);
+          await p.goto(`${BASIS}/aanvragen`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(500);
           // De kolom Bron: Portaal en Website, een gegeven per aanvraag. Dan de aanvraag van Scheldester open, met de opdrachtbrief als bijlage.
           const rij = p.getByRole('row').filter({ hasText: 'ZEEKLAVER' }).first();
           await beweegNaar(p, rij.getByRole('gridcell').nth(2));
-          await p.waitForTimeout(700);
+          await p.waitForTimeout(400);
           await rij.dblclick();
           await p.waitForURL(/\/aanvragen\/[0-9a-f-]{36}/, { timeout: 15000 });
-          await p.waitForLoadState('networkidle'); await p.waitForTimeout(600);
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(400);
           await beweegNaar(p, p.getByText('Letter of instruction ZEEKLAVER.pdf').first());
         },
         // De bijlage van de aanvraag: een gegeven dat enkel op deze fiche staat.
@@ -1313,11 +1313,11 @@ export const FILMS = [
         doe: async (p) => {
           const brief = `${RL_MAP}Letter of instruction ZEEKLAVER.pdf`;
           if (!existsSync(brief)) throw new Error(`de opdrachtbrief ontbreekt (${brief}): draai eerst proefklant-vullen.py`);
-          await p.goto(`${BASIS}/dossiers/nieuw`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(600);
+          await p.goto(`${BASIS}/dossiers/nieuw`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(400);
           const open = p.locator('.uitdoc-open').first();
           if (!await open.count()) throw new Error('Document lezen staat niet aan voor qm-demo: AI-sleutel en toestemming op QUAYMARK-DEV nodig.');
-          await klik(p, open); await p.waitForTimeout(800);
-          await p.locator('input[type=file]').last().setInputFiles(brief); await p.waitForTimeout(900);
+          await klik(p, open); await p.waitForTimeout(500);
+          await p.locator('input[type=file]').last().setInputFiles(brief); await p.waitForTimeout(700);
           await klik(p, p.getByRole('button', { name: QX('uitdoc_lezen') }).last());
         },
         merk: new RegExp(`${Q('ontwerp_bezig').source}|${Q('uitdoc_nakijken').source}`),
@@ -1334,11 +1334,11 @@ export const FILMS = [
         doe: async (p) => {
           await p.locator('[data-uitdoc="gelezen"], [data-uitdoc-fout]').first().waitFor({ timeout: 120000 });
           if (await p.locator('[data-uitdoc-fout]').count()) throw new Error(`Document lezen faalde: ${await p.locator('[data-uitdoc-fout]').innerText()}`);
-          await p.waitForTimeout(500);
+          await p.waitForTimeout(300);
           await beweegNaar(p, p.locator('.qm-gelezen').first());
-          await p.waitForTimeout(700);
+          await p.waitForTimeout(500);
           await beweegNaar(p, p.locator('.qm-gelezen').nth(2));
-          await p.waitForTimeout(900);
+          await p.waitForTimeout(600);
           await wijsAanvaardenAan(p);
         },
         // De kop van het blok Aanvaarden of weigeren: staat enkel op een aanvraag die nog niet beslist is (de filmstand zet ze op Ingediend).
@@ -1353,15 +1353,15 @@ export const FILMS = [
       { naam: 'slepen', kop: { nl: 'De planning', fr: 'Le planning', en: 'The schedule' },
         doe: async (p) => {
           aanvraagAanvaard();
-          await p.goto(`${BASIS}/planning`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(1500);
+          await p.goto(`${BASIS}/planning`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(800);
           // Vandaag om 08:00 bij de proefsurveyor: data-start = de wandklok van de cel in epoch-ms (adm-scheduler-drop.js), resource 0 = Demo Surveyor.
           const d = new Date();
           const cel = p.locator(`.dxbl-sc-time-cell[data-start="${Date.UTC(d.getFullYear(), d.getMonth(), d.getDate(), 8, 0)}"][data-resource="0"]`).first();
           const kaart = p.locator('[draggable=true][data-dossier-id]').filter({ hasText: 'ZEEKLAVER' }).first();
           await beweegNaar(p, kaart);
-          await p.waitForTimeout(500);
+          await p.waitForTimeout(300);
           await kaart.dragTo(cel);
-          await p.waitForLoadState('networkidle'); await p.waitForTimeout(1500);
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(800);
         },
         // Het blok op de planning: ZEEKLAVER om 08:00. Vóór het slepen staat de ZEEKLAVER enkel onder Te plannen, zonder uur.
         merk: /ZEEKLAVER · [^0-9]*08:00/,
@@ -1373,7 +1373,7 @@ export const FILMS = [
       { naam: 'rood', kop: { nl: 'De planning', fr: 'Le planning', en: 'The schedule' },
         doe: async (p) => {
           await beweegNaar(p, p.getByText(/overlapt met|chevauche|overlaps with/).first());
-          await p.waitForTimeout(800);
+          await p.waitForTimeout(500);
         },
         // De uitleg in een rood blok (QText conflict_overlap), met het nummer van het andere dossier erachter.
         merk: /(overlapt met|chevauche|overlaps with) [A-Z]{2}-2026-\d{4}/,
@@ -1447,7 +1447,7 @@ export const FILMS = [
       { naam: 'kantoor', kop: { nl: 'Het rapport', fr: 'Le rapport', en: 'The report' },
         doe: async (p) => {
           naarRapportage();
-          await p.goto(`${BASIS}/dossiers/${RL.dossier}?tab=vaststellingen`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(1000);
+          await p.goto(`${BASIS}/dossiers/${RL.dossier}?tab=vaststellingen`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(600);
           await beweegNaar(p, p.locator('a[href*="/quaymark/bewijs/"]').first());
         },
         // Het nummer met de status Rapportage erachter: die status zette de veldapp (en de filmstand na hoofdstuk 2 opnieuw).
@@ -1473,13 +1473,13 @@ export const FILMS = [
         // Overnemen in de Bevindingen (de derde rubriek), NIET in de Inleiding: daar staat het foute IMO-nummer dat de controle straks vindt.
         doe: async (p) => {
           await p.getByText(Q('ontwerp_voorstel')).first().waitFor({ timeout: 120000 });
-          await p.waitForTimeout(600);
+          await p.waitForTimeout(300);
           // Het voorstel staat onder zijn editor: de tekst in [data-voorstel=<sleutel>], de knoppen ernaast in hetzelfde vak (RapportTab.razor).
           const blok = p.locator('[data-voorstel="bevindingen"]').locator('xpath=..');
           await beweegNaar(p, blok);
-          await p.waitForTimeout(800);
+          await p.waitForTimeout(500);
           await klik(p, blok.getByRole('button', { name: QX('ontwerp_overnemen') }));
-          await p.waitForTimeout(900);
+          await p.waitForTimeout(600);
           await beweegNaar(p, p.getByRole('button', { name: QX('ontwerp_negeren') }).first());
         },
         merk: Q('ontwerp_voorstel'),
@@ -1492,7 +1492,7 @@ export const FILMS = [
         // Bewaren, dan het voorbeeld zoals de app het NU maakt, als beeld (de motor toont geen PDF; zie filmkaarten/document.html).
         doe: async (p) => {
           await klik(p, knop(p, 'rubrieken_bewaren'));
-          await p.waitForLoadState('networkidle'); await p.waitForTimeout(1000);
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(600);
           await beweegNaar(p, knop(p, 'voorbeeld_pdf').first());
           await toonVoorbeeld(p);
         },
@@ -1504,8 +1504,8 @@ export const FILMS = [
         } },
       { naam: 'controle', kop: { nl: 'Het rapport', fr: 'Le rapport', en: 'The report' },
         doe: async (p) => {
-          await p.goto(`${BASIS}/dossiers/${RL.dossier}?tab=rapport`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(800);
-          await klik(p, tabblad(p, tabNaam('rapport_deel_uitgifte'))); await p.waitForLoadState('networkidle'); await p.waitForTimeout(900);
+          await p.goto(`${BASIS}/dossiers/${RL.dossier}?tab=rapport`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(500);
+          await klik(p, tabblad(p, tabNaam('rapport_deel_uitgifte'))); await p.waitForLoadState('networkidle'); await p.waitForTimeout(600);
           // De zin van de bevinding, niet enkel het nummer: dat staat ook in de Inleiding, in het verborgen tabblad Tekst (y=-9430, 09/12/2026).
           await beweegNaar(p, p.getByText(/IMO 1090807[^0-9]+IMO 1090806/).first());
         },
@@ -1522,14 +1522,14 @@ export const FILMS = [
         doe: async (p) => {
           await klik(p, knop(p, 'uitgeven').first());
           await p.locator('.uitgifte-soort:visible').first().waitFor({ state: 'visible', timeout: 15000 });
-          await p.waitForTimeout(700);
+          await p.waitForTimeout(500);
           if (await p.locator('.bevestiging-reden textarea:visible').count())
             throw new Error('het venster vraagt een verantwoording: het dossier geldt niet als bevestigd (aanvraagAanvaard in de filmstand?)');
-          await klik(p, p.getByText(Q('ctl_gezien')).first()); await p.waitForTimeout(500);
+          await klik(p, p.getByText(Q('ctl_gezien')).first()); await p.waitForTimeout(300);
           await klik(p, knop(p, 'uitgeven').last());
-          await p.waitForLoadState('networkidle'); await p.waitForTimeout(1000);
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(600);
           await klik(p, knop(p, 'niet_nu'));
-          await p.waitForLoadState('networkidle'); await p.waitForTimeout(800);
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(500);
           await beweegNaar(p, p.locator('[data-versie-soort]').first());
         },
         // De soort in de lijst van de versies, met de vingerafdruk van die versie erachter: bestaat pas na het uitgeven.
@@ -1540,7 +1540,7 @@ export const FILMS = [
           en: 'Once issued, the report gets a fingerprint and never changes.',
         } },
       { naam: 'verzenden', kop: { nl: 'Het rapport', fr: 'Le rapport', en: 'The report' },
-        doe: async (p) => { await beweegNaar(p, knop(p, 'verzenden').first()); await p.waitForTimeout(600); },
+        doe: async (p) => { await beweegNaar(p, knop(p, 'verzenden').first()); await p.waitForTimeout(400); },
         merk: /[0-9a-f]{12}/,
         rondleiding: {
           nl: 'Uw opdrachtgever krijgt het per mail, en in zijn portaal.',
@@ -1558,7 +1558,7 @@ export const FILMS = [
           const [download] = await Promise.all([p.waitForEvent('download', { timeout: 60000 }), klik(p, knopZip)]);
           await download.path();
           await p.locator('code:visible').filter({ hasText: /^[0-9a-f]{64}$/ }).first().waitFor({ state: 'visible', timeout: 60000 });
-          await p.waitForTimeout(600);
+          await p.waitForTimeout(400);
           await beweegNaar(p, p.getByText(/bewijsstukken ·|pièces de preuve ·|evidence items ·/).first());
         },
         // De volledige SHA-256 van het pakket: staat enkel in de lijst van de pakketten.
@@ -1587,12 +1587,12 @@ export const FILMS = [
         doe: async (p) => {
           await klik(p, knop(p, 'factuur_voorstellen').first());
           await p.waitForURL(/\/facturen\/[0-9a-f-]{36}$/, { timeout: 20000 });
-          await p.waitForLoadState('networkidle'); await p.waitForTimeout(1200);
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(700);
           await klik(p, knop(p, 'factuur_uitgeven').first());
-          await p.waitForTimeout(900);
+          await p.waitForTimeout(600);
           // De bevestiging (onomkeerbaar) draagt dezelfde tekst als de knop op de pagina: de LAATSTE zichtbare.
           await klik(p, knop(p, 'factuur_uitgeven').last());
-          await p.waitForLoadState('networkidle'); await p.waitForTimeout(1500);
+          await p.waitForLoadState('networkidle'); await p.waitForTimeout(800);
           await beweegNaar(p, knop(p, 'peppol_versturen').first());
         },
         // Het nummer dat het uitgeven trok: bestaat pas daarna.
@@ -1607,12 +1607,12 @@ export const FILMS = [
       // "Vervallen" staat er niet: elke factuur van de proefklant is in de ronde uitgegeven, met een vervaldag in de toekomst.
       { naam: 'facturen', kop: { nl: 'De factuur', fr: 'La facture', en: 'The invoice' },
         doe: async (p) => {
-          await p.goto(`${BASIS}/facturen`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(1200);
+          await p.goto(`${BASIS}/facturen`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(700);
           const rij = nummer => p.getByRole('row').filter({ hasText: nummer }).first();
           await beweegNaar(p, rij('HQ-2026-0011').getByRole('gridcell').last());           // de factuur van de film (op haar dossier): Open
-          await p.waitForTimeout(800);
+          await p.waitForTimeout(500);
           await beweegNaar(p, rij('F-HQ-2026-0002').getByRole('gridcell').last());          // volledig betaald
-          await p.waitForTimeout(800);
+          await p.waitForTimeout(500);
           await beweegNaar(p, rij('F-ZB-2026-0001').getByRole('gridcell').filter({ hasText: /^\s*701[.,]01\s*$/ }).first());   // deels betaald
         },
         // Het openstaande saldo van de deels betaalde factuur (de eerste schijf die proefklant-vullen.py zaait): een gegeven, geen opschrift.
@@ -1626,7 +1626,7 @@ export const FILMS = [
       // 8 · Elke ochtend
       { naam: 'ochtend', kop: { nl: 'Elke ochtend', fr: 'Chaque matin', en: 'Every morning' },
         doe: async (p) => {
-          await p.goto(`${BASIS}/`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(1200);
+          await p.goto(`${BASIS}/`); await p.waitForLoadState('networkidle'); await p.waitForTimeout(700);
           await beweegNaar(p, p.getByRole('row').filter({ hasText: 'HQ-2026-0003' }).first().or(p.getByText(/HQ-2026-0003 ·/).first()).first());
         },
         // De termijn van HQ-2026-0003 (raamafspraak van Polderwacht) en de webaanvraag onder Aanvragen te beslissen: gegevens van de proefklant.
