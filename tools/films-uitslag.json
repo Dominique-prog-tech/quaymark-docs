@@ -2037,5 +2037,241 @@
     "gepubliceerdOp": "2026-11-26T19:50:22.388",
     "gepubliceerdeHash": "0922f8acd022eedd",
     "embed": "https://iframe.mediadelivery.net/embed/814490/1923c1b4-57e7-4041-9b19-e4bbab1be946"
+  },
+  "quaymark-rondleiding-nl": {
+    "film": "quaymark",
+    "taal": "nl-BE",
+    "pagina": null,
+    "lengte": 242.44,
+    "uitvoering": "rondleiding",
+    "routes": [
+      "/aanvragen",
+      "/dossiers/nieuw",
+      "/planning",
+      "/dossiers/{id}",
+      "/facturen"
+    ],
+    "app": {
+      "sha": "4fe3f398869fb984fb931e8f4080b837bc47f4f0",
+      "vuil": false
+    },
+    "titel": "Rondleiding door Quaymark: van opdracht tot factuur",
+    "omschrijving": "Eén survey in Quaymark: de opdracht uit het portaal of uit een opdrachtbrief, de planning, de veldapp aan boord, de verklaring die de kapitein tekent, het rapport met een ontwerp van de AI en de controle, het bewijspakket, de factuur en het startscherm.",
+    "hash": "f92d550c8583ed0a",
+    "guid": "b65009ae-7aab-41e2-aaa9-7d516dda16a9",
+    "hoofdstukken": [
+      {
+        "titel": "Opening",
+        "start": 2.24,
+        "eind": 12.65
+      },
+      {
+        "titel": "De opdracht komt binnen",
+        "start": 17.83,
+        "eind": 43.68
+      },
+      {
+        "titel": "De planning",
+        "start": 48.71,
+        "eind": 59.79
+      },
+      {
+        "titel": "Aan boord",
+        "start": 61.42,
+        "eind": 84.94
+      },
+      {
+        "titel": "De kapitein tekent",
+        "start": 86.47,
+        "eind": 100.44
+      },
+      {
+        "titel": "Het rapport",
+        "start": 104.17,
+        "eind": 163.47
+      },
+      {
+        "titel": "Als het een claim wordt",
+        "start": 172.02,
+        "eind": 183.27
+      },
+      {
+        "titel": "De factuur",
+        "start": 187.5,
+        "eind": 213.73
+      },
+      {
+        "titel": "Elke ochtend",
+        "start": 217.57,
+        "eind": 227.04
+      },
+      {
+        "titel": "Slot",
+        "start": 230.11,
+        "eind": 238.43
+      }
+    ],
+    "thumbnail": "https://vz-11fa6718-bbd.b-cdn.net/b65009ae-7aab-41e2-aaa9-7d516dda16a9/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-10T09:36:39.166",
+    "gepubliceerdeHash": "f92d550c8583ed0a",
+    "embed": "https://iframe.mediadelivery.net/embed/814490/b65009ae-7aab-41e2-aaa9-7d516dda16a9"
+  },
+  "quaymark-rondleiding-fr": {
+    "film": "quaymark",
+    "taal": "fr-BE",
+    "tekst": "fr",
+    "pagina": null,
+    "lengte": 224.2,
+    "uitvoering": "rondleiding",
+    "routes": [
+      "/aanvragen",
+      "/dossiers/nieuw",
+      "/planning",
+      "/dossiers/{id}",
+      "/facturen"
+    ],
+    "app": {
+      "sha": "4fe3f398869fb984fb931e8f4080b837bc47f4f0",
+      "vuil": false
+    },
+    "titel": "Visite guidée de Quaymark : de la mission à la facture",
+    "omschrijving": "Une expertise dans Quaymark : la mission depuis le portail ou une lettre de mission, le planning, l’application de terrain à bord, la déclaration signée par le capitaine, le rapport avec un projet de l’IA et le contrôle, le dossier de preuves, la facture et le tableau de bord.",
+    "hash": "e84243be4257b50f",
+    "guid": "a7ce7136-b803-426d-a2f4-3550c1947fe8",
+    "hoofdstukken": [
+      {
+        "titel": "Ouverture",
+        "start": 2.25,
+        "eind": 11.72
+      },
+      {
+        "titel": "La mission arrive",
+        "start": 16.97,
+        "eind": 40.95
+      },
+      {
+        "titel": "Le planning",
+        "start": 46.1,
+        "eind": 56.59
+      },
+      {
+        "titel": "À bord",
+        "start": 58.22,
+        "eind": 78.85
+      },
+      {
+        "titel": "Le capitaine signe",
+        "start": 80.39,
+        "eind": 92.78
+      },
+      {
+        "titel": "Le rapport",
+        "start": 96.47,
+        "eind": 150.97
+      },
+      {
+        "titel": "Si cela devient une réclamation",
+        "start": 159.56,
+        "eind": 169.02
+      },
+      {
+        "titel": "La facture",
+        "start": 173.25,
+        "eind": 196.69
+      },
+      {
+        "titel": "Chaque matin",
+        "start": 200.51,
+        "eind": 209.68
+      },
+      {
+        "titel": "Fin",
+        "start": 212.75,
+        "eind": 220.2
+      }
+    ],
+    "thumbnail": "https://vz-11fa6718-bbd.b-cdn.net/a7ce7136-b803-426d-a2f4-3550c1947fe8/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-10T09:40:50.809",
+    "gepubliceerdeHash": "e84243be4257b50f",
+    "embed": "https://iframe.mediadelivery.net/embed/814490/a7ce7136-b803-426d-a2f4-3550c1947fe8"
+  },
+  "quaymark-rondleiding-en": {
+    "film": "quaymark",
+    "taal": "en-BE",
+    "tekst": "en",
+    "pagina": null,
+    "lengte": 239.16,
+    "uitvoering": "rondleiding",
+    "routes": [
+      "/aanvragen",
+      "/dossiers/nieuw",
+      "/planning",
+      "/dossiers/{id}",
+      "/facturen"
+    ],
+    "app": {
+      "sha": "4fe3f398869fb984fb931e8f4080b837bc47f4f0",
+      "vuil": false
+    },
+    "titel": "A tour of Quaymark: from instruction to invoice",
+    "omschrijving": "One survey in Quaymark: the instruction from the portal or a letter of instruction, the schedule, the field app on board, the statement the master signs, the report with an AI draft and the check, the evidence package, the invoice and the dashboard.",
+    "hash": "15970d7e0afebea2",
+    "guid": "f9175414-8d5e-4be2-9215-db431af25c0d",
+    "hoofdstukken": [
+      {
+        "titel": "Opening",
+        "start": 2.26,
+        "eind": 12.43
+      },
+      {
+        "titel": "An instruction comes in",
+        "start": 17.64,
+        "eind": 42.95
+      },
+      {
+        "titel": "The schedule",
+        "start": 48.01,
+        "eind": 58.12
+      },
+      {
+        "titel": "On board",
+        "start": 59.77,
+        "eind": 82.56
+      },
+      {
+        "titel": "The master signs",
+        "start": 84.12,
+        "eind": 97.54
+      },
+      {
+        "titel": "The report",
+        "start": 101.47,
+        "eind": 161.58
+      },
+      {
+        "titel": "When it becomes a claim",
+        "start": 169.79,
+        "eind": 180.72
+      },
+      {
+        "titel": "The invoice",
+        "start": 185.03,
+        "eind": 210.97
+      },
+      {
+        "titel": "Every morning",
+        "start": 214.84,
+        "eind": 224.15
+      },
+      {
+        "titel": "Close",
+        "start": 227.25,
+        "eind": 235.14
+      }
+    ],
+    "thumbnail": "https://vz-11fa6718-bbd.b-cdn.net/f9175414-8d5e-4be2-9215-db431af25c0d/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-10T09:45:10.395",
+    "gepubliceerdeHash": "15970d7e0afebea2",
+    "embed": "https://iframe.mediadelivery.net/embed/814490/f9175414-8d5e-4be2-9215-db431af25c0d"
   }
 }
