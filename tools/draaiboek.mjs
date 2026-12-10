@@ -1400,14 +1400,8 @@ export const FILMS = [
           fr: 'pour chaque photo, l\'appareil garde l\'heure, la position GPS et une empreinte numérique.',
           en: 'for each photo, the device stores the time, the GPS position and a digital fingerprint.',
         } },
-      { naam: 'inspreken', kop: { nl: 'Aan boord', fr: 'À bord', en: 'On board' },
-        doe: async (p) => { await toonClip(p, 'inspreken'); },
-        merk: /clip speelt:/,
-        rondleiding: {
-          nl: 'Notities spreekt hij in.',
-          fr: 'Ses notes, il les dicte.',
-          en: 'Notes can be dictated instead of typed.',
-        } },
+      // Hier stond de scène 'inspreken' ("Notities spreekt hij in."), met een clip van een spraaknotitie. Weggelaten op 10/12/2026 (Dominique:
+      // "Zin laten vallen"): die clip vroeg de spraakherkenning van de simulator, met de microfoon van de Mac en audio naar Apple.
       { naam: 'bereik', kop: { nl: 'Aan boord', fr: 'À bord', en: 'On board' },
         doe: async (p) => { await toonClip(p, 'bereik'); },
         merk: /clip speelt:/,
