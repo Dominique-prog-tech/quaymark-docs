@@ -37,7 +37,9 @@ Was bereits auf einer anderen Rechnung steht, zählt nicht mit. Die Tarife komme
 
 ## Den Entwurf anpassen
 
-Ein Entwurf hat noch keine Nummer und lässt sich frei ändern: Kunde, Niederlassung, Datum, Sprache, Referenz und Zeilen. **Zeile hinzufügen** fügt eine Zeile hinzu. Die **Währung** wählen Sie aus derselben Liste wie in der Akte. Einen Entwurf, den Sie nicht brauchen, verwerfen Sie mit **Löschen**, rechts in Rot.
+Ein Entwurf hat noch keine Nummer und lässt sich frei ändern: Kunde, Niederlassung, Datum, Leistungsdatum, Sprache, Referenz und Zeilen. **Zeile hinzufügen** fügt eine Zeile hinzu. Die **Währung** wählen Sie aus derselben Liste wie in der Akte. Einen Entwurf, den Sie nicht brauchen, verwerfen Sie mit **Löschen**, rechts in Rot.
+
+Das **Leistungsdatum** ist der Tag, an dem die Arbeit erbracht wurde. Eine Rechnung aus **Rechnung vorschlagen** erhält den letzten Tag der Leistungen darauf; ohne Leistungen bleibt das Feld leer. Das Datum steht auf der Rechnung und wird über Peppol mitgesendet.
 
 ![Ein Entwurf mit Kunde, Niederlassung, Zeilen und Zeile hinzufügen](images/factuur-de.png "Ein Rechnungsentwurf")
 

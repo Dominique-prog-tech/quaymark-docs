@@ -37,7 +37,9 @@ Ce qui figure déjà sur une autre facture n'est pas repris. Les tarifs viennent
 
 ## Adapter le brouillon
 
-Un brouillon n'a pas encore de numéro et se modifie librement : client, site, date, langue, référence et lignes. **Ajouter une ligne** ajoute une ligne. La **devise** se choisit dans la même liste que sur le dossier. Un brouillon inutile se jette avec **Supprimer**, à droite en rouge.
+Un brouillon n'a pas encore de numéro et se modifie librement : client, site, date, date de la prestation, langue, référence et lignes. **Ajouter une ligne** ajoute une ligne. La **devise** se choisit dans la même liste que sur le dossier. Un brouillon inutile se jette avec **Supprimer**, à droite en rouge.
+
+La **date de la prestation** est le jour où le travail a été fourni. Une facture issue de **Proposer une facture** reçoit le dernier jour des prestations qui y figurent ; sans prestations, le champ reste vide. La date figure sur la facture et est transmise via Peppol.
 
 ![Un Brouillon avec Client, Site, Lignes et Ajouter une ligne](images/factuur-fr.png "Un brouillon de facture")
 

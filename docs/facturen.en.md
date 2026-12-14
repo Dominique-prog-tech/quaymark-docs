@@ -37,7 +37,9 @@ Anything already on another invoice is left out. The rates come from [Rates](tar
 
 ## Adjusting the draft
 
-A draft has no number yet and can be changed freely: customer, office, date, language, reference and lines. **Add line** adds a line. You choose the **currency** from the same list as on the file. A draft you do not need is discarded with **Delete**, on the right in red.
+A draft has no number yet and can be changed freely: customer, office, date, date of supply, language, reference and lines. **Add line** adds a line. You choose the **currency** from the same list as on the file. A draft you do not need is discarded with **Delete**, on the right in red.
+
+The **date of supply** is the day the work was delivered. An invoice from **Propose invoice** gets the last day of the time entries on it; without time entries the field stays empty. The date appears on the invoice and is sent along via Peppol.
 
 ![A Draft with Customer, Office, Lines and Add line](images/factuur-en.png "A draft invoice")
 

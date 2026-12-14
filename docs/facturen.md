@@ -37,7 +37,9 @@ Wat al op een andere factuur staat, telt niet mee. De tarieven komen uit [Tariev
 
 ## Het klad aanpassen
 
-Een klad heeft nog geen nummer en kunt u vrij aanpassen: klant, vestiging, datum, taal, referentie en de regels. Met **Regel toevoegen** zet u er een regel bij. De **munt** kiest u uit dezelfde lijst als op het dossier. Een klad dat u niet nodig hebt, gooit u weg met **Verwijderen**, rechts in het rood.
+Een klad heeft nog geen nummer en kunt u vrij aanpassen: klant, vestiging, datum, datum van de dienst, taal, referentie en de regels. Met **Regel toevoegen** zet u er een regel bij. De **munt** kiest u uit dezelfde lijst als op het dossier. Een klad dat u niet nodig hebt, gooit u weg met **Verwijderen**, rechts in het rood.
+
+De **datum van de dienst** is de dag waarop het werk geleverd werd. Een factuur uit **Factuur voorstellen** krijgt de laatste dag van de prestaties die erop staan; zonder prestaties blijft het veld leeg. De datum staat op de factuur en gaat mee via Peppol.
 
 ![Een Klad met Klant, Vestiging, Regels en Regel toevoegen](images/factuur.png "Een klad-factuur")
 
