@@ -37,6 +37,12 @@ Der Link öffnet eine Seite mit dem Auftrag und den Allgemeinen Geschäftsbeding
 
 Hat der Auftraggeber Zugang zum Auftraggeberportal, sieht er dieselbe Bestätigung bei der Akte und kann auch dort bestätigen oder ablehnen. Danach zeigt das Portal bei der Akte, wer bestätigt oder nicht bestätigt hat, und wann. → [Wie gebe ich einem Auftraggeber Zugang?](hoe/klantenportaal.md)
 
+## Bedingungen im Portal
+
+Hat das Büro Allgemeine Geschäftsbedingungen, akzeptiert der Auftraggeber sie auch, wenn er im Auftraggeberportal einen **Neuen Auftrag** sendet oder ein Angebot **Annimmt**. Die geltende Version steht unter dem Formular, in der Sprache des Auftraggebers. Er setzt das Häkchen bei **Ich akzeptiere die Allgemeinen Geschäftsbedingungen**; ohne Häkchen kann er weder senden noch annehmen. Legen Sie inzwischen eine neue Version fest, sagt das Portal, dass die Bedingungen geändert wurden, und zeigt den neuen Text. Er akzeptiert dann diese Version.
+
+Quaymark speichert, welche Version er akzeptiert hat, mit ihrem Fingerabdruck, seinem Konto, seiner Sprache und dem Zeitpunkt. Sie sehen es auf der Anfrage und im Rahmen **Auftragsbestätigung** der Akte, bei **Durch Angebot bestätigt** oder **Durch Anfrage bestätigt**. Hat das Büro keine Geschäftsbedingungen, ändert sich nichts. Ein Angebot, das Sie selbst annehmen, und eine Anfrage oder ein Angebot von vor dem 14. Dezember 2026 tragen keine Annahme der Bedingungen.
+
 ## Der Stand der Akte
 
 - **Nicht versendet**: Es wurde noch keine Bestätigung versendet.

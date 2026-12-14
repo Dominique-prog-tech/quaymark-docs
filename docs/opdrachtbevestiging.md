@@ -37,6 +37,12 @@ De link opent een pagina met de opdracht en de algemene voorwaarden, in vier tal
 
 Heeft de opdrachtgever toegang tot het opdrachtgeversportaal, dan ziet hij dezelfde bevestiging bij het dossier en kan hij ook daar bevestigen of weigeren. Daarna toont het portaal bij het dossier wie bevestigde of niet bevestigde, en wanneer. → [Hoe geef ik een opdrachtgever toegang?](hoe/klantenportaal.md)
 
+## Voorwaarden in het portaal
+
+Heeft het bureau algemene voorwaarden, dan aanvaardt de opdrachtgever ze ook wanneer hij in het opdrachtgeversportaal een **Nieuwe opdracht** indient of een offerte **Aanvaardt**. De geldende versie staat onder het formulier, in de taal van de opdrachtgever. Hij vinkt **Ik aanvaard de algemene voorwaarden** aan; zonder vinkje kan hij niet indienen of aanvaarden. Legt u intussen een nieuwe versie vast, dan zegt het portaal dat de voorwaarden gewijzigd zijn en toont het de nieuwe tekst. Hij aanvaardt dan die versie.
+
+Quaymark bewaart welke versie hij aanvaardde, met haar vingerafdruk, zijn account, zijn taal en het tijdstip. U ziet het op de fiche van de aanvraag en in het kader **Opdrachtbevestiging** van het dossier, bij **Bevestigd via offerte** of **Bevestigd via aanvraag**. Heeft het bureau geen algemene voorwaarden, dan verandert er niets. Een offerte die u zelf aanvaardt, en een aanvraag of offerte van vóór 14 december 2026, hebben geen aanvaarding van de voorwaarden.
+
 ## De stand op het dossier
 
 - **Niet verstuurd**: er is nog geen bevestiging verstuurd.

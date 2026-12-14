@@ -26,6 +26,7 @@ Un nouveau navire sans numéro OMI ou ENI bloque l'offre : le donneur d'ordre pe
 ## Accepter ou refuser
 
 - Le donneur d'ordre peut accepter ou refuser l'offre dans le **portail des donneurs d'ordre**, tant qu'elle est valable. → [Portail des donneurs d'ordre](relaties.md#portail-des-donneurs-dordre)
+- Si le bureau a des conditions générales, le donneur d'ordre les accepte dans le portail en même temps que l'offre. → [Conditions dans le portail](opdrachtbevestiging.md#conditions-dans-le-portail)
 - Si vous avez reçu la réponse par e-mail ou par téléphone, cliquez vous-même sur **Accepter** ou **Refuser**. Avec Refuser, vous pouvez indiquer un motif ; il figure ensuite sur l'offre.
 - Accepter crée un **dossier** au statut Nouveau, avec le donneur d'ordre, le type d'expertise, le navire, le port et la référence. Quaymark reprend un navire connu (sur son numéro, ou sur un nom que porte un seul navire) ; un nouveau navire reçoit une fiche avec le numéro de l'offre. Une offre plus ancienne avec seulement un nom que Quaymark ne connaît pas devient un dossier sans navire ; le nom figure alors dans une note du **Journal** du dossier, et vous choisissez ou créez le navire dans le dossier. Vous choisissez ensuite l'expert et la planification dans le dossier.
 - Les lignes de l'offre constituent le **forfait** du dossier : la proposition de facture les reprend, et l'indique.

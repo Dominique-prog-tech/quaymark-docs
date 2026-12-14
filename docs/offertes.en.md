@@ -26,6 +26,7 @@ A new vessel without an IMO or ENI number stops the quotation: the principal can
 ## Accepting or declining
 
 - The principal can accept or decline the quotation in the **principal portal**, as long as it is valid. → [Principal portal](relaties.md#principal-portal)
+- If the office has terms and conditions, the principal accepts them in the portal together with the quotation. → [Terms in the portal](opdrachtbevestiging.md#terms-in-the-portal)
 - If you received the answer by email or phone, click **Accept** or **Decline** yourself. With Decline you can give a reason; it then appears on the quotation.
 - Accepting creates a **file** with status New, with the principal, the survey type, the vessel, the port and the reference. Quaymark uses a known vessel (by its number, or by a name that only one vessel carries); a new vessel gets a record with the number from the quotation. An older quotation with only a name Quaymark does not know becomes a file without a vessel; the name is then in a note in the file's **Journal**, and you choose or create the vessel on the file. You then choose the surveyor and the scheduling in the file.
 - The quotation's lines are the file's **flat fee**: the invoice proposal puts them on the invoice, and says so.

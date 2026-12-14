@@ -37,6 +37,12 @@ The link opens a page with the assignment and the general terms and conditions, 
 
 If the principal has access to the principal portal, they see the same confirmation with the file and can also confirm or decline there. Afterwards the portal shows with the file who confirmed or did not confirm, and when. → [How do I give a principal access to the principal portal?](hoe/klantenportaal.md)
 
+## Terms in the portal
+
+If the office has terms and conditions, the principal also accepts them when they submit a **New assignment** or **Accept** a quotation in the principal portal. The version in force is shown below the form, in the principal's language. They tick **I accept the general terms and conditions**; without the tick they cannot submit or accept. If you record a new version in the meantime, the portal says the terms have changed and shows the new text. They then accept that version.
+
+Quaymark keeps the version they accepted, with its fingerprint, their account, their language and the time. You see it on the request and in the **Order confirmation** box of the file, next to **Confirmed by quotation** or **Confirmed by request**. If the office has no terms and conditions, nothing changes. A quotation you accept yourself, and a request or quotation from before 14 December 2026, carry no acceptance of the terms.
+
 ## The status of the file
 
 - **Not sent**: no confirmation has been sent yet.

@@ -37,6 +37,12 @@ Le lien ouvre une page avec la mission et les conditions générales, en quatre 
 
 Si le donneur d'ordre a accès au portail des donneurs d'ordre, il voit la même confirmation dans le dossier et peut aussi y confirmer ou refuser. Ensuite, le portail indique dans le dossier qui a confirmé ou non, et quand. → [Comment donner accès à un donneur d'ordre ?](hoe/klantenportaal.md)
 
+## Conditions dans le portail
+
+Si le bureau a des conditions générales, le donneur d'ordre les accepte aussi lorsqu'il envoie une **Nouvelle mission** ou **Accepte** une offre dans le portail des donneurs d'ordre. La version en vigueur figure sous le formulaire, dans la langue du donneur d'ordre. Il coche **J'accepte les conditions générales** ; sans cette case cochée, il ne peut ni envoyer ni accepter. Si vous enregistrez entre-temps une nouvelle version, le portail indique que les conditions ont changé et affiche le nouveau texte. Il accepte alors cette version.
+
+Quaymark conserve la version qu'il a acceptée, avec son empreinte, son compte, sa langue et le moment. Vous le voyez sur la fiche de la demande et dans le cadre **Confirmation de mission** du dossier, à côté de **Confirmée par l'offre** ou **Confirmée par la demande**. Si le bureau n'a pas de conditions générales, rien ne change. Une offre que vous acceptez vous-même, et une demande ou une offre antérieure au 14 décembre 2026, ne portent pas d'acceptation des conditions.
+
 ## L'état du dossier
 
 - **Non envoyée** : aucune confirmation n'a encore été envoyée.

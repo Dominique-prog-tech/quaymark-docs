@@ -26,6 +26,7 @@ Ein neues Schiff ohne IMO- oder ENI-Nummer hält das Angebot auf: Der Auftraggeb
 ## Annehmen oder ablehnen
 
 - Der Auftraggeber kann das Angebot im **Auftraggeberportal** annehmen oder ablehnen, solange es gültig ist. → [Auftraggeberportal](relaties.md#auftraggeberportal)
+- Hat das Büro Geschäftsbedingungen, akzeptiert der Auftraggeber sie im Portal zusammen mit dem Angebot. → [Bedingungen im Portal](opdrachtbevestiging.md#bedingungen-im-portal)
 - Haben Sie die Antwort per E-Mail oder Telefon erhalten, klicken Sie selbst auf **Annehmen** oder **Ablehnen**. Bei Ablehnen können Sie einen Grund angeben; er steht danach auf dem Angebot.
 - Annehmen legt eine **Akte** mit dem Status Neu an, mit Auftraggeber, Besichtigungsart, Schiff, Hafen und Referenz. Ein bekanntes Schiff übernimmt Quaymark (über die Nummer oder über einen Namen, den nur ein Schiff trägt); ein neues Schiff erhält einen Datensatz mit der Nummer aus dem Angebot. Ein älteres Angebot mit nur einem Namen, den Quaymark nicht kennt, wird zu einer Akte ohne Schiff; der Name steht dann in einer Notiz im **Journal** der Akte, und Sie wählen oder legen das Schiff in der Akte an. Den Sachverständigen und die Planung wählen Sie danach in der Akte.
 - Die Zeilen des Angebots sind die **Pauschale** der Akte: Der Rechnungsvorschlag übernimmt sie und weist darauf hin.

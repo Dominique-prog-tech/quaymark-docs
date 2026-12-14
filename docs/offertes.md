@@ -26,6 +26,7 @@ Een nieuw schip zonder IMO- of ENI-nummer houdt de offerte tegen: de opdrachtgev
 ## Aanvaarden of weigeren
 
 - De opdrachtgever kan de offerte aanvaarden of weigeren in het **opdrachtgeversportaal**, zolang ze geldig is. → [Opdrachtgeversportaal](relaties.md#opdrachtgeversportaal)
+- Heeft het bureau algemene voorwaarden, dan aanvaardt de opdrachtgever die in het portaal samen met de offerte. → [Voorwaarden in het portaal](opdrachtbevestiging.md#voorwaarden-in-het-portaal)
 - Kreeg u het antwoord per mail of telefoon, dan klikt u zelf op **Aanvaarden** of **Weigeren**. Bij Weigeren kunt u een reden opgeven; die staat daarna op de offerte.
 - Aanvaarden maakt een **dossier** met status Nieuw, met de opdrachtgever, de soort survey, het schip, de haven en de referentie. Een gekend schip neemt Quaymark over (op het nummer, of op een naam die maar één schip draagt); een nieuw schip krijgt een fiche met het nummer van de offerte. Een oudere offerte met enkel een naam die Quaymark niet kent, wordt een dossier zonder schip; de naam staat dan in een notitie in het **Journaal** van het dossier, en u kiest of maakt het schip op het dossier. De surveyor en de planning kiest u daarna in het dossier.
 - De regels van de offerte zijn het **forfait** van het dossier: het factuurvoorstel zet ze op de factuur, en dat zegt het voorstel ook.
