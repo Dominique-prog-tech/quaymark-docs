@@ -9,7 +9,7 @@ description: "Des rubriques de l'onglet Rapport à une version figée chez le do
 3. **Relisez le rapport** avec **Rapport (PDF)**. Rien n'est encore enregistré ni envoyé. → [Aperçu du rapport](../dossiers.md#apercu-du-rapport)
 4. **Cliquez sur Émettre le rapport.** Le rapport devient la version 1, avec son empreinte, et ne change plus ensuite. → [Émettre et envoyer le rapport](../dossiers.md#emettre-et-envoyer-le-rapport)
 5. **Faites-le signer** (si votre bureau a un contrat OKSign) : **Faire signer** à côté de la version ; l'expert signe avec eID ou itsme. → [Faire signer le rapport](../dossiers.md#faire-signer-le-rapport)
-6. **Cliquez sur Envoyer.** Le donneur d'ordre reçoit le PDF ; le mail est consigné dans le journal du dossier.
+6. **Cliquez sur Envoyer.** Le donneur d'ordre figure déjà parmi les destinataires ; ajoutez les parties du dossier qui doivent aussi recevoir le rapport. La colonne Envoyé indique ensuite si chaque mail est arrivé. → [Envoyer le rapport](../dossiers.md#envoyer-le-rapport)
 7. **Faut-il corriger quelque chose ?** Utilisez **Émettre une nouvelle version** et indiquez une raison. La version précédente reste conservée.
 
 Voir aussi : [Comment mettre notre logo dans le rapport ?](logo-in-rapport.md)

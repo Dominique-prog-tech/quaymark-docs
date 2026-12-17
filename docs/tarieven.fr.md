@@ -10,7 +10,21 @@ Les tarifs avec lesquels Quaymark propose une facture. Montants hors TVA, en eur
 
 En bas du menu, cliquez sur **Administration**, puis sur la tuile **Tarifs**. Seul l'administrateur du bureau voit cet écran.
 
-![Tarifs avec Par type d'expertise, Par expert et Suppléments](images/tarieven-fr.png "Les tarifs")
+![Tarifs avec Grille tarifaire, Par type d'expertise, Par expert et Suppléments](images/tarieven-fr.png "Les tarifs")
+
+## Grilles tarifaires
+
+En haut figure la **Grille tarifaire** affichée. La première grille vaut **Depuis le début** ; celle qui s'applique aujourd'hui porte **(en vigueur)**, et sous le choix figure sa période de validité.
+
+Vos tarifs changent à une date donnée ? Créez une nouvelle grille :
+
+1. Cliquez sur **Nouveaux tarifs à partir du…** et choisissez le jour où ils entrent en vigueur. Quaymark propose le premier jour du mois suivant.
+2. Cliquez sur **Créer**. La nouvelle grille commence comme une copie des tarifs en vigueur ce jour-là.
+3. Adaptez les montants et cliquez sur **Enregistrer**.
+
+Un dossier est calculé avec la grille de la **date de sa mission**, et sans date avec celle du jour de sa création. Un dossier arrivé en décembre garde ainsi les tarifs de décembre, même s'il n'est facturé qu'en janvier. Une offre est calculée avec la grille de sa date. L'accord-cadre du donneur d'ordre est choisi au même jour.
+
+Une grille reste modifiable. Une grille qui n'est pas encore en vigueur peut être supprimée avec **Supprimer** : les dossiers sont alors calculés avec la grille précédente. La première grille et une grille déjà en vigueur restent. Si vous choisissez un jour déjà passé, la fenêtre vous avertit : un dossier dont la mission date de ce jour ou après recevra les nouveaux tarifs à sa prochaine proposition de facture. Une facture émise ne change jamais.
 
 ## Par type d'expertise
 

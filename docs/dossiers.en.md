@@ -199,7 +199,20 @@ The check refuses nothing. If you issue with findings, the window shows them and
 
 ### Issuing and sending the report
 
-**Issue report** (Report tab, from the status Reporting onwards) opens one window with everything issuing needs. At the top is what prevents it (an open place in a standard sentence, the approval of a second surveyor, a missing image, unsaved sections), all at once: fix it and open the window again. You choose the **Report type**: preliminary report, interim report or final report; Quaymark suggests the type of the previous version, the first time the final report. For a revision the window asks for the reason, without an accepted order confirmation a justification, and with findings from the check the tick that you saw them. If the field app still has a photo or document on its way, the window says so too. Issuing fixes the report as version 1, with its fingerprint (SHA-256): it never changes again. Correcting = **Issue new version**. The type appears in the list of versions, in the PDF file name, in the email subject and in the principal portal; in the report itself, add the field **RapportSoort** (see [Templates](sjablonen.md)). **Send** sends an issued version as a PDF to the principal; the mail is kept in the journal. If the version is signed, the signed PDF is attached, as in the principal portal; the window says which PDF goes, and warns if you send a version that a newer one superseded. Save the sections first: a version only takes saved text.
+**Issue report** (Report tab, from the status Reporting onwards) opens one window with everything issuing needs. At the top is what prevents it (an open place in a standard sentence, the approval of a second surveyor, a missing image, unsaved sections), all at once: fix it and open the window again. You choose the **Report type**: preliminary report, interim report or final report; Quaymark suggests the type of the previous version, the first time the final report. For a revision the window asks for the reason, without an accepted order confirmation a justification, and with findings from the check the tick that you saw them. If the field app still has a photo or document on its way, the window says so too. Issuing fixes the report as version 1, with its fingerprint (SHA-256): it never changes again. Correcting = **Issue new version**. The type appears in the list of versions, in the PDF file name, in the email subject and in the principal portal; in the report itself, add the field **RapportSoort** (see [Templates](sjablonen.md)). **Send** sends an issued version as a PDF to the principal and, if you wish, to other parties; each mail is kept in the journal (see [Sending the report](#sending-the-report)). If the version is signed, the signed PDF is attached, as in the principal portal; the window says which PDF goes, and warns if you send a version that a newer one superseded. Save the sections first: a version only takes saved text.
+
+### Sending the report
+
+**Send** is next to each version in **Issued versions** (**Report** tab, **Issue** part). In the window, the principal is already among the **Recipients**.
+
+- **From the file…** adds a party of the file: with the address of its contact person, otherwise with that of the relation.
+- **Add recipient** adds an empty line for another address.
+
+At most 10 recipients at a time. If an address appears twice, it receives one mail.
+
+Each recipient receives their own mail, with the same subject, the same text and the same PDF: nobody sees the other addresses. If sending fails for one recipient, for instance because of an invalid address, the other mails still go. The window then stays open with only those who received nothing, with the reason below: correct the address and click **Send** again, without mailing anyone twice.
+
+The **Sent** column shows for each recipient how their mail is doing: **Queued**, **Sent**, **Delayed**, **Delivered**, **Bounced** (with the reason below), **Failed** or **Held back** (your office may not mail outside yet). Quaymark asks ADM One each time you open the tab; **Refresh status** asks again. If ADM One does not answer, the column shows **Status unknown**.
 
 ### Signing the report
 

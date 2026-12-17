@@ -10,7 +10,21 @@ De tarieven waarmee Quaymark een factuur voorstelt. Bedragen zonder btw, in euro
 
 Klik onderaan het menu op **Platformbeheer** en dan op de tegel **Tarieven**. Enkel de beheerder van het bureau ziet dit scherm.
 
-![Tarieven met Per soort survey, Per surveyor en Toeslagen](images/tarieven.png "De tarieven")
+![Tarieven met Tarievenlijst, Per soort survey, Per surveyor en Toeslagen](images/tarieven.png "De tarieven")
+
+## Tarievenlijsten
+
+Bovenaan staat de **Tarievenlijst** die u ziet. De eerste lijst geldt **Van bij het begin**; de lijst die vandaag geldt, draagt **(geldt nu)**, en onder de keuze staat van wanneer tot wanneer ze geldt.
+
+Veranderen uw tarieven op een bepaalde dag, maak dan een nieuwe lijst:
+
+1. Klik op **Nieuwe tarieven vanaf…** en kies de dag waarop ze ingaan. Quaymark stelt de eerste dag van de volgende maand voor.
+2. Klik op **Aanmaken**. De nieuwe lijst begint als kopie van de tarieven die op die dag gelden.
+3. Pas de bedragen aan en klik op **Bewaren**.
+
+Een dossier rekent met de lijst van de **datum van zijn opdracht**, en zonder datum met die van de dag waarop het aangemaakt werd. Een dossier dat in december binnenkwam, houdt zo de tarieven van december, ook als het pas in januari gefactureerd wordt. Een offerte rekent met de lijst van haar datum. De raamafspraak van de opdrachtgever wordt op dezelfde dag gekozen.
+
+Een lijst blijft wijzigbaar. Een lijst die nog niet ingegaan is, kunt u **Verwijderen**: dossiers rekenen dan met de lijst ervoor. De eerste lijst en een lijst die al geldt, blijven staan. Kiest u een dag die al voorbij is, dan waarschuwt het venster: een dossier met een opdracht vanaf die dag krijgt de nieuwe tarieven bij zijn volgende factuurvoorstel. Een uitgegeven factuur verandert nooit.
 
 ## Per soort survey
 
