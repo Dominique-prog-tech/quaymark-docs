@@ -26,7 +26,7 @@ De gegevens van één schip.
 ![Het schip KAAIMEEUW met zijn Kenmerken](images/schip.png "Een schip")
 
 - **Schip**: soort (zeevaart of binnenvaart), naam, IMO-nummer, ENI-nummer en vlag. Een zeeschip heeft een **IMO-nummer** (7 cijfers, het laatste is een controlecijfer), een binnenschip een **ENI-nummer** (8 cijfers). Elk nummer komt maar één keer voor, ook in de prullenbak.
-- **Kenmerken**: scheepstype, klassebureau, bouwjaar, brutotonnage, draagvermogen, aantal ruimen en aantal tanks. Het aantal ruimen of tanks bepaalt hoeveel lege rijen een tabel per ruim of tank in een dossier krijgt.
+- **Kenmerken**: scheepstype, klassebureau, bouwjaar, brutotonnage, draagvermogen, aantal ruimen en aantal tanks. Het aantal ruimen of tanks bepaalt hoeveel lege rijen een tabel per ruim of tank in een dossier krijgt, tenzij het schip zijn ruimen en tanks bijhoudt (zie hieronder).
 - Een schip dat u niet meer gebruikt, zet u op **niet actief**: het verdwijnt uit de keuzelijst van nieuwe dossiers en van een aanvraag (behalve als het nummer van de aanvraag overeenkomt). De kolom **Actief** in de lijst toont het.
 - Opent u een schip dat in de prullenbak staat (bijvoorbeeld vanuit een oud dossier), dan zegt de fiche dat bovenaan en is het enkel nog te lezen.
 
@@ -47,7 +47,7 @@ Het tabblad **Ruimen en tanks** houdt per schip de ruimen en tanks bij, zodat ee
 
 **Voorvullen uit de aantallen** maakt Ruim 1 tot het aantal ruimen, en Tank 1 tot het aantal tanks, zoals ingevuld op het tabblad Algemeen. Een naam die al bestaat, slaat het over. Onder **⋯** op een regel staan **Bewerken**, **Hoger** en **Lager** (een plaats hoger of lager in de lijst) en **Verwijderen**; een dubbelklik op een regel opent ze ook.
 
-Een certificaat van ruimkeuring op een dossier van dit schip krijgt meteen een regel per ruim.
+Een certificaat van ruimkeuring op een dossier van dit schip krijgt meteen een regel per ruim. Zo ook een tabel per ruim of per tank (zie [Soorten survey](soorten-survey.md)): een rij per ruim of tank van deze lijst, in deze volgorde, met de naam in de eerste kolom als die tekst is. Kiest u op het dossier een ander schip voor u iets invult, dan volgen de rijen het nieuwe schip; wat u al invulde, blijft staan.
 
 ## Ijkbrief
 

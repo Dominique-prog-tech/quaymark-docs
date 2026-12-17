@@ -26,7 +26,7 @@ Die Daten eines Schiffs.
 ![Schiff KAAIMEEUW mit Merkmale](images/schip-de.png "Ein Schiff")
 
 - **Schiff**: Art (See- oder Binnenschifffahrt), Name, IMO-Nummer, ENI-Nummer und Flagge. Ein Seeschiff hat eine **IMO-Nummer** (7 Ziffern, die letzte ist eine Prüfziffer), ein Binnenschiff eine **ENI-Nummer** (8 Ziffern). Jede Nummer kommt nur einmal vor, auch im Papierkorb.
-- **Merkmale**: Schiffstyp, Klassifikationsgesellschaft, Baujahr, Bruttoraumzahl, Tragfähigkeit, Anzahl Laderäume und Anzahl Tanks. Die Anzahl Laderäume oder Tanks bestimmt, wie viele leere Zeilen eine Tabelle pro Laderaum oder Tank in einer Akte erhält.
+- **Merkmale**: Schiffstyp, Klassifikationsgesellschaft, Baujahr, Bruttoraumzahl, Tragfähigkeit, Anzahl Laderäume und Anzahl Tanks. Die Anzahl Laderäume oder Tanks bestimmt, wie viele leere Zeilen eine Tabelle pro Laderaum oder Tank in einer Akte erhält, es sei denn, das Schiff führt seine Laderäume und Tanks (siehe unten).
 - Ein Schiff, das Sie nicht mehr verwenden, setzen Sie auf **inaktiv**: es verschwindet aus der Auswahlliste neuer Akten und einer Anfrage (außer wenn die Nummer der Anfrage übereinstimmt). Die Spalte **Aktiv** in der Liste zeigt es.
 - Öffnen Sie ein Schiff, das im Papierkorb liegt (zum Beispiel aus einer alten Akte), sagt der Datensatz das oben, und es kann nur noch angesehen werden.
 
@@ -47,7 +47,7 @@ Die Registerkarte **Laderäume und Tanks** führt pro Schiff die Laderäume und 
 
 **Aus den Anzahlen vorausfüllen** legt Laderaum 1 bis zur Anzahl Laderäume und Tank 1 bis zur Anzahl Tanks an, wie in der Registerkarte Allgemein eingetragen. Ein bereits vorhandener Name wird übersprungen. Unter **⋯** in einer Zeile stehen **Bearbeiten**, **Nach oben** und **Nach unten** (eine Stelle höher oder tiefer in der Liste) und **Löschen**; ein Doppelklick auf eine Zeile öffnet sie ebenfalls.
 
-Eine Laderaumbescheinigung in einer Akte dieses Schiffs erhält sofort eine Zeile pro Laderaum.
+Eine Laderaumbescheinigung in einer Akte dieses Schiffs erhält sofort eine Zeile pro Laderaum. Ebenso eine Tabelle pro Laderaum oder pro Tank (siehe [Besichtigungsarten](soorten-survey.md)): eine Zeile pro Laderaum oder Tank dieser Liste, in dieser Reihenfolge, mit dem Namen in der ersten Spalte, wenn diese Text ist. Wählen Sie in der Akte ein anderes Schiff, bevor Sie etwas ausfüllen, folgen die Zeilen dem neuen Schiff; was Sie bereits ausgefüllt haben, bleibt.
 
 ## Eichschein
 

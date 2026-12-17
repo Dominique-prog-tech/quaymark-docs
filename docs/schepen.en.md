@@ -26,7 +26,7 @@ The details of one vessel.
 ![The vessel KAAIMEEUW with its Particulars](images/schip-en.png "A vessel")
 
 - **Vessel**: kind (seagoing or inland), name, IMO number, ENI number and flag. A seagoing vessel has an **IMO number** (7 digits, the last one is a check digit), an inland vessel an **ENI number** (8 digits). Each number occurs only once, the recycle bin included.
-- **Particulars**: ship type, classification society, year built, gross tonnage, deadweight, number of holds and number of tanks. The number of holds or tanks determines how many empty rows a table per hold or tank gets in a file.
+- **Particulars**: ship type, classification society, year built, gross tonnage, deadweight, number of holds and number of tanks. The number of holds or tanks determines how many empty rows a table per hold or tank gets in a file, unless the vessel keeps its holds and tanks (see below).
 - Set a vessel you no longer use to **inactive**: it disappears from the choice list of new files and of a request (unless the number in the request matches). The **Active** column in the list shows it.
 - If you open a vessel that is in the recycle bin (for example from an old file), the record says so at the top and it can only be viewed.
 
@@ -47,7 +47,7 @@ The **Holds and tanks** tab keeps the holds and tanks per vessel, so that a next
 
 **Prefill from the counts** creates Hold 1 up to the number of holds, and Tank 1 up to the number of tanks, as filled in on the General tab. A name that already exists is skipped. Under **⋯** on a row you find **Edit**, **Move up** and **Move down** (one place up or down in the list) and **Delete**; a double-click on a row opens it too.
 
-A hold inspection certificate on a file of this vessel immediately gets one line per hold.
+A hold inspection certificate on a file of this vessel immediately gets one line per hold. So does a table per hold or per tank (see [Survey types](soorten-survey.md)): a row per hold or tank of this list, in this order, with the name in the first column if that is text. If you choose another vessel on the file before filling anything in, the rows follow the new vessel; what you already filled in stays.
 
 ## Gauging certificate
 

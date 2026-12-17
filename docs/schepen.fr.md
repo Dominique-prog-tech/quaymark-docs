@@ -26,7 +26,7 @@ Les données d'un navire.
 ![Le navire KAAIMEEUW et ses Caractéristiques](images/schip-fr.png "Un navire")
 
 - **Navire** : type (maritime ou intérieure), nom, numéro OMI, numéro ENI et pavillon. Un navire de mer a un **numéro OMI** (7 chiffres, le dernier est un chiffre de contrôle), un bateau de navigation intérieure un **numéro ENI** (8 chiffres). Chaque numéro n'apparaît qu'une fois, corbeille comprise.
-- **Caractéristiques** : type de navire, société de classification, année de construction, jauge brute, port en lourd, nombre de cales et nombre de soutes. Le nombre de cales ou de soutes détermine combien de lignes vides un tableau par cale ou par soute reçoit dans un dossier.
+- **Caractéristiques** : type de navire, société de classification, année de construction, jauge brute, port en lourd, nombre de cales et nombre de soutes. Le nombre de cales ou de soutes détermine combien de lignes vides un tableau par cale ou par soute reçoit dans un dossier, sauf si le navire tient à jour ses cales et soutes (voir plus bas).
 - Un navire que vous n'utilisez plus passe en **non actif** : il disparaît de la liste de choix des nouveaux dossiers et d'une demande (sauf si le numéro de la demande correspond). La colonne **Actif** de la liste l'indique.
 - Si vous ouvrez un navire qui se trouve dans la corbeille (par exemple depuis un ancien dossier), la fiche l'indique en haut et il ne peut plus qu'être consulté.
 
@@ -47,7 +47,7 @@ L'onglet **Cales et citernes** conserve par navire les cales et citernes, pour q
 
 **Préremplir depuis les nombres** crée Cale 1 jusqu'au nombre de cales, et Citerne 1 jusqu'au nombre de citernes, tels qu'indiqués dans l'onglet Général. Un nom qui existe déjà est ignoré. Sous **⋯** sur une ligne se trouvent **Modifier**, **Monter** et **Descendre** (une place plus haut ou plus bas dans la liste) et **Supprimer** ; un double-clic sur une ligne l'ouvre aussi.
 
-Un certificat d'inspection des cales sur un dossier de ce navire reçoit directement une ligne par cale.
+Un certificat d'inspection des cales sur un dossier de ce navire reçoit directement une ligne par cale. Il en va de même pour un tableau par cale ou par soute (voir [Types d'expertise](soorten-survey.md)) : une ligne par cale ou soute de cette liste, dans cet ordre, avec le nom dans la première colonne si elle est de type texte. Si vous choisissez un autre navire sur le dossier avant d'avoir rien rempli, les lignes suivent le nouveau navire ; ce que vous avez déjà rempli reste.
 
 ## Certificat de jaugeage
 
