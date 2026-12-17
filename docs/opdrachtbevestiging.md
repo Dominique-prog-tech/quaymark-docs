@@ -29,7 +29,7 @@ Bovenaan de dossierfiche staat het kader **Opdrachtbevestiging**, met de stand v
 
 De opdrachtgever krijgt een mail met een link. De link werkt 14 dagen. **Opnieuw versturen** maakt een nieuwe link en trekt de vorige in; **Intrekken** maakt de link ongeldig zonder een nieuwe te sturen.
 
-De bevestiging beschrijft de opdracht: het dossiernummer, de soort survey, het schip, de haven, de datum, de referentie van de opdrachtgever, het tarief en de omschrijving. Het tarief komt uit de aanvaarde offerte, anders uit de raamafspraak met de opdrachtgever, anders uit de tarieven van het bureau. → [Tarieven](tarieven.md)
+De bevestiging beschrijft de opdracht: het dossiernummer, de soort survey, het schip, de haven, de datum, de referentie van de opdrachtgever, het tarief en de omschrijving. Het tarief komt uit de aanvaarde offerte, anders uit de raamafspraak met de opdrachtgever, anders uit de tarieven van het bureau. Tarieven en raamafspraak staan in euro, en zo staat het tarief ook in de bevestiging. Is de munt van het dossier geen euro, dan komt het bedrag in die munt erbij als indicatie, met de koers van de ECB van die dag: de factuur rekent later om met de koers van haar eigen dag. Een offerte staat al in de munt van het dossier. → [Tarieven](tarieven.md)
 
 ## Wat de opdrachtgever ziet
 

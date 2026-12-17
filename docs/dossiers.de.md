@@ -40,7 +40,7 @@ Eine gespeicherte Akte hat diese Registerkarten: **Parteien**, **Dokumente** (in
 
 ### Abgeschlossen oder storniert
 
-Setzen Sie eine Akte auf **Abgeschlossen**, zeigt Quaymark zuerst, was noch offen ist: kein ausgestellter Bericht, noch nicht abgerechnete Arbeit (mit dem geschätzten Betrag, wie unter [Abzurechnen](facturen.md)), offene Aufgaben im Journal, eine noch laufende Unterzeichnung. Sie wählen **Trotzdem abschließen** oder **Abbrechen**, um sie zuerst fertigzustellen; der Status bleibt dann unverändert. Ist nichts offen, wird die Akte sofort abgeschlossen.
+Setzen Sie eine Akte auf **Abgeschlossen**, zeigt Quaymark zuerst, was noch offen ist: kein ausgestellter Bericht, noch nicht abgerechnete Arbeit (mit dem geschätzten Betrag, wie unter [Abzurechnen](facturen.md); gibt es heute keinen Kurs für die Währung der Akte, sagt Quaymark, dass der Betrag unbekannt ist), offene Aufgaben im Journal, eine noch laufende Unterzeichnung. Sie wählen **Trotzdem abschließen** oder **Abbrechen**, um sie zuerst fertigzustellen; der Status bleibt dann unverändert. Ist nichts offen, wird die Akte sofort abgeschlossen.
 
 Eine **abgeschlossene** oder **stornierte** Akte ist festgelegt. Ein Kasten oben sagt es, mit dem **Status**. Die Blöcke der Registerkarte **Allgemein** und die **Parteien** sind nur noch lesbar, und **Bestätigung senden** und **Löschen** erscheinen nicht mehr. Muss dennoch etwas geändert werden, setzen Sie den Status zurück (zum Beispiel auf Berichterstellung) und klicken Sie auf **Speichern**: Die Akte ist dann wieder offen. Erneutes Abschließen setzt ein neues Abschlussdatum, und jeder Schritt steht im Verlauf.
 
@@ -431,7 +431,7 @@ Was Quaymark nicht zuordnen konnte, steht im Rahmen:
 - ein Schiff, das es noch nicht gibt: Es wird beim Speichern angelegt, mit dem gelesenen Namen und der IMO- oder ENI-Nummer. Hat Quaymark keine Nummer gelesen, geben Sie darunter die **Art** und die **IMO-Nummer** oder **ENI-Nummer** ein. **Nicht anlegen** lässt es weg; wählen Sie selbst ein Schiff, gilt dieses;
 - ein Hafen, der nicht unter Ihren Häfen ist, oder ein gewünschter Tag ohne Uhrzeit.
 
-Sobald Auftraggeber und Schiff gewählt sind, zeigt das Formular schon vor dem Speichern die möglichen Interessenkonflikte und welcher Tarif gilt (die Rahmenvereinbarung mit dem Auftraggeber, sonst die Tarife des Büros). Das gilt für jede neue Akte.
+Sobald Auftraggeber und Schiff gewählt sind, zeigt das Formular schon vor dem Speichern die möglichen Interessenkonflikte und welcher Tarif gilt (die Rahmenvereinbarung mit dem Auftraggeber, sonst die Tarife des Büros). Ist die Währung der Akte nicht der Euro, steht der Tarif in Euro mit dem Betrag in dieser Währung als Richtwert, wie in der [Auftragsbestätigung](opdrachtbevestiging.md). Das gilt für jede neue Akte.
 
 ## Interessenkonflikte
 

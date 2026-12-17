@@ -29,7 +29,7 @@ At the top of the file record is the **Order confirmation** box, with the status
 
 The principal receives an email with a link. The link is valid for 14 days. **Send again** creates a new link and withdraws the previous one; **Withdraw** invalidates the link without sending a new one.
 
-The confirmation describes the assignment: the file number, the survey type, the vessel, the port, the date, the principal's reference, the rate and the description. The rate comes from the accepted quotation, otherwise from the framework agreement with the principal, otherwise from the office's rates. → [Rates](tarieven.md)
+The confirmation describes the assignment: the file number, the survey type, the vessel, the port, the date, the principal's reference, the rate and the description. The rate comes from the accepted quotation, otherwise from the framework agreement with the principal, otherwise from the office's rates. Rates and framework agreement are in euros, and that is how the rate appears in the confirmation. If the file's currency is not the euro, the amount in that currency is added as an indication, with the ECB rate of that day: the invoice later converts at the rate of its own day. A quotation is already in the currency of the file. → [Rates](tarieven.md)
 
 ## What the principal sees
 

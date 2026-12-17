@@ -40,7 +40,7 @@ Un dossier enregistré a ces onglets : **Parties**, **Documents** (dans des rép
 
 ### Clôturé ou annulé
 
-Si vous passez un dossier à **Clôturé**, Quaymark affiche d'abord ce qui reste ouvert : aucun rapport émis, du travail pas encore facturé (avec le montant estimé, comme dans [À facturer](facturen.md)), des tâches ouvertes dans le journal, une signature encore en cours. Vous choisissez **Clôturer quand même**, ou **Annuler** pour terminer d'abord ; le statut reste alors inchangé. S'il n'y a rien d'ouvert, le dossier se clôture directement.
+Si vous passez un dossier à **Clôturé**, Quaymark affiche d'abord ce qui reste ouvert : aucun rapport émis, du travail pas encore facturé (avec le montant estimé, comme dans [À facturer](facturen.md) ; s'il n'y a pas de taux aujourd'hui pour la devise du dossier, Quaymark indique que le montant est inconnu), des tâches ouvertes dans le journal, une signature encore en cours. Vous choisissez **Clôturer quand même**, ou **Annuler** pour terminer d'abord ; le statut reste alors inchangé. S'il n'y a rien d'ouvert, le dossier se clôture directement.
 
 Un dossier **clôturé** ou **annulé** est figé. Un encadré en haut l'indique, avec le **Statut**. Les blocs de l'onglet **Général** et les **Parties** ne sont plus que consultables, et **Envoyer la confirmation** et **Supprimer** n'apparaissent plus. S'il faut tout de même modifier quelque chose, remettez le statut en arrière (par exemple sur Rapport) et cliquez sur **Enregistrer** : le dossier est alors de nouveau ouvert. Le clôturer à nouveau fixe une nouvelle date de clôture, et chaque étape figure dans l'historique.
 
@@ -431,7 +431,7 @@ Ce que Quaymark n'a pas pu relier figure dans le cadre :
 - un navire qui n'existe pas encore : il est créé à l'enregistrement, avec le nom lu et le numéro IMO ou ENI. Si Quaymark n'a pas lu de numéro, indiquez en dessous le **Type** et le **Numéro OMI** ou le **Numéro ENI**. **Ne pas créer** l'écarte ; si vous choisissez vous-même un navire, c'est celui-là qui compte ;
 - un port absent de vos ports, ou un jour souhaité sans heure.
 
-Dès que le donneur d'ordre et le navire sont choisis, le formulaire affiche déjà avant l'enregistrement les conflits d'intérêts possibles et le tarif applicable (l'accord-cadre avec le donneur d'ordre, sinon les tarifs du bureau). Cela vaut pour chaque nouveau dossier.
+Dès que le donneur d'ordre et le navire sont choisis, le formulaire affiche déjà avant l'enregistrement les conflits d'intérêts possibles et le tarif applicable (l'accord-cadre avec le donneur d'ordre, sinon les tarifs du bureau). Si la devise du dossier n'est pas l'euro, le tarif est en euros avec le montant dans cette devise à titre indicatif, comme dans la [confirmation de mission](opdrachtbevestiging.md). Cela vaut pour chaque nouveau dossier.
 
 ## Conflits d'intérêts
 

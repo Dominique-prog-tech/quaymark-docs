@@ -29,7 +29,7 @@ En haut de la fiche du dossier se trouve le cadre **Confirmation de mission**, a
 
 Le donneur d'ordre reçoit un e-mail avec un lien. Le lien est valable 14 jours. **Renvoyer** crée un nouveau lien et retire le précédent ; **Retirer** invalide le lien sans en envoyer un nouveau.
 
-La confirmation décrit la mission : le numéro de dossier, le type d'expertise, le navire, le port, la date, la référence du donneur d'ordre, le tarif et la description. Le tarif provient de l'offre acceptée, sinon de l'accord-cadre avec le donneur d'ordre, sinon des tarifs du bureau. → [Tarifs](tarieven.md)
+La confirmation décrit la mission : le numéro de dossier, le type d'expertise, le navire, le port, la date, la référence du donneur d'ordre, le tarif et la description. Le tarif provient de l'offre acceptée, sinon de l'accord-cadre avec le donneur d'ordre, sinon des tarifs du bureau. Les tarifs et l'accord-cadre sont en euros, et le tarif figure ainsi dans la confirmation. Si la devise du dossier n'est pas l'euro, le montant dans cette devise est ajouté à titre indicatif, avec le taux de la BCE du jour : la facture convertit plus tard au taux de son propre jour. Une offre est déjà dans la devise du dossier. → [Tarifs](tarieven.md)
 
 ## Ce que voit le donneur d'ordre
 

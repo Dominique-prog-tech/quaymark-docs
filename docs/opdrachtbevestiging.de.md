@@ -29,7 +29,7 @@ Oben auf der Akte steht der Rahmen **Auftragsbestätigung** mit dem Stand der Ak
 
 Der Auftraggeber erhält eine E-Mail mit einem Link. Der Link ist 14 Tage gültig. **Erneut senden** erstellt einen neuen Link und zieht den vorherigen zurück; **Zurückziehen** macht den Link ungültig, ohne einen neuen zu senden.
 
-Die Bestätigung beschreibt den Auftrag: die Aktennummer, die Besichtigungsart, das Schiff, den Hafen, das Datum, die Referenz des Auftraggebers, den Tarif und die Beschreibung. Der Tarif stammt aus dem angenommenen Angebot, sonst aus der Rahmenvereinbarung mit dem Auftraggeber, sonst aus den Tarifen des Büros. → [Tarife](tarieven.md)
+Die Bestätigung beschreibt den Auftrag: die Aktennummer, die Besichtigungsart, das Schiff, den Hafen, das Datum, die Referenz des Auftraggebers, den Tarif und die Beschreibung. Der Tarif stammt aus dem angenommenen Angebot, sonst aus der Rahmenvereinbarung mit dem Auftraggeber, sonst aus den Tarifen des Büros. Tarife und Rahmenvereinbarung sind in Euro, und so steht der Tarif auch in der Bestätigung. Ist die Währung der Akte nicht der Euro, kommt der Betrag in dieser Währung als Richtwert hinzu, mit dem EZB-Kurs des Tages: Die Rechnung rechnet später zum Kurs ihres eigenen Tages um. Ein Angebot steht bereits in der Währung der Akte. → [Tarife](tarieven.md)
 
 ## Was der Auftraggeber sieht
 

@@ -40,7 +40,7 @@ Een bewaard dossier heeft deze tabbladen: **Partijen**, **Documenten** (in mappe
 
 ### Afgesloten of geannuleerd
 
-Zet u een dossier op **Afgesloten**, dan toont Quaymark eerst wat er nog openstaat: geen uitgegeven rapport, werk dat nog niet gefactureerd is (met het geraamde bedrag, zoals bij [Te factureren](facturen.md)), open taken in het journaal, een ondertekening die nog loopt. U kiest **Toch afsluiten**, of **Annuleren** om het eerst af te werken; de status blijft dan zoals hij was. Staat er niets open, dan sluit het dossier meteen af.
+Zet u een dossier op **Afgesloten**, dan toont Quaymark eerst wat er nog openstaat: geen uitgegeven rapport, werk dat nog niet gefactureerd is (met het geraamde bedrag, zoals bij [Te factureren](facturen.md); is er vandaag geen koers voor de munt van het dossier, dan zegt Quaymark dat het bedrag onbekend is), open taken in het journaal, een ondertekening die nog loopt. U kiest **Toch afsluiten**, of **Annuleren** om het eerst af te werken; de status blijft dan zoals hij was. Staat er niets open, dan sluit het dossier meteen af.
 
 Een **afgesloten** of **geannuleerd** dossier ligt vast. Bovenaan staat een vak dat het zegt, met de **Status**. De blokken van het tabblad **Algemeen** en de **Partijen** zijn enkel nog te lezen, en **Bevestiging versturen** en **Verwijderen** staan er niet meer. Moet er toch iets veranderen, zet de status dan terug (bijvoorbeeld naar Rapportage) en klik op **Bewaren**: het dossier is dan weer open. Opnieuw afsluiten zet een nieuwe afsluitdatum, en elke stap staat in de historiek.
 
@@ -431,7 +431,7 @@ Wat Quaymark niet kon koppelen, staat in het kader:
 - een schip dat nog niet bestaat: dat wordt aangemaakt bij het bewaren, met de gelezen naam en het IMO- of ENI-nummer. Las Quaymark geen nummer, dan vult u eronder de **Soort** en het **IMO-nummer** of **ENI-nummer** in. **Niet aanmaken** laat het weg; kiest u zelf een schip, dan geldt dat;
 - een haven die niet bij uw havens staat, of een gewenste dag zonder uur.
 
-Zodra opdrachtgever en schip gekozen zijn, toont het formulier al vóór het bewaren de mogelijke belangenconflicten en welk tarief geldt (de raamafspraak met de opdrachtgever, anders de tarieven van het bureau). Dat geldt voor elk nieuw dossier.
+Zodra opdrachtgever en schip gekozen zijn, toont het formulier al vóór het bewaren de mogelijke belangenconflicten en welk tarief geldt (de raamafspraak met de opdrachtgever, anders de tarieven van het bureau). Is de munt van het dossier geen euro, dan staat het tarief in euro met het bedrag in die munt als indicatie, zoals in de [opdrachtbevestiging](opdrachtbevestiging.md). Dat geldt voor elk nieuw dossier.
 
 ## Belangenconflicten
 

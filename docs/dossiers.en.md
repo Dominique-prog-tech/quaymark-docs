@@ -40,7 +40,7 @@ A saved file has these tabs: **Parties**, **Documents** (in folders, those of th
 
 ### Closed or cancelled
 
-When you set a file to **Closed**, Quaymark first shows what is still open: no issued report, work not yet invoiced (with the estimated amount, as under [To invoice](facturen.md)), open tasks in the journal, a signature still pending. You choose **Close anyway**, or **Cancel** to finish it first; the status then stays as it was. If nothing is open, the file closes straight away.
+When you set a file to **Closed**, Quaymark first shows what is still open: no issued report, work not yet invoiced (with the estimated amount, as under [To invoice](facturen.md); if there is no rate today for the file's currency, Quaymark says the amount is unknown), open tasks in the journal, a signature still pending. You choose **Close anyway**, or **Cancel** to finish it first; the status then stays as it was. If nothing is open, the file closes straight away.
 
 A **closed** or **cancelled** file is fixed. A box at the top says so, with the **Status**. The blocks of the **General** tab and the **Parties** can only be read, and **Send confirmation** and **Delete** are no longer there. If something still has to change, set the status back (for example to Reporting) and click **Save**: the file is then open again. Closing it again sets a new closing date, and every step is in the history.
 
@@ -431,7 +431,7 @@ What Quaymark could not link is shown in the box:
 - a vessel that does not exist yet: it is created when saving, with the name and the IMO or ENI number that were read. If Quaymark read no number, enter the **Kind** and the **IMO number** or **ENI number** below it. **Do not create** leaves it out; if you choose a vessel yourself, that one applies;
 - a port that is not among your ports, or a requested day without a time.
 
-As soon as principal and vessel are chosen, the form shows, before saving, the possible conflicts of interest and which rate applies (the framework agreement with the principal, otherwise the office's rates). This applies to every new file.
+As soon as principal and vessel are chosen, the form shows, before saving, the possible conflicts of interest and which rate applies (the framework agreement with the principal, otherwise the office's rates). If the file's currency is not the euro, the rate is in euros with the amount in that currency as an indication, as in the [order confirmation](opdrachtbevestiging.md). This applies to every new file.
 
 ## Conflicts of interest
 
