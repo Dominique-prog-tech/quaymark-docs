@@ -30,7 +30,7 @@ Jeder Benutzer des Büros sieht die Rechnungen; Erstellen und Ausstellen erforde
 Quaymark erstellt einen Entwurf für den Auftraggeber der Akte:
 
 - hat die Besichtigungsart eine **Pauschale**, eine Zeile mit diesem Betrag;
-- sonst pro Sachverständigen eine Zeile mit seinen Stunden mal seinem Stundensatz, und eine eigene Zeile für den Zuschlag (Wochenende, Feiertag oder Nacht), wo er gilt;
+- sonst pro Sachverständigen eine Zeile mit seinen Stunden mal seinem Stundensatz, und eine eigene Zeile für den Zuschlag (Wochenende, Feiertag oder Nacht), wo er gilt, der Nachtzuschlag nur für die Stunden in der Nacht;
 - danach die Kosten, die auf **Weiterberechnen** stehen.
 
 Was bereits auf einer anderen Rechnung steht, zählt nicht mit. Die Tarife kommen aus [Tarife](tarieven.md). Fehlt ein Stundensatz, steht die Zeile auf 0,00 und Quaymark weist darauf hin.

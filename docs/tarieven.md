@@ -22,7 +22,7 @@ Een surveyor kan een eigen **Uurtarief** hebben. Dat gaat voor op het uurtarief 
 
 ## Toeslagen
 
-Een toeslag in procent voor het **weekend**, een **feestdag** en de **nacht**. De nacht loopt van **Nacht vanaf** tot **Nacht tot** (standaard van 20:00 tot 06:00). Geldt er meer dan één toeslag, dan telt de hoogste; ze worden niet opgeteld.
+Een toeslag in procent voor het **weekend**, een **feestdag** en de **nacht**. De nacht loopt van **Nacht vanaf** tot **Nacht tot** (standaard van 20:00 tot 06:00). Weekend en feestdag gelden voor de hele prestatie (de dag waarop ze begint), de nachttoeslag enkel voor de uren in de nacht: een prestatie van 18:00 tot 21:00 krijgt één uur nachttoeslag. Gelden er twee, dan telt de hoogste; ze worden niet opgeteld.
 
 ## Raamafspraken
 

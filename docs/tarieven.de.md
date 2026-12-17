@@ -22,7 +22,7 @@ Ein Sachverständiger kann einen eigenen **Stundensatz** haben. Er gilt vor dem 
 
 ## Zuschläge
 
-Ein Zuschlag in Prozent für das **Wochenende**, einen **Feiertag** und die **Nacht**. Die Nacht läuft von **Nacht ab** bis **Nacht bis** (standardmäßig von 20:00 bis 06:00). Gilt mehr als ein Zuschlag, zählt der höchste; sie werden nicht addiert.
+Ein Zuschlag in Prozent für das **Wochenende**, einen **Feiertag** und die **Nacht**. Die Nacht läuft von **Nacht ab** bis **Nacht bis** (standardmäßig von 20:00 bis 06:00). Wochenende und Feiertag gelten für die ganze Leistung (der Tag, an dem sie beginnt), der Nachtzuschlag nur für die Stunden in der Nacht: Eine Leistung von 18:00 bis 21:00 erhält eine Stunde Nachtzuschlag. Gelten zwei, zählt der höchste; sie werden nicht addiert.
 
 ## Rahmenvereinbarungen
 

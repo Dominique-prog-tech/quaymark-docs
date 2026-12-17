@@ -30,7 +30,7 @@ Every user of the office sees the invoices; drafting and issuing them requires a
 Quaymark creates a draft for the principal of the file:
 
 - if the survey type has a **fixed fee**, one line with that amount;
-- otherwise one line per surveyor with their hours times their hourly rate, and a separate line for the surcharge (weekend, public holiday or night) where it applies;
+- otherwise one line per surveyor with their hours times their hourly rate, and a separate line for the surcharge (weekend, public holiday or night) where it applies, the night surcharge only for the hours at night;
 - then the expenses marked **Recharge**.
 
 Anything already on another invoice is left out. The rates come from [Rates](tarieven.md). If an hourly rate is missing, the line is at 0.00 and Quaymark says so.

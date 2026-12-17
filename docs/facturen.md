@@ -30,7 +30,7 @@ Elke gebruiker van het bureau ziet de facturen; opmaken en uitgeven vraagt een a
 Quaymark maakt een klad voor de opdrachtgever van het dossier:
 
 - heeft de soort survey een **forfait**, dan komt er één regel met dat bedrag;
-- anders komt er per surveyor een regel met zijn uren maal zijn uurtarief, en een aparte regel voor de toeslag (weekend, feestdag of nacht) waar die geldt;
+- anders komt er per surveyor een regel met zijn uren maal zijn uurtarief, en een aparte regel voor de toeslag (weekend, feestdag of nacht) waar die geldt, de nachttoeslag enkel voor de uren in de nacht;
 - daarna de kosten die u op **Doorrekenen** zette.
 
 Wat al op een andere factuur staat, telt niet mee. De tarieven komen uit [Tarieven](tarieven.md). Ontbreekt er een uurtarief, dan staat de regel op 0,00 en zegt Quaymark het.

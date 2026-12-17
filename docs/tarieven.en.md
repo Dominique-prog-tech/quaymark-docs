@@ -22,7 +22,7 @@ A surveyor can have an own **Hourly rate**. It takes precedence over the hourly 
 
 ## Surcharges
 
-A surcharge as a percentage for **weekends**, **public holidays** and **nights**. The night runs from **Night from** to **Night until** (by default from 20:00 to 06:00). If more than one surcharge applies, the highest counts; they are not added up.
+A surcharge as a percentage for **weekends**, **public holidays** and **nights**. The night runs from **Night from** to **Night until** (by default from 20:00 to 06:00). Weekend and public holiday apply to the whole time entry (the day it starts), the night surcharge only to the hours at night: a time entry from 18:00 to 21:00 gets one hour of night surcharge. If two apply, the highest counts; they are not added up.
 
 ## Framework agreements
 

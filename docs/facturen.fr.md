@@ -30,7 +30,7 @@ Chaque utilisateur du bureau voit les factures ; les établir et les émettre de
 Quaymark crée un brouillon pour le donneur d'ordre du dossier :
 
 - si le type d'expertise a un **forfait**, une ligne avec ce montant ;
-- sinon une ligne par expert avec ses heures multipliées par son tarif horaire, et une ligne distincte pour le supplément (week-end, jour férié ou nuit) lorsqu'il s'applique ;
+- sinon une ligne par expert avec ses heures multipliées par son tarif horaire, et une ligne distincte pour le supplément (week-end, jour férié ou nuit) lorsqu'il s'applique, le supplément de nuit uniquement pour les heures de nuit ;
 - ensuite les frais marqués **Refacturer**.
 
 Ce qui figure déjà sur une autre facture n'est pas repris. Les tarifs viennent de [Tarifs](tarieven.md). S'il manque un tarif horaire, la ligne est à 0,00 et Quaymark le signale.

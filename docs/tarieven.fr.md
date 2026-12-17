@@ -22,7 +22,7 @@ Un expert peut avoir son propre **Tarif horaire**. Il prime sur le tarif horaire
 
 ## Suppléments
 
-Un supplément en pourcentage pour le **week-end**, un **jour férié** et la **nuit**. La nuit va de **Nuit à partir de** à **Nuit jusqu'à** (par défaut de 20:00 à 06:00). S'il y a plusieurs suppléments, le plus élevé s'applique ; ils ne s'additionnent pas.
+Un supplément en pourcentage pour le **week-end**, un **jour férié** et la **nuit**. La nuit va de **Nuit à partir de** à **Nuit jusqu'à** (par défaut de 20:00 à 06:00). Le week-end et le jour férié s'appliquent à toute la prestation (le jour où elle commence), le supplément de nuit uniquement aux heures de nuit : une prestation de 18:00 à 21:00 reçoit une heure de supplément de nuit. Si deux s'appliquent, le plus élevé compte ; ils ne s'additionnent pas.
 
 ## Accords-cadres
 
