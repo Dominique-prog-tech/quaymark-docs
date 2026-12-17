@@ -89,7 +89,7 @@ An invoice takes the currency of the [file](dossiers.md). If that is not the eur
 - the **proposal** converts the [rates](tarieven.md), which are in euros, into the currency of the file, at the reference rate of the European Central Bank (ECB). Quaymark tells you which rate it used. Costs are entered in the currency of the file: they are not converted;
 - on **issuing**, Quaymark fixes the rate of the invoice date: the last one the ECB published on or before that day. The invoice states the **equivalent in euros**: excluding VAT, the VAT and including VAT, with the rate and its date. The rate and the equivalent also appear on the invoice in Quaymark;
 - the **revenue** on the home page counts in euros, at the rate of each invoice;
-- **Peppol** cannot send the invoice yet: the **Peppol** block says so straight away, without a button. Send the invoice [by email](#sending-by-email) instead.
+- the invoice can also go through **Peppol**: the VAT is then also sent in euros, at the rate shown on the invoice. That is the same amount as the equivalent on the invoice.
 
 Without a rate (the ECB rate is temporarily unavailable), Quaymark does not issue the invoice and says so. Try again later: Quaymark never calculates with an estimated or old rate. An invoice in euros is not affected.
 

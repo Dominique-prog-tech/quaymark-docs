@@ -89,7 +89,7 @@ Eine Rechnung erhält die Währung der [Akte](dossiers.md). Ist das nicht der Eu
 - rechnet der **Vorschlag** die [Tarife](tarieven.md), die in Euro geführt werden, zum Referenzkurs der Europäischen Zentralbank (EZB) in die Währung der Akte um. Quaymark nennt den verwendeten Kurs. Kosten erfassen Sie in der Währung der Akte: Sie werden nicht umgerechnet;
 - legt Quaymark beim **Ausstellen** den Kurs des Rechnungsdatums fest: den letzten, den die EZB an diesem Tag oder davor veröffentlicht hat. Auf der Rechnung steht der **Gegenwert in Euro**: netto, die USt. und brutto, mit dem Kurs und seinem Datum. Kurs und Gegenwert stehen auch auf der Rechnung in Quaymark;
 - zählt der **Umsatz** auf der Startseite in Euro, zum Kurs jeder Rechnung;
-- kann **Peppol** die Rechnung noch nicht senden: Der Block **Peppol** sagt das sofort, ohne Schaltfläche. Senden Sie die Rechnung dann [per E-Mail](#per-e-mail-senden).
+- kann die Rechnung auch über **Peppol** gehen: Die USt. wird dann auch in Euro mitgesendet, zum Kurs auf der Rechnung. Das ist derselbe Betrag wie der Gegenwert auf der Rechnung.
 
 Ohne Kurs (der EZB-Kurs ist vorübergehend nicht verfügbar) stellt Quaymark die Rechnung nicht aus und sagt es. Versuchen Sie es später erneut: Quaymark rechnet nie mit einem geschätzten oder alten Kurs. Eine Rechnung in Euro ist nicht betroffen.
 

@@ -89,7 +89,7 @@ Een factuur krijgt de munt van het [dossier](dossiers.md). Is dat geen euro, dan
 - rekent het **voorstel** de [tarieven](tarieven.md), die in euro staan, om naar de munt van het dossier, met de referentiekoers van de Europese Centrale Bank (ECB). Quaymark meldt welke koers het gebruikte. Kosten tikt u in de munt van het dossier: die worden niet omgerekend;
 - legt Quaymark bij het **uitgeven** de koers van de factuurdatum vast: de laatste die de ECB op of vóór die dag publiceerde. Op de factuur staat de **tegenwaarde in euro**: zonder btw, de btw en met btw, met de koers en haar datum. Koers en tegenwaarde staan ook op de factuur in Quaymark;
 - telt de **omzet** op de startpagina in euro, met de koers van elke factuur;
-- kan **Peppol** de factuur nog niet versturen: het blok **Peppol** zegt dat meteen, zonder knop. Verstuur de factuur dan [per mail](#versturen-per-mail).
+- gaat de factuur ook via **Peppol**: de btw gaat dan ook in euro mee, tegen de koers die op de factuur staat. Dat is hetzelfde bedrag als de tegenwaarde op de factuur.
 
 Is er geen koers (de ECB-koers is even niet beschikbaar), dan geeft Quaymark de factuur niet uit en zegt het. Probeer het later opnieuw: Quaymark rekent nooit met een geschatte of oude koers. Een factuur in euro merkt hier niets van.
 
