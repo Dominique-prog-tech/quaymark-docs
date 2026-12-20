@@ -30,7 +30,7 @@ Eén opdracht: wat er gevraagd is, waar en wanneer, en wat de surveyor ter plaat
 ![Dossier HQ-2026-0003 op het tabblad Algemeen, met Opdracht, Plaats en planning, Omstandigheden en aanwezigen](images/dossier.png "Een dossier")
 
 - **Opdracht**: vestiging, soort survey, opdrachtgever, surveyor, referentie, datum, de taal van het rapport en, na het eerste bewaren, de status. Een nieuw dossier begint op Nieuw; met een surveyor én een gepland moment wordt het vanzelf Gepland, en zonder weer Nieuw, zoals op de planning. Het **dossiernummer** (vestigingscode, jaar, volgnummer) wordt toegekend bij het eerste bewaren; daarna ligt de vestiging vast.
-- **Plaats en planning**: schip, haven, terminal of kaai, het geplande moment (in de tijdzone van de vestiging), munt en omschrijving.
+- **Plaats en planning**: schip, haven, terminal of kaai, het geplande moment (in de tijdzone van de vestiging), munt en omschrijving. Komt het dossier uit een aanvaarde offerte, dan ligt de munt vast: de offertebedragen staan in haar munt.
 - **Omstandigheden en aanwezigen**: weer, zee, zicht, ligplaats en wie er bij de survey aanwezig was. **Gekoppeld dossier** verwijst naar een eerder dossier van hetzelfde schip, bijvoorbeeld de on-hire bij een off-hire. Dit blok verschijnt na het eerste bewaren.
 - **Gegevens van de survey**: de velden die bij het gekozen soort survey horen; het blok verschijnt enkel als die soort eigen velden heeft. Een verplicht veld moet ingevuld zijn vanaf de status Rapportage. Kiest u een ander soort survey, dan gaan bij het bewaren de waarden verloren van velden die het nieuwe soort niet kent.
 
@@ -386,7 +386,7 @@ De uitkomst rekent mee terwijl u typt: toegestaan, gebruikt, demurrage of despat
 
 ### Tijd en kosten
 
-Op het tabblad **Tijd en kosten** boekt u de **prestaties** (wie, van wanneer tot wanneer, in de tijd van de vestiging) en de **kosten** (reis, verblijf, labo, derden) van het dossier, met het bewijsstuk uit de bijlagen. Een kost op **Doorrekenen** komt op de factuur. **Bewerken** en **Verwijderen** staan onder **⋯** naast een regel die nog op geen factuur of afrekening staat. **Factuur voorstellen** maakt er een klad-factuur van; zie [Facturen](facturen.md). Wat op een factuur staat, ligt vast. De kolom **Geraamd (EUR)** is een raming: uren × uurtarief × toeslag (weekend, nacht of een feestdag van het land van de vestiging), zoals de factuur rekent; de nachttoeslag geldt enkel voor de uren in de nacht, en de kolom **Toeslag** zegt dan voor hoeveel uren; de tarieven staan in EUR en de factuur rekent om naar de munt van het dossier. Onderaan staan de totalen; elke factuur toont haar eigen munt.
+Op het tabblad **Tijd en kosten** boekt u de **prestaties** (wie, van wanneer tot wanneer, in de tijd van de vestiging) en de **kosten** (reis, verblijf, labo, derden) van het dossier, met het bewijsstuk uit de bijlagen. Een kost op **Doorrekenen** komt op de factuur. **Bewerken** en **Verwijderen** staan onder **⋯** naast een regel die nog op geen factuur of afrekening staat. **Factuur voorstellen** maakt er een klad-factuur van; zie [Facturen](facturen.md). Wat op een factuur staat, ligt vast. De kolom **Geraamd (EUR)** is een raming: uren × uurtarief × toeslag (weekend, nacht of een feestdag van het land van de vestiging), zoals de factuur rekent; de nachttoeslag geldt enkel voor de uren in de nacht, en de kolom **Toeslag** zegt dan voor hoeveel uren; de tarieven staan in EUR en de factuur rekent om naar de munt van het dossier. Onderaan staan de totalen; elke factuur toont haar eigen munt. Het raster **Facturen**, **Factuur voorstellen** en de kolom **Geraamd (EUR)** ziet enkel wie facturen mag bekijken; zonder dat recht toont het tabblad de prestaties en de kosten.
 
 In de veldapp registreert de surveyor zijn tijd op de kaart **Tijd** van het dossier ([Tijd registreren](veldapp/tijd.md)): **Start klok** met een soort werk (**Aan boord**, **Reistijd**, **Wachttijd**, **Rapportering**), en **Stop klok** opent het venster om van en tot na te kijken, met een opmerking. **Tijd ingeven** doet hetzelfde met de hand. Er loopt één klok tegelijk; ze loopt door als de app sluit. Na het bewaren verschijnt de prestatie hier, met de soort in de taal van het dossier als omschrijving. Liep de klok meer dan 12 uur, dan vraagt de app eerst na te kijken.
 
@@ -410,7 +410,7 @@ Het **Journaal** van een dossier heeft de tabbladen **Notities**, **Taken**, **B
 
 ### Juridisch blokkeren
 
-**Juridisch blokkeren** (enkel de beheerder) houdt een dossier vast voor een geschil of een vordering. Geef een reden. Zolang het dossier geblokkeerd is, kan het niet naar de prullenbak, en worden zijn documenten, bijlagen, notities en taken niet verwijderd. Bewerken blijft mogen. **Blokkering opheffen** vraagt ook een reden; het venster toont wie wanneer blokkeerde of ophief. Een geblokkeerd dossier wordt ook na zijn [bewaartermijn](bewaartermijnen.md) niet verwijderd.
+**Juridisch blokkeren** (enkel de beheerder) houdt een dossier vast voor een geschil of een vordering. Geef een reden. Zolang het dossier geblokkeerd is, kan het niet naar de prullenbak, en worden zijn documenten, bijlagen, notities, taken en partijen niet verwijderd, en ook niets uit zijn berekeningen (gebeurtenissen van de tijdlijn, leveringsbonnen, metingen, laytime, gekoppelde meettoestellen), zijn claims en de posten van zijn schadebegroting. Bewerken blijft mogen. **Blokkering opheffen** vraagt ook een reden; het venster toont wie wanneer blokkeerde of ophief. Een geblokkeerd dossier wordt ook na zijn [bewaartermijn](bewaartermijnen.md) niet verwijderd.
 
 ### Verwijderen
 
@@ -431,7 +431,7 @@ Wat Quaymark niet kon koppelen, staat in het kader:
 - een schip dat nog niet bestaat: dat wordt aangemaakt bij het bewaren, met de gelezen naam en het IMO- of ENI-nummer. Las Quaymark geen nummer, dan vult u eronder de **Soort** en het **IMO-nummer** of **ENI-nummer** in. **Niet aanmaken** laat het weg; kiest u zelf een schip, dan geldt dat;
 - een haven die niet bij uw havens staat, of een gewenste dag zonder uur.
 
-Zodra opdrachtgever en schip gekozen zijn, toont het formulier al vóór het bewaren de mogelijke belangenconflicten en welk tarief geldt (de raamafspraak met de opdrachtgever, anders de tarieven van het bureau). Is de munt van het dossier geen euro, dan staat het tarief in euro met het bedrag in die munt als indicatie, zoals in de [opdrachtbevestiging](opdrachtbevestiging.md). Dat geldt voor elk nieuw dossier.
+Zodra opdrachtgever en schip gekozen zijn, toont het formulier al vóór het bewaren de mogelijke belangenconflicten en welk tarief geldt (de raamafspraak met de opdrachtgever, anders de tarieven van het bureau). Is de munt van het dossier geen euro, dan staat het tarief in euro met het bedrag in die munt als indicatie, zoals in de [opdrachtbevestiging](opdrachtbevestiging.md). Dat geldt voor elk nieuw dossier. Het tarief ziet enkel wie facturen mag bekijken.
 
 ## Belangenconflicten
 

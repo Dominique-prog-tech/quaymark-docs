@@ -30,7 +30,7 @@ One instruction: what was asked, where and when, and what the surveyor finds on 
 ![File HQ-2026-0003 on the General tab, with Instruction, Place and planning, Conditions and attendance](images/dossier-en.png "A file")
 
 - **Instruction**: office, survey type, principal, surveyor, reference, date, report language and, after the first save, the status. A new file starts at New; with a surveyor and a scheduled moment it becomes Scheduled by itself, and without them New again, as on the schedule. The **file number** (office code, year, sequence number) is assigned the first time you save; after that the office is fixed.
-- **Place and planning**: vessel, port, terminal or berth, the scheduled moment (in the office's time zone), currency and description.
+- **Place and planning**: vessel, port, terminal or berth, the scheduled moment (in the office's time zone), currency and description. If the file comes from an accepted quotation, the currency is fixed: the quotation amounts are in its currency.
 - **Conditions and attendance**: weather, sea, visibility, berth and who attended the survey. **Linked file** refers to an earlier file of the same vessel, for example the on-hire for an off-hire. This block appears after the first save.
 - **Survey particulars**: the fields that belong to the chosen survey type; the block only appears if that type has its own fields. A required field must be filled in from the status Reporting onwards. If you choose another survey type, the values of fields the new type does not know are lost when you save.
 
@@ -386,7 +386,7 @@ The result recalculates as you type: allowed, used, demurrage or despatch with t
 
 ### Time and expenses
 
-On the **Time and expenses** tab you record the **time entries** (who, from when to when, in the office's time) and the **expenses** (travel, accommodation, laboratory, third parties) of the file, with the receipt from the attachments. An expense marked **Recharge** goes on the invoice. **Edit** and **Delete** are under **⋯** next to a row that is not yet on an invoice or statement. **Propose invoice** turns them into a draft invoice; see [Invoices](facturen.md). Anything on an invoice is fixed. The **Estimated (EUR)** column is an estimate: hours × hourly rate × surcharge (weekend, night or a public holiday of the office's country), as the invoice calculates it; the night surcharge only applies to the hours at night, and the **Surcharge** column then says for how many hours; the rates are in EUR and the invoice converts to the currency of the file. The totals are at the bottom; each invoice shows its own currency.
+On the **Time and expenses** tab you record the **time entries** (who, from when to when, in the office's time) and the **expenses** (travel, accommodation, laboratory, third parties) of the file, with the receipt from the attachments. An expense marked **Recharge** goes on the invoice. **Edit** and **Delete** are under **⋯** next to a row that is not yet on an invoice or statement. **Propose invoice** turns them into a draft invoice; see [Invoices](facturen.md). Anything on an invoice is fixed. The **Estimated (EUR)** column is an estimate: hours × hourly rate × surcharge (weekend, night or a public holiday of the office's country), as the invoice calculates it; the night surcharge only applies to the hours at night, and the **Surcharge** column then says for how many hours; the rates are in EUR and the invoice converts to the currency of the file. The totals are at the bottom; each invoice shows its own currency. The **Invoices** grid, **Propose invoice** and the **Estimated (EUR)** column are only shown to those who may view invoices; without that right, the tab shows the time entries and the expenses.
 
 In the field app, the surveyor records their time on the **Time** card of the file ([Recording time](veldapp/tijd.md)): **Start timer** with a type of work (**On board**, **Travel time**, **Waiting time**, **Reporting**), and **Stop timer** opens the window to check start and end, with a remark. **Record time** does the same by hand. One timer runs at a time; it keeps running if the app closes. After saving, the entry appears here, with the type in the language of the file as description. If the timer ran for more than 12 hours, the app first asks to check.
 
@@ -410,7 +410,7 @@ The **Journal** of a file has the tabs **Notes**, **Tasks**, **Attachments** and
 
 ### Legal hold
 
-**Place on legal hold** (administrator only) keeps a file for a dispute or a claim. Give a reason. While the file is on hold, it cannot go to the recycle bin, and its documents, attachments, notes and tasks are not deleted. Editing remains possible. **Lift legal hold** also asks for a reason; the window shows who placed or lifted the hold, and when. A file on hold is not deleted after its [retention period](bewaartermijnen.md) either.
+**Place on legal hold** (administrator only) keeps a file for a dispute or a claim. Give a reason. While the file is on hold, it cannot go to the recycle bin, and its documents, attachments, notes, tasks and parties are not deleted, nor is anything from its calculations (timeline events, delivery notes, measurements, laytime, linked measuring instruments), its claims or the items of its damage estimate. Editing remains possible. **Lift legal hold** also asks for a reason; the window shows who placed or lifted the hold, and when. A file on hold is not deleted after its [retention period](bewaartermijnen.md) either.
 
 ### Delete
 
@@ -431,7 +431,7 @@ What Quaymark could not link is shown in the box:
 - a vessel that does not exist yet: it is created when saving, with the name and the IMO or ENI number that were read. If Quaymark read no number, enter the **Kind** and the **IMO number** or **ENI number** below it. **Do not create** leaves it out; if you choose a vessel yourself, that one applies;
 - a port that is not among your ports, or a requested day without a time.
 
-As soon as principal and vessel are chosen, the form shows, before saving, the possible conflicts of interest and which rate applies (the framework agreement with the principal, otherwise the office's rates). If the file's currency is not the euro, the rate is in euros with the amount in that currency as an indication, as in the [order confirmation](opdrachtbevestiging.md). This applies to every new file.
+As soon as principal and vessel are chosen, the form shows, before saving, the possible conflicts of interest and which rate applies (the framework agreement with the principal, otherwise the office's rates). If the file's currency is not the euro, the rate is in euros with the amount in that currency as an indication, as in the [order confirmation](opdrachtbevestiging.md). This applies to every new file. Only those who may view invoices see the rate.
 
 ## Conflicts of interest
 
