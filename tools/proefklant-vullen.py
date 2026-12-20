@@ -93,6 +93,13 @@ sql = ['begin;']
 VAST = 'afrekening_id is null and factuur_id is null'
 
 
+def brussel(dag, uur):
+    # QM-89 (20/12/2026): een prestatie staat in UTC met de zone van haar vestiging. De demovestigingen staan allebei op Europe/Brussels: de kloktijd met
+    # de offset van die dag (zomer- of wintertijd), zodat Postgres er het juiste moment van maakt, los van de zone van de verbinding.
+    from zoneinfo import ZoneInfo
+    return dt.datetime.fromisoformat(f'{dag}T{uur}:00').replace(tzinfo=ZoneInfo('Europe/Brussels')).isoformat()
+
+
 def rij_tenzij_vast(tabel, waarden):
     # Bestaat de rij nog (omdat ze vastligt), dan blijft ze zoals ze is.
     return rij(tabel, waarden)[:-1] + ' on conflict (id) do nothing;'
@@ -504,8 +511,8 @@ KOSTEN = [(1, 'reis', 'Mileage Antwerp to Ghent return, 112 km', 47.04, True), (
 sql.append(f"delete from financieel.prestaties where id in ({', '.join(lit(vid(f'prestatie/{k}')) for k, *_ in PRESTATIES)}) and {VAST};")
 sql.append(f"delete from financieel.kosten where id in ({', '.join(lit(vid(f'kost/{k}')) for k, *_ in KOSTEN)}) and {VAST};")
 for k, dag, van, tot, oms in PRESTATIES:
-    sql.append(rij_tenzij_vast('financieel.prestaties', dict(id=vid(f'prestatie/{k}'), dossier_id=STAALNAME, gebruiker_id=SURVEYOR_ID, van=f'{dag}T{van}:00',
-               tot=f'{dag}T{tot}:00', omschrijving=oms, factuur_id=None, created_at=om(-1))))
+    sql.append(rij_tenzij_vast('financieel.prestaties', dict(id=vid(f'prestatie/{k}'), dossier_id=STAALNAME, gebruiker_id=SURVEYOR_ID, van=brussel(dag, van),
+               tot=brussel(dag, tot), tijdzone='Europe/Brussels', omschrijving=oms, factuur_id=None, created_at=om(-1))))
 for k, soort, oms, bedrag, door in KOSTEN:
     sql.append(rij_tenzij_vast('financieel.kosten', dict(id=vid(f'kost/{k}'), dossier_id=STAALNAME, datum=VANDAAG, soort=soort, omschrijving=oms, bedrag=bedrag,
                doorrekenen=door, bijlage_id=None, factuur_id=None, created_at=om(-1))))
@@ -873,8 +880,8 @@ FL_KOST = vid('freelance/kost/1')
 sql.append(f"delete from financieel.prestaties where id in ({', '.join(lit(vid(f'freelance/prestatie/{k}')) for k, *_ in FL_PRESTATIES)}) and {VAST};")
 sql.append(f"delete from financieel.kosten where id = {lit(FL_KOST)} and {VAST};")
 for k, dag, van, tot, oms in FL_PRESTATIES:
-    sql.append(rij_tenzij_vast('financieel.prestaties', dict(id=vid(f'freelance/prestatie/{k}'), dossier_id=FL_DOSSIER, gebruiker_id=FREELANCER, van=f'{dag}T{van}:00',
-               tot=f'{dag}T{tot}:00', omschrijving=oms, factuur_id=None, afrekening_id=None, created_at=om(-30))))
+    sql.append(rij_tenzij_vast('financieel.prestaties', dict(id=vid(f'freelance/prestatie/{k}'), dossier_id=FL_DOSSIER, gebruiker_id=FREELANCER, van=brussel(dag, van),
+               tot=brussel(dag, tot), tijdzone='Europe/Brussels', omschrijving=oms, factuur_id=None, afrekening_id=None, created_at=om(-30))))
 sql.append(rij_tenzij_vast('financieel.kosten', dict(id=FL_KOST, dossier_id=FL_DOSSIER, datum=eerste_vorige + dt.timedelta(days=6), soort='reis',
            omschrijving='Mileage Bruges to Zeebrugge return, 34 km', bedrag=14.28, doorrekenen=True, bijlage_id=None, factuur_id=None, created_at=om(-30),
            gebruiker_id=FREELANCER, afrekening_id=None)))
