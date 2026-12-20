@@ -394,7 +394,7 @@ In the field app, the surveyor records their time on the **Time** card of the fi
 
 ### Journal and history
 
-The **Journal** of a file has the tabs **Notes**, **Tasks**, **Attachments** and **History**. The history shows who changed what and when, with the old and the new value. The parts of the file are in it too: parties, timeline, barge gauging, draft survey, laytime, delivery notes, time entries and expenses. For such a change, the first line, **Part**, says what it is about, for example *Barge gauging · After*. Of a gauging or of the terms of a laytime, you only see what changed. A deleted part stays visible, with *(deleted)*. Dates and times are in your own time.
+The **Journal** of a file has the tabs **Notes**, **Tasks**, **Attachments** and **History**. The history shows who changed what and when, with the old and the new value. The parts of the file are in it too: parties, timeline, barge gauging, draft survey, laytime, delivery notes, time entries and expenses. For such a change, the first line, **Part**, says what it is about, for example *Barge gauging · After*. If the change came from the field app, a line **Source**: *Field app* is added. This applies to another status, the conditions and attendance, a time entry, an event on the timeline and a chosen measuring instrument. Changes made at the office do not get this line. Of a gauging or of the terms of a laytime, you only see what changed. A deleted part stays visible, with *(deleted)*. Dates and times are in your own time.
 
 ### Evidence package
 

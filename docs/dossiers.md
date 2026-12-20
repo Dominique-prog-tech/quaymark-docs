@@ -394,7 +394,7 @@ In de veldapp registreert de surveyor zijn tijd op de kaart **Tijd** van het dos
 
 ### Journaal en historiek
 
-Het **Journaal** van een dossier heeft de tabbladen **Notities**, **Taken**, **Bijlagen** en **Historiek**. De historiek toont wie wat wijzigde en wanneer, met de oude en de nieuwe waarde. Ook de onderdelen van het dossier staan erin: partijen, tijdlijn, meting op ijkschalen, draft survey, laytime, leveringsbonnen, prestaties en kosten. Bij zo'n wijziging zegt de eerste regel, **Onderdeel**, waarover het gaat, bijvoorbeeld *Meting op ijkschalen · Na*. Van een meting of van de voorwaarden van een laytime ziet u enkel wat veranderde. Een verwijderd onderdeel blijft zichtbaar, met *(verwijderd)*. Datums en tijden staan in uw eigen tijd.
+Het **Journaal** van een dossier heeft de tabbladen **Notities**, **Taken**, **Bijlagen** en **Historiek**. De historiek toont wie wat wijzigde en wanneer, met de oude en de nieuwe waarde. Ook de onderdelen van het dossier staan erin: partijen, tijdlijn, meting op ijkschalen, draft survey, laytime, leveringsbonnen, prestaties en kosten. Bij zo'n wijziging zegt de eerste regel, **Onderdeel**, waarover het gaat, bijvoorbeeld *Meting op ijkschalen · Na*. Kwam de wijziging uit de veldapp, dan staat er een regel **Bron**: *Veldapp*. Dat geldt voor een andere status, de omstandigheden en aanwezigen, een prestatie, een gebeurtenis op de tijdlijn en een gekozen meettoestel. Wat op kantoor gewijzigd wordt, krijgt die regel niet. Van een meting of van de voorwaarden van een laytime ziet u enkel wat veranderde. Een verwijderd onderdeel blijft zichtbaar, met *(verwijderd)*. Datums en tijden staan in uw eigen tijd.
 
 ### Bewijspakket
 

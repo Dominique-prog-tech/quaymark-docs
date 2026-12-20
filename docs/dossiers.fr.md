@@ -394,7 +394,7 @@ Dans l'application de terrain, l'expert enregistre son temps sur la carte **Temp
 
 ### Journal et historique
 
-Le **Journal** d'un dossier a les onglets **Notes**, **Tâches**, **Pièces jointes** et **Historique**. L'historique montre qui a modifié quoi et quand, avec l'ancienne et la nouvelle valeur. Les éléments du dossier y figurent aussi : parties, chronologie, jaugeage aux échelles, draft survey, laytime, bons de livraison, prestations et frais. Pour une telle modification, la première ligne, **Élément**, dit de quoi il s'agit, par exemple *Jaugeage aux échelles · Après*. D'un jaugeage ou des conditions d'un laytime, vous ne voyez que ce qui a changé. Un élément supprimé reste visible, avec *(supprimé)*. Les dates et heures sont à votre heure.
+Le **Journal** d'un dossier a les onglets **Notes**, **Tâches**, **Pièces jointes** et **Historique**. L'historique montre qui a modifié quoi et quand, avec l'ancienne et la nouvelle valeur. Les éléments du dossier y figurent aussi : parties, chronologie, jaugeage aux échelles, draft survey, laytime, bons de livraison, prestations et frais. Pour une telle modification, la première ligne, **Élément**, dit de quoi il s'agit, par exemple *Jaugeage aux échelles · Après*. Si la modification vient de l'application de terrain, une ligne **Source** : *Application de terrain* s'y ajoute. C'est le cas pour un autre statut, les conditions et présents, une prestation, un événement de la chronologie et un instrument de mesure choisi. Ce qui est modifié au bureau ne reçoit pas cette ligne. D'un jaugeage ou des conditions d'un laytime, vous ne voyez que ce qui a changé. Un élément supprimé reste visible, avec *(supprimé)*. Les dates et heures sont à votre heure.
 
 ### Dossier de preuves
 

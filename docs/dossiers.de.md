@@ -394,7 +394,7 @@ In der Außendienst-App erfasst der Sachverständige seine Zeit auf der Karte **
 
 ### Journal und Verlauf
 
-Das **Journal** einer Akte hat die Registerkarten **Notizen**, **Aufgaben**, **Anhänge** und **Verlauf**. Der Verlauf zeigt, wer was wann geändert hat, mit dem alten und dem neuen Wert. Auch die Bestandteile der Akte stehen darin: Parteien, Zeitablauf, Eichaufnahme, Draft Survey, Laytime, Lieferscheine, Leistungen und Kosten. Bei einer solchen Änderung sagt die erste Zeile, **Bestandteil**, worum es geht, zum Beispiel *Eichaufnahme · Nachher*. Von einer Aufnahme oder den Bedingungen einer Laytime sehen Sie nur, was sich geändert hat. Ein gelöschter Bestandteil bleibt sichtbar, mit *(gelöscht)*. Datum und Uhrzeit stehen in Ihrer eigenen Zeit.
+Das **Journal** einer Akte hat die Registerkarten **Notizen**, **Aufgaben**, **Anhänge** und **Verlauf**. Der Verlauf zeigt, wer was wann geändert hat, mit dem alten und dem neuen Wert. Auch die Bestandteile der Akte stehen darin: Parteien, Zeitablauf, Eichaufnahme, Draft Survey, Laytime, Lieferscheine, Leistungen und Kosten. Bei einer solchen Änderung sagt die erste Zeile, **Bestandteil**, worum es geht, zum Beispiel *Eichaufnahme · Nachher*. Kam die Änderung aus der Außendienst-App, steht eine Zeile **Quelle**: *Außendienst-App* dabei. Das gilt für einen anderen Status, die Umstände und Anwesenden, eine Leistung, ein Ereignis im Zeitablauf und ein gewähltes Messgerät. Was im Büro geändert wird, erhält diese Zeile nicht. Von einer Aufnahme oder den Bedingungen einer Laytime sehen Sie nur, was sich geändert hat. Ein gelöschter Bestandteil bleibt sichtbar, mit *(gelöscht)*. Datum und Uhrzeit stehen in Ihrer eigenen Zeit.
 
 ### Beweispaket
 
