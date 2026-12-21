@@ -138,7 +138,8 @@ const SCHOTEN = () => [
   { naam: 'meetapparatuur', route: '/beheer/meetapparatuur', verwacht: /DH3-10427/, magKortZijn: 'vier toestellen' },
   { naam: 'meetapparatuur-kalibraties', route: '/beheer/meetapparatuur/f458ed56-0d64-58c5-8f61-683678e8431e?tab=kalibraties', hoogte: 1100,
     verwacht: /the certificate says one year/ },
-  { naam: 'bewaartermijnen', route: '/beheer/bewaartermijnen', hoogte: 1250, verwacht: /HQ-2018-0042/ },
+  // QM-122 (21/12/2026): 1250 → 1500, het blok Geweigerde aanvragen; het merkteken is de geweigerde aanvraag van proefklant-vullen.py.
+  { naam: 'bewaartermijnen', route: '/beheer/bewaartermijnen', hoogte: 1500, verwacht: /Pieter Claes/ },
   { naam: 'dossier-draft', route: '/dossiers', hoogte: 1250, verwacht: /49[.,\u202f\u00a0]706/, na: dossier('HQ-2026-0004', 'draft') },
   { naam: 'dossier-draft-meting', route: '/dossiers', hoogte: 1730,   // 26/11/2026: 1650 → 1730, de LCF met referentie en teken (één rij meer); 22/11/2026: 1500 → 1650, het blok Meetapparatuur (P6 stap 2) viel half onder de knoppenbalk
     verwacht: Q('draft_berekening'),

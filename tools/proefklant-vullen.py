@@ -160,6 +160,14 @@ for t in q("select c.table_schema || '.' || c.table_name from information_schema
 sql.append(f'delete from dossiers.aanvraag_lezingen where aanvraag_id = {lit(RL_AANVRAAG)};')
 sql.append(f'delete from dossiers.aanvragen where id = {lit(RL_AANVRAAG)};')
 
+# ── QM-122 (21/12/2026): een geweigerde webaanvraag van 400 dagen geleden, voor het blok Geweigerde aanvragen op het beeld van Bewaartermijnen (de app
+#    toont ze 12 maanden na de weigering). Weg met elke rij die naar haar wijst; "Definitief verwijderen" in de app wist ze, en dit script zet ze terug. ──
+GEWEIGERD_AANVRAAG = vid('aanvraag/geweigerd')
+for t in q("select table_schema || '.' || table_name from information_schema.columns where column_name = 'aanvraag_id' "
+           "and table_schema not in ('pg_catalog', 'information_schema')").splitlines():
+    sql.append(f'delete from {t} where aanvraag_id = {lit(GEWEIGERD_AANVRAAG)};')
+sql.append(f'delete from dossiers.aanvragen where id = {lit(GEWEIGERD_AANVRAAG)};')
+
 # Eerst opruimen wat dit script vroeger maakte (kinderen eerst). De ids zijn vast, dus dit raakt niets anders.
 eigen_dossiers = [vid(f'dossier/{i}') for i in range(3, 19)] + [vid('dossier/zb1')]
 lijst = ', '.join(lit(i) for i in eigen_dossiers)
@@ -495,14 +503,20 @@ on conflict (id) do update set btwnummer = excluded.btwnummer, straat = excluded
 # Per soort survey een forfait OF een uurtarief (verzonnen bedragen, zonder btw).
 TARIEVEN = {'damage': (None, 110), 'condition': (None, 110), 'sampling': (None, 95), 'lashing': (None, 95), 'draft': (650, None),
             'bunker': (450, None), 'hatch_cover': (850, None), 'on_hire': (520, None), 'off_hire': (520, None), 'pre_loading': (480, None)}
+# QM-69 (17/12/2026): tarieven en toeslagen hangen aan een tarievenlijst. Het script vult de BEGINLIJST (geldig van bij het begin; TarieflijstRij.BeginId,
+# de migratie maakte ze). Tot 21/12/2026 schreef het hier nog zonder lijst, en stopte het hele script op "no unique or exclusion constraint".
+BEGINLIJST = '0e690000-0000-4000-8000-000000000069'
+if not q(f"select id from financieel.tarieflijsten where id = {lit(BEGINLIJST)}"):
+    raise SystemExit('⛔ De beginlijst van de tarieven bestaat niet: is de migratie van QM-69 gedraaid? Gestopt; niets geschreven.')
 for code, (forfait, uur) in TARIEVEN.items():
     if code not in SOORT:
         raise SystemExit(f'⛔ De soort survey {code} bestaat niet in de app. Gestopt; niets geschreven.')
-    sql.append(f"insert into financieel.tarieven_soort (survey_type_id, forfait, uurtarief) values ({lit(SOORT[code])}, {lit(forfait)}, {lit(uur)}) "
-               "on conflict (survey_type_id) do update set forfait = excluded.forfait, uurtarief = excluded.uurtarief;")
-sql.append(f"insert into financieel.tarieven_surveyor (gebruiker_id, uurtarief) values ({lit(SURVEYOR_ID)}, 125) on conflict (gebruiker_id) do update set uurtarief = 125;")
-sql.append("insert into financieel.toeslagen (id, weekend, feestdag, nacht, nacht_van, nacht_tot) values (1, 50, 100, 25, '20:00', '06:00') "
-           "on conflict (id) do update set weekend = 50, feestdag = 100, nacht = 25, nacht_van = '20:00', nacht_tot = '06:00';")
+    sql.append(f"insert into financieel.tarieven_soort (lijst_id, survey_type_id, forfait, uurtarief) values ({lit(BEGINLIJST)}, {lit(SOORT[code])}, {lit(forfait)}, {lit(uur)}) "
+               "on conflict (lijst_id, survey_type_id) do update set forfait = excluded.forfait, uurtarief = excluded.uurtarief;")
+sql.append(f"insert into financieel.tarieven_surveyor (lijst_id, gebruiker_id, uurtarief) values ({lit(BEGINLIJST)}, {lit(SURVEYOR_ID)}, 125) "
+           "on conflict (lijst_id, gebruiker_id) do update set uurtarief = 125;")
+sql.append(f"insert into financieel.toeslagen (lijst_id, weekend, feestdag, nacht, nacht_van, nacht_tot) values ({lit(BEGINLIJST)}, 50, 100, 25, '20:00', '06:00') "
+           "on conflict (lijst_id) do update set weekend = 50, feestdag = 100, nacht = 25, nacht_van = '20:00', nacht_tot = '06:00';")
 STAALNAME = vid('dossier/10')
 gisteren, vandaag = VANDAAG - dt.timedelta(days=1), VANDAAG
 PRESTATIES = [(1, gisteren, '08:00', '12:30', 'Sampling during loading, holds 1 to 3'), (2, vandaag, '07:00', '10:15', 'Sampling holds 4 to 6, sealing of samples')]
@@ -1034,6 +1048,14 @@ sql.append(rij('dossiers.aanvragen', dict(
     omschrijving='On-hire condition survey on delivery into time charter: holds, hatch covers, deck and bunkers on board. Letter of instruction attached.',
     status='ingediend', beslist_op=None, beslist_door=None, reden=None, dossier_id=None, bron='portaal', formulier=None, indiener_bedrijf=None,
     indiener_telefoon=None, lead_id=None, taal='en', voorstel_relatie_id=None)))
+# QM-122: de geweigerde webaanvraag (zie bovenaan). VERZONNEN: Pieter Claes bestaat niet, .example is geen domein.
+sql.append(rij('dossiers.aanvragen', dict(
+    id=GEWEIGERD_AANVRAAG, relatie_id=None, ingediend_door_id=None, ingediend_door_naam='Pieter Claes', ingediend_door_email='pieter@hoekhaven.example',
+    ingediend_op=NU - dt.timedelta(days=404), survey_type_id=SOORT['draft'], schip_naam='MEEUWENDIJK', schip_imo=None, schip_eni=None,
+    haven_locode='BEANR', terminal=None, gewenst_op=NU - dt.timedelta(days=400), referentie=None,
+    omschrijving='Draft survey at discharge, please.', status='geweigerd', beslist_op=NU - dt.timedelta(days=400), beslist_door=SURVEYOR_NAAM,
+    reden='No surveyor available on the requested date.', dossier_id=None, bron='website', formulier='aanvraagformulier hoofdsite',
+    indiener_bedrijf='Hoekhaven Logistics BV', indiener_telefoon=None, lead_id=None, taal='en', voorstel_relatie_id=None)))
 sql.append(rij('journaal.adm_attachments', dict(id=BRIEF_BIJLAGE, owner_type='aanvraag', owner_id=RL_AANVRAAG, owner_ref=None, file_name=BRIEF_NAAM,
            content_type='application/pdf', size_bytes=brief_grootte, storage_key=brief_sleutel, description=None, category=None, folder_id=None,
            visible_to_customer=False, legacy_source=None, legacy_id=None, archived_on_utc=None, created_at_utc=om(-2, 10, 40), created_by_user_id=None,

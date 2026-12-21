@@ -1,5 +1,5 @@
 ---
-description: "Wie lange das Büro eine abgeschlossene Akte aufbewahrt, und eine Akte nach ihrer Frist endgültig löschen."
+description: "Wie lange das Büro eine abgeschlossene Akte aufbewahrt, eine Akte nach ihrer Frist endgültig löschen, und abgelehnte Anfragen entfernen."
 ---
 
 # Aufbewahrungsfristen
@@ -10,7 +10,7 @@ Wie lange das Büro eine abgeschlossene Akte aufbewahrt, und was nach Ablauf die
 
 Klicken Sie unten im Menü auf **Verwaltung** und dann auf die Kachel **Aufbewahrungsfristen**.
 
-![Aufbewahrungsfristen mit der Frist pro Land, Frist abgelaufen und dem Löschregister](images/bewaartermijnen-de.png "Aufbewahrungsfristen")
+![Aufbewahrungsfristen mit der Frist pro Land, Frist abgelaufen, Abgelehnte Anfragen und dem Löschregister](images/bewaartermijnen-de.png "Aufbewahrungsfristen")
 
 ## Frist pro Land
 
@@ -30,6 +30,12 @@ Was bleibt:
 
 - **Rechnungen** und Gutschriften, mit den Leistungen und Kosten: Sie folgen ihrer eigenen gesetzlichen Aufbewahrungspflicht;
 - ein Anhang, der **Beleg einer Kostenposition** ist.
+
+## Abgelehnte Anfragen
+
+Eine Anfrage, die Sie abgelehnt haben (aus dem Auftraggeberportal oder von der Website) und aus der keine Akte wurde, erscheint in dieser Liste 12 Monate nach der Ablehnung. Eine Anfrage, über die Sie noch nicht entschieden oder die Sie angenommen haben, steht nie darin.
+
+Auch hier verschwindet nichts von selbst: Haken Sie die Anfragen an und wählen Sie **Endgültig löschen**. Quaymark bittet um Bestätigung und prüft erneut, ob die Frist abgelaufen ist. Die Anfrage verschwindet mit den Daten des Anfragenden, ihren Anhängen, den E-Mails an den Anfragenden, der Annahme Ihrer Bedingungen und ihrem Verlauf. Dies kann nicht rückgängig gemacht werden.
 
 ## Löschregister
 

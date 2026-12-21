@@ -1,5 +1,5 @@
 ---
-description: "Hoe lang het bureau een afgesloten dossier bewaart, en een dossier definitief verwijderen na zijn termijn."
+description: "Hoe lang het bureau een afgesloten dossier bewaart, een dossier definitief verwijderen na zijn termijn, en geweigerde aanvragen opruimen."
 ---
 
 # Bewaartermijnen
@@ -10,7 +10,7 @@ Hoe lang het bureau een afgesloten dossier bewaart, en wat er gebeurt als die te
 
 Klik onderaan het menu op **Platformbeheer** en dan op de tegel **Bewaartermijnen**.
 
-![Bewaartermijnen met de termijn per land, Termijn verstreken en het Verwijderregister](images/bewaartermijnen.png "Bewaartermijnen")
+![Bewaartermijnen met de termijn per land, Termijn verstreken, Geweigerde aanvragen en het Verwijderregister](images/bewaartermijnen.png "Bewaartermijnen")
 
 ## Termijn per land
 
@@ -30,6 +30,12 @@ Wat blijft:
 
 - **facturen** en creditnota's, met de prestaties en kosten: die volgen hun eigen wettelijke bewaarplicht;
 - een bijlage die **bewijsstuk van een kost** is.
+
+## Geweigerde aanvragen
+
+Een aanvraag die u geweigerd hebt (uit het opdrachtgeversportaal of van de website) en die geen dossier werd, komt in deze lijst 12 maanden na de weigering. Een aanvraag waarover u nog niet beslist hebt, of die u aanvaard hebt, staat er nooit tussen.
+
+Ook hier verdwijnt niets vanzelf: vink de aanvragen aan en kies **Definitief verwijderen**. Quaymark vraagt een bevestiging en kijkt opnieuw na of de termijn voorbij is. De aanvraag verdwijnt met de gegevens van de indiener, haar bijlagen, de mails aan de indiener, de aanvaarding van uw voorwaarden en haar historiek. Dit kan niet ongedaan gemaakt worden.
 
 ## Verwijderregister
 

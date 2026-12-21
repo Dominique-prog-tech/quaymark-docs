@@ -1,5 +1,5 @@
 ---
-description: "Combien de temps le bureau conserve un dossier clôturé, et supprimer définitivement un dossier après son délai."
+description: "Combien de temps le bureau conserve un dossier clôturé, supprimer définitivement un dossier après son délai, et effacer les demandes refusées."
 ---
 
 # Délais de conservation
@@ -10,7 +10,7 @@ Combien de temps le bureau conserve un dossier clôturé, et ce qui se passe une
 
 En bas du menu, cliquez sur **Administration**, puis sur la tuile **Délais de conservation**.
 
-![Délais de conservation avec le délai par pays, Délai écoulé et le Registre des suppressions](images/bewaartermijnen-fr.png "Délais de conservation")
+![Délais de conservation avec le délai par pays, Délai écoulé, Demandes refusées et le Registre des suppressions](images/bewaartermijnen-fr.png "Délais de conservation")
 
 ## Délai par pays
 
@@ -30,6 +30,12 @@ Ce qui reste :
 
 - les **factures** et notes de crédit, avec les prestations et frais : elles suivent leur propre obligation légale de conservation ;
 - une pièce jointe qui sert de **justificatif d'un frais**.
+
+## Demandes refusées
+
+Une demande que vous avez refusée (venue du portail des donneurs d'ordre ou du site web) et qui n'est pas devenue un dossier entre dans cette liste 12 mois après le refus. Une demande sur laquelle vous n'avez pas encore statué, ou que vous avez acceptée, n'y figure jamais.
+
+Ici non plus, rien ne disparaît tout seul : cochez les demandes et choisissez **Supprimer définitivement**. Quaymark demande une confirmation et vérifie à nouveau que le délai est écoulé. La demande disparaît avec les données du demandeur, ses pièces jointes, les e-mails au demandeur, l'acceptation de vos conditions et son historique. Cela ne peut pas être annulé.
 
 ## Registre des suppressions
 

@@ -1,5 +1,5 @@
 ---
-description: "How long the office keeps a closed file, and deleting a file permanently after its period."
+description: "How long the office keeps a closed file, deleting a file permanently after its period, and clearing declined requests."
 ---
 
 # Retention periods
@@ -10,7 +10,7 @@ How long the office keeps a closed file, and what happens once that period has p
 
 At the bottom of the menu, click **Administration**, then the **Retention periods** tile.
 
-![Retention periods with the period per country, Period passed and the Deletion register](images/bewaartermijnen-en.png "Retention periods")
+![Retention periods with the period per country, Period passed, Declined requests and the Deletion register](images/bewaartermijnen-en.png "Retention periods")
 
 ## Period per country
 
@@ -30,6 +30,12 @@ What remains:
 
 - **invoices** and credit notes, with the time entries and expenses: they follow their own legal retention obligation;
 - an attachment that is the **receipt of an expense**.
+
+## Declined requests
+
+A request you declined (from the principal portal or from the website) that did not become a file enters this list 12 months after it was declined. A request you have not decided on yet, or that you accepted, is never in it.
+
+Here too, nothing disappears by itself: tick the requests and choose **Delete permanently**. Quaymark asks for confirmation and checks again that the period has passed. The request disappears with the requester's details, its attachments, the emails to the requester, the acceptance of your terms and its history. This cannot be undone.
 
 ## Deletion register
 
