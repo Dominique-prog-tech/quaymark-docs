@@ -47,6 +47,7 @@ Quaymark speichert, welche Version er akzeptiert hat, mit ihrem Fingerabdruck, s
 
 - **Nicht versendet**: Es wurde noch keine Bestätigung versendet.
 - **Versendet**: Der Auftraggeber hat noch nicht geantwortet.
+- **E-Mail nicht versendet**: Die E-Mail mit dem Link wurde abgelehnt oder zurückgehalten, oder ADM One war nicht erreichbar. Die Meldung beim Senden nennt den Grund. Der Link selbst funktioniert: Geben Sie ihn selbst weiter, oder klicken Sie auf **Erneut senden**.
 - **Angenommen**: mit dem Namen, den der Auftraggeber eingegeben hat, der Uhrzeit, dem Weg (über den Link oder im Auftraggeberportal) und der Version der Bedingungen.
 - **Abgelehnt**: Der Auftraggeber bestätigt diesen Auftrag nicht. Nehmen Sie Kontakt auf und senden Sie bei Bedarf eine neue Bestätigung.
 - **Abgelaufen**: Der Link ist nach 14 Tagen ohne Antwort abgelaufen.

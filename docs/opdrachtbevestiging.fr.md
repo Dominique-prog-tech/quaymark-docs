@@ -47,6 +47,7 @@ Quaymark conserve la version qu'il a acceptée, avec son empreinte, son compte, 
 
 - **Non envoyée** : aucune confirmation n'a encore été envoyée.
 - **Envoyée** : le donneur d'ordre n'a pas encore répondu.
+- **E-mail non parti** : l'e-mail avec le lien a été refusé ou retenu, ou ADM One était injoignable. Le message affiché à l'envoi en donne la raison. Le lien lui-même fonctionne : transmettez-le vous-même, ou cliquez sur **Renvoyer**.
 - **Acceptée** : avec le nom tapé par le donneur d'ordre, l'heure, le canal (par le lien ou dans le portail des donneurs d'ordre) et la version des conditions.
 - **Refusée** : le donneur d'ordre ne confirme pas cette mission. Prenez contact et envoyez au besoin une nouvelle confirmation.
 - **Expirée** : le lien a expiré après 14 jours sans réponse.

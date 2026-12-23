@@ -23,6 +23,16 @@ Klik in het menu links op **Offertes**. U ziet de offertes met hun nummer, opdra
 
 Een nieuw schip zonder IMO- of ENI-nummer houdt de offerte tegen: de opdrachtgever kan ze in het portaal aanvaarden, en dan geeft niemand er nog een nummer aan. Vul het nummer in, kies een gekend schip, of laat het schip leeg.
 
+## Opnieuw mailen
+
+Vertrekt de mail niet, dan zegt Quaymark waarom, bijvoorbeeld een fout e-mailadres. De offerte ligt dan wel vast, met haar nummer en haar PDF. Bij een verstuurde offerte die nog geldig is, staat de knop **Opnieuw mailen**. Gebruik hem ook als de opdrachtgever de mail kwijt is.
+
+1. Klik op **Opnieuw mailen**.
+2. Kijk het adres bij **Aan** na en verbeter het zo nodig. Quaymark vult het e-mailadres van de opdrachtgever in.
+3. Klik op **Opnieuw mailen**.
+
+De mail vertrekt met hetzelfde nummer en dezelfde PDF. De offerte zelf en haar geldigheid veranderen niet, en de portaalgebruikers krijgen geen tweede melding. Het adres geldt enkel voor deze mail: is het adres van de opdrachtgever fout, verbeter het dan ook op zijn relatie. → [Relaties](relaties.md)
+
 ## Aanvaarden of weigeren
 
 - De opdrachtgever kan de offerte aanvaarden of weigeren in het **opdrachtgeversportaal**, zolang ze geldig is. → [Opdrachtgeversportaal](relaties.md#opdrachtgeversportaal)

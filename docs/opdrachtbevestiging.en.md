@@ -47,6 +47,7 @@ Quaymark keeps the version they accepted, with its fingerprint, their account, t
 
 - **Not sent**: no confirmation has been sent yet.
 - **Sent**: the principal has not replied yet.
+- **Email not sent**: the email with the link was refused or held back, or ADM One could not be reached. The message shown when sending gives the reason. The link itself does work: pass it on yourself, or click **Send again**.
 - **Accepted**: with the name the principal typed, the time, the channel (via the link or in the principal portal) and the version of the terms.
 - **Declined**: the principal does not confirm this assignment. Get in touch and, if needed, send a new confirmation.
 - **Expired**: the link expired after 14 days without a reply.

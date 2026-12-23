@@ -23,6 +23,16 @@ Cliquez sur **Offres** dans le menu de gauche. Vous voyez les offres avec leur n
 
 Un nouveau navire sans numéro OMI ou ENI bloque l'offre : le donneur d'ordre peut l'accepter dans le portail, et personne n'y ajoutera plus de numéro. Indiquez le numéro, choisissez un navire connu, ou laissez le navire vide.
 
+## Renvoyer par e-mail
+
+Si l'e-mail ne part pas, Quaymark indique pourquoi, par exemple une adresse e-mail erronée. L'offre est alors bien figée, avec son numéro et son PDF. Pour une offre envoyée et encore valable, le bouton **Renvoyer par e-mail** est affiché. Utilisez-le aussi si le donneur d'ordre a perdu l'e-mail.
+
+1. Cliquez sur **Renvoyer par e-mail**.
+2. Vérifiez l'adresse sous **À** et corrigez-la si nécessaire. Quaymark remplit l'adresse e-mail du donneur d'ordre.
+3. Cliquez sur **Renvoyer par e-mail**.
+
+L'e-mail part avec le même numéro et le même PDF. L'offre elle-même et sa validité ne changent pas, et les utilisateurs du portail ne reçoivent pas de deuxième notification. L'adresse ne vaut que pour cet e-mail : si l'adresse du donneur d'ordre est erronée, corrigez-la aussi dans sa relation. → [Relations](relaties.md)
+
 ## Accepter ou refuser
 
 - Le donneur d'ordre peut accepter ou refuser l'offre dans le **portail des donneurs d'ordre**, tant qu'elle est valable. → [Portail des donneurs d'ordre](relaties.md#portail-des-donneurs-dordre)

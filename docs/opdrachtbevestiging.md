@@ -47,6 +47,7 @@ Quaymark bewaart welke versie hij aanvaardde, met haar vingerafdruk, zijn accoun
 
 - **Niet verstuurd**: er is nog geen bevestiging verstuurd.
 - **Verstuurd**: de opdrachtgever heeft nog niet geantwoord.
+- **Mail niet vertrokken**: de mail met de link is geweigerd of tegengehouden, of ADM One was niet bereikbaar. De melding bij het versturen zegt de reden. De link zelf werkt wel: geef hem zelf door, of klik op **Opnieuw versturen**.
 - **Aanvaard**: met de naam die de opdrachtgever typte, het tijdstip, de weg (via de link of in het opdrachtgeversportaal) en de versie van de voorwaarden.
 - **Geweigerd**: de opdrachtgever bevestigt deze opdracht niet. Neem contact op en verstuur desnoods een nieuwe bevestiging.
 - **Vervallen**: de link is na 14 dagen vervallen zonder antwoord.

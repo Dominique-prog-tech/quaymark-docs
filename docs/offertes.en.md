@@ -23,6 +23,16 @@ Click **Quotations** in the menu on the left. You see the quotations with their 
 
 A new vessel without an IMO or ENI number stops the quotation: the principal can accept it in the portal, and then nobody adds a number any more. Enter the number, choose a known vessel, or leave the vessel empty.
 
+## Email again
+
+If the email does not go out, Quaymark tells you why, for example a wrong email address. The quotation is then still fixed, with its number and its PDF. A quotation that was sent and is still valid has the **Email again** button. Use it too if the principal has lost the email.
+
+1. Click **Email again**.
+2. Check the address under **To** and correct it if needed. Quaymark fills in the principal's email address.
+3. Click **Email again**.
+
+The email goes out with the same number and the same PDF. The quotation itself and its validity do not change, and the portal users do not get a second notification. The address applies to this email only: if the principal's address is wrong, correct it on their relation too. → [Relations](relaties.md)
+
 ## Accepting or declining
 
 - The principal can accept or decline the quotation in the **principal portal**, as long as it is valid. → [Principal portal](relaties.md#principal-portal)

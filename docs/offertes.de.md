@@ -23,6 +23,16 @@ Klicken Sie im Menü links auf **Angebote**. Sie sehen die Angebote mit Nummer, 
 
 Ein neues Schiff ohne IMO- oder ENI-Nummer hält das Angebot auf: Der Auftraggeber kann es im Portal annehmen, und dann fügt niemand mehr eine Nummer hinzu. Geben Sie die Nummer ein, wählen Sie ein bekanntes Schiff oder lassen Sie das Schiff leer.
 
+## Erneut mailen
+
+Geht die E-Mail nicht hinaus, sagt Quaymark warum, zum Beispiel wegen einer falschen E-Mail-Adresse. Das Angebot ist dann trotzdem fest, mit seiner Nummer und seinem PDF. Bei einem gesendeten, noch gültigen Angebot steht die Schaltfläche **Erneut mailen**. Verwenden Sie sie auch, wenn der Auftraggeber die E-Mail verloren hat.
+
+1. Klicken Sie auf **Erneut mailen**.
+2. Prüfen Sie die Adresse bei **An** und korrigieren Sie sie bei Bedarf. Quaymark trägt die E-Mail-Adresse des Auftraggebers ein.
+3. Klicken Sie auf **Erneut mailen**.
+
+Die E-Mail geht mit derselben Nummer und demselben PDF hinaus. Das Angebot selbst und seine Gültigkeit ändern sich nicht, und die Portalbenutzer erhalten keine zweite Benachrichtigung. Die Adresse gilt nur für diese E-Mail: Ist die Adresse des Auftraggebers falsch, korrigieren Sie sie auch in seiner Beziehung. → [Beziehungen](relaties.md)
+
 ## Annehmen oder ablehnen
 
 - Der Auftraggeber kann das Angebot im **Auftraggeberportal** annehmen oder ablehnen, solange es gültig ist. → [Auftraggeberportal](relaties.md#auftraggeberportal)
