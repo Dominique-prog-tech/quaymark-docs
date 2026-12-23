@@ -39,7 +39,7 @@ Die ausgestellten Rechnungen mit einem Saldo, die älteste Fälligkeit zuerst, m
 
 ## Erinnerungen
 
-Nach der Anzahl Tage aus [Firmendaten](bureaugegevens.md) (standardmäßig 7, 21 und 35 nach Fälligkeit) erscheint bei der Rechnung **Erinnerung senden**, danach **Zweite Erinnerung senden** und **Mahnung senden**. Zwischen zwei Stufen liegt mindestens der Unterschied zwischen ihren Fristen (standardmäßig 14 Tage), auch wenn Sie spät mit dem Erinnern beginnen. Eine Erinnerung geht nie von selbst hinaus: nur mit einem Klick, nach einer Bestätigung.
+Nach der Anzahl Tage aus [Firmendaten](bureaugegevens.md) (standardmäßig 7, 21 und 35 nach Fälligkeit) erscheint bei der Rechnung **Erinnerung senden**, danach **Zweite Erinnerung senden** und **Mahnung senden**. Zwischen zwei Stufen liegt mindestens der Unterschied zwischen ihren Fristen (standardmäßig 14 Tage), auch wenn Sie spät mit dem Erinnern beginnen. Eine Erinnerung geht nie von selbst hinaus: nur mit einem Klick, nach einer Bestätigung. Darf Ihr Büro noch keine E-Mails nach außen senden, sagt Quaymark, dass die Erinnerung zurückgehalten wurde.
 
 Die E-Mail geht über ADM One an die Adresse auf der Rechnung (sonst an die der Beziehung), in der Sprache der Rechnung, mit der Rechnung als PDF, dem offenen Betrag, dem Konto und der strukturierten Mitteilung. Sie erscheint auch im Journal der Beziehung. Jede Stufe ist einmal pro Rechnung möglich.
 

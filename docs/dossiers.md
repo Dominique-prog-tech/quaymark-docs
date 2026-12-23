@@ -40,7 +40,7 @@ Een bewaard dossier heeft deze tabbladen: **Partijen**, **Documenten** (in mappe
 
 ### Afgesloten of geannuleerd
 
-Zet u een dossier op **Afgesloten**, dan toont Quaymark eerst wat er nog openstaat: geen uitgegeven rapport, werk dat nog niet gefactureerd is (met het geraamde bedrag, zoals bij [Te factureren](facturen.md); is er vandaag geen koers voor de munt van het dossier, dan zegt Quaymark dat het bedrag onbekend is), open taken in het journaal, een ondertekening die nog loopt. U kiest **Toch afsluiten**, of **Annuleren** om het eerst af te werken; de status blijft dan zoals hij was. Staat er niets open, dan sluit het dossier meteen af.
+Zet u een dossier op **Afgesloten**, dan toont Quaymark eerst wat er nog openstaat: geen uitgegeven rapport, werk dat nog niet gefactureerd is (met het geraamde bedrag, zoals bij [Te factureren](facturen.md); is er vandaag geen koers voor de munt van het dossier, dan zegt Quaymark dat het bedrag onbekend is; zonder het recht om facturen te bekijken ziet u enkel dat er nog werk te factureren is, zonder bedrag), open taken in het journaal, een ondertekening die nog loopt. U kiest **Toch afsluiten**, of **Annuleren** om het eerst af te werken; de status blijft dan zoals hij was. Staat er niets open, dan sluit het dossier meteen af.
 
 Een **afgesloten** of **geannuleerd** dossier ligt vast. Bovenaan staat een vak dat het zegt, met de **Status**. De blokken van het tabblad **Algemeen** en de **Partijen** zijn enkel nog te lezen, en **Bevestiging versturen** en **Verwijderen** staan er niet meer. Moet er toch iets veranderen, zet de status dan terug (bijvoorbeeld naar Rapportage) en klik op **Bewaren**: het dossier is dan weer open. Opnieuw afsluiten zet een nieuwe afsluitdatum, en elke stap staat in de historiek.
 

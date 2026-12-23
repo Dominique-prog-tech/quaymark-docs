@@ -39,7 +39,7 @@ Les factures émises avec un solde, l'échéance la plus ancienne en premier, av
 
 ## Rappels
 
-Après le nombre de jours indiqué dans [Données du bureau](bureaugegevens.md) (par défaut 7, 21 et 35 après l'échéance), la facture affiche **Envoyer : Rappel**, puis **Envoyer : Deuxième rappel** et **Envoyer : Mise en demeure**. Entre deux étapes, il y a au moins la différence entre leurs délais (14 jours par défaut), même si vous commencez tard à rappeler. Un rappel ne part jamais tout seul : uniquement d'un clic, après une confirmation.
+Après le nombre de jours indiqué dans [Données du bureau](bureaugegevens.md) (par défaut 7, 21 et 35 après l'échéance), la facture affiche **Envoyer : Rappel**, puis **Envoyer : Deuxième rappel** et **Envoyer : Mise en demeure**. Entre deux étapes, il y a au moins la différence entre leurs délais (14 jours par défaut), même si vous commencez tard à rappeler. Un rappel ne part jamais tout seul : uniquement d'un clic, après une confirmation. Si votre bureau ne peut pas encore envoyer d'e-mails à l'extérieur, Quaymark indique que le rappel a été retenu.
 
 L'e-mail part via ADM One vers l'adresse sur la facture (sinon celle de la relation), dans la langue de la facture, avec la facture en PDF, le montant dû, le compte et la communication structurée. Il figure aussi dans le journal de la relation. Chaque étape est possible une fois par facture.
 

@@ -40,7 +40,7 @@ A saved file has these tabs: **Parties**, **Documents** (in folders, those of th
 
 ### Closed or cancelled
 
-When you set a file to **Closed**, Quaymark first shows what is still open: no issued report, work not yet invoiced (with the estimated amount, as under [To invoice](facturen.md); if there is no rate today for the file's currency, Quaymark says the amount is unknown), open tasks in the journal, a signature still pending. You choose **Close anyway**, or **Cancel** to finish it first; the status then stays as it was. If nothing is open, the file closes straight away.
+When you set a file to **Closed**, Quaymark first shows what is still open: no issued report, work not yet invoiced (with the estimated amount, as under [To invoice](facturen.md); if there is no rate today for the file's currency, Quaymark says the amount is unknown; without the right to view invoices you only see that there is work left to invoice, without an amount), open tasks in the journal, a signature still pending. You choose **Close anyway**, or **Cancel** to finish it first; the status then stays as it was. If nothing is open, the file closes straight away.
 
 A **closed** or **cancelled** file is fixed. A box at the top says so, with the **Status**. The blocks of the **General** tab and the **Parties** can only be read, and **Send confirmation** and **Delete** are no longer there. If something still has to change, set the status back (for example to Reporting) and click **Save**: the file is then open again. Closing it again sets a new closing date, and every step is in the history.
 

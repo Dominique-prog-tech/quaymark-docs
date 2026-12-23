@@ -39,7 +39,7 @@ The issued invoices with a balance, oldest due date first, with the status (**Op
 
 ## Reminders
 
-After the number of days in [Company details](bureaugegevens.md) (by default 7, 21 and 35 after the due date), the invoice shows **Send Reminder**, then **Send Second reminder** and **Send Final notice**. Between two steps there is at least the difference between their periods (14 days by default), even if you start reminding late. A reminder is never sent by itself: only with a click, after a confirmation.
+After the number of days in [Company details](bureaugegevens.md) (by default 7, 21 and 35 after the due date), the invoice shows **Send Reminder**, then **Send Second reminder** and **Send Final notice**. Between two steps there is at least the difference between their periods (14 days by default), even if you start reminding late. A reminder is never sent by itself: only with a click, after a confirmation. If your office may not email externally yet, Quaymark says the reminder was held back.
 
 The email goes through ADM One to the address on the invoice (otherwise that of the relation), in the language of the invoice, with the invoice as a PDF, the amount outstanding, the account and the structured reference. It also appears in the relation's journal. Each step can be done once per invoice.
 

@@ -39,7 +39,7 @@ De uitgegeven facturen met een saldo, de oudste vervaldag eerst, met de status (
 
 ## Herinneringen
 
-Na het aantal dagen dat in [Bureaugegevens](bureaugegevens.md) staat (standaard 7, 21 en 35 na de vervaldag) verschijnt bij de factuur **Herinnering versturen**, daarna **Tweede herinnering versturen** en **Aanmaning versturen**. Tussen twee stappen zit minstens het verschil tussen hun termijnen (standaard 14 dagen), ook als u laat begint met herinneren. Een herinnering vertrekt nooit vanzelf: enkel met een klik, na een bevestiging.
+Na het aantal dagen dat in [Bureaugegevens](bureaugegevens.md) staat (standaard 7, 21 en 35 na de vervaldag) verschijnt bij de factuur **Herinnering versturen**, daarna **Tweede herinnering versturen** en **Aanmaning versturen**. Tussen twee stappen zit minstens het verschil tussen hun termijnen (standaard 14 dagen), ook als u laat begint met herinneren. Een herinnering vertrekt nooit vanzelf: enkel met een klik, na een bevestiging. Mag uw bureau nog niet extern mailen, dan zegt Quaymark dat de herinnering tegengehouden is.
 
 De mail gaat via ADM One naar het e-mailadres op de factuur (anders dat van de relatie), in de taal van de factuur, met de factuur als PDF, het openstaande bedrag, de rekening en de gestructureerde mededeling. Hij komt ook in het journaal van de relatie. Elke stap kan één keer per factuur.
 
