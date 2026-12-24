@@ -33,6 +33,8 @@ Quaymark erstellt einen Entwurf für den Auftraggeber der Akte:
 - sonst pro Sachverständigen eine Zeile mit seinen Stunden mal seinem Stundensatz, und eine eigene Zeile für den Zuschlag (Wochenende, Feiertag oder Nacht), wo er gilt, der Nachtzuschlag nur für die Stunden in der Nacht;
 - danach die Kosten, die auf **Weiterberechnen** stehen.
 
+Die erste Zeile nennt das Schiff und den Hafen. Sie stehen auch oben auf der Rechnung, unter **Unsere Akte**, damit Ihr Kunde sofort sieht, worum es geht.
+
 Was bereits auf einer anderen Rechnung steht, zählt nicht mit. Die Tarife kommen aus [Tarife](tarieven.md). Fehlt ein Stundensatz, steht die Zeile auf 0,00 und Quaymark weist darauf hin.
 
 Sagt Quaymark **Es gibt nichts zu fakturieren**, dann hat die Besichtigungsart keine Pauschale, die Akte keine offenen Leistungen und keine Kosten auf **Weiterberechnen**. Tragen Sie die Pauschale bei [Tarife](tarieven.md) ein, erfassen Sie die Leistungen oder setzen Sie Kosten auf **Weiterberechnen**, und schlagen Sie die Rechnung erneut vor.

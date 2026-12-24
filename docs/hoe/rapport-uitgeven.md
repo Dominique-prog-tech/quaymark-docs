@@ -10,6 +10,6 @@ description: "Van de rubrieken op het tabblad Rapport tot een vastgelegde versie
 4. **Klik op Rapport uitgeven** op het onderdeel **Uitgifte**. Het venster zegt wat het uitgeven nog tegenhoudt. Het rapport wordt versie 1, met zijn vingerafdruk, en verandert daarna niet meer. → [Rapport uitgeven en verzenden](../dossiers.md#rapport-uitgeven-en-verzenden)
 5. **Laat het ondertekenen** (heeft uw bureau een OKSign-contract): **Laten ondertekenen** bij de versie; de surveyor tekent met eID of itsme. → [Rapport ondertekenen](../dossiers.md#rapport-ondertekenen)
 6. **Klik op Verzenden.** De opdrachtgever staat al bij de ontvangers; voeg er partijen van het dossier bij die het rapport ook moeten krijgen. In de kolom Verzonden ziet u daarna of elke mail aankwam. → [Rapport verzenden](../dossiers.md#rapport-verzenden)
-7. **Moet er iets rechtgezet worden,** gebruik dan **Nieuwe versie uitgeven** en geef een reden. De vorige versie blijft bewaard.
+7. **Moet er iets rechtgezet worden,** gebruik dan **Nieuwe versie uitgeven** en geef een reden: uw klant leest ze. De vorige versie blijft bewaard.
 
 Zie ook: [Hoe zet ik ons logo in het rapport?](logo-in-rapport.md)

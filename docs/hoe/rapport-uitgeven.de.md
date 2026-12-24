@@ -10,6 +10,6 @@ description: "Von den Abschnitten auf der Registerkarte Bericht zu einer festges
 4. **Klicken Sie auf Bericht herausgeben** im Teil **Herausgabe**. Das Fenster sagt, was das Herausgeben noch verhindert. Der Bericht wird Version 1, mit seinem Fingerabdruck, und ändert sich danach nicht mehr. → [Bericht herausgeben und senden](../dossiers.md#bericht-herausgeben-und-senden)
 5. **Lassen Sie ihn unterschreiben** (hat Ihr Büro einen OKSign-Vertrag): **Unterschreiben lassen** bei der Version; der Sachverständige unterschreibt mit eID oder itsme. → [Bericht unterschreiben lassen](../dossiers.md#bericht-unterschreiben-lassen)
 6. **Klicken Sie auf Senden.** Der Auftraggeber steht schon bei den Empfängern; fügen Sie die Parteien der Akte hinzu, die den Bericht auch erhalten sollen. Die Spalte Versendet zeigt danach, ob jede E-Mail ankam. → [Bericht senden](../dossiers.md#bericht-senden)
-7. **Muss etwas berichtigt werden?** Verwenden Sie **Neue Version herausgeben** und geben Sie einen Grund an. Die vorige Version bleibt erhalten.
+7. **Muss etwas berichtigt werden?** Verwenden Sie **Neue Version herausgeben** und geben Sie einen Grund an: Ihr Kunde liest ihn. Die vorige Version bleibt erhalten.
 
 Siehe auch: [Wie setze ich unser Logo in den Bericht?](logo-in-rapport.md)

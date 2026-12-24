@@ -33,6 +33,8 @@ Quaymark crée un brouillon pour le donneur d'ordre du dossier :
 - sinon une ligne par expert avec ses heures multipliées par son tarif horaire, et une ligne distincte pour le supplément (week-end, jour férié ou nuit) lorsqu'il s'applique, le supplément de nuit uniquement pour les heures de nuit ;
 - ensuite les frais marqués **Refacturer**.
 
+La première ligne mentionne le navire et le port. Ils figurent aussi en haut de la facture, sous **Notre dossier**, pour que votre client voie tout de suite de quoi il s'agit.
+
 Ce qui figure déjà sur une autre facture n'est pas repris. Les tarifs viennent de [Tarifs](tarieven.md). S'il manque un tarif horaire, la ligne est à 0,00 et Quaymark le signale.
 
 Si Quaymark indique **Il n'y a rien à facturer**, le type d'expertise n'a pas de forfait, le dossier n'a pas de prestations ouvertes et aucuns frais ne sont sur **Refacturer**. Indiquez le forfait dans [Tarifs](tarieven.md), encodez les prestations ou mettez des frais sur **Refacturer**, puis proposez à nouveau la facture.

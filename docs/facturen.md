@@ -33,6 +33,8 @@ Quaymark maakt een klad voor de opdrachtgever van het dossier:
 - anders komt er per surveyor een regel met zijn uren maal zijn uurtarief, en een aparte regel voor de toeslag (weekend, feestdag of nacht) waar die geldt, de nachttoeslag enkel voor de uren in de nacht;
 - daarna de kosten die u op **Doorrekenen** zette.
 
+De eerste regel noemt het schip en de haven. Ze staan ook bovenaan de factuur, onder **Ons dossier**, zodat uw klant meteen ziet waarover ze gaat.
+
 Wat al op een andere factuur staat, telt niet mee. De tarieven komen uit [Tarieven](tarieven.md). Ontbreekt er een uurtarief, dan staat de regel op 0,00 en zegt Quaymark het.
 
 Zegt Quaymark **Er is niets te factureren**, dan heeft de soort survey geen forfait, staan er geen open prestaties op het dossier en staat er geen kost op **Doorrekenen**. Vul het forfait in bij [Tarieven](tarieven.md), geef de prestaties in, of zet een kost op **Doorrekenen**, en stel de factuur opnieuw voor.

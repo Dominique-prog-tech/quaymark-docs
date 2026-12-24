@@ -58,7 +58,7 @@ Het bureau kan een aanvraagformulier op zijn eigen website zetten. Wie het invul
 
 ## Meldingen aan de opdrachtgever
 
-De portaalgebruikers van de opdrachtgever krijgen een mail als hun aanvraag aanvaard of geweigerd wordt, als een dossier gepland, verplaatst of geannuleerd wordt, als het bureau een offerte of een bericht stuurt, en als er een rapport, brief, certificaat, factuur of creditnota uitgegeven wordt. De mail bevat geen bijlage, wel een link naar het portaal. U zet het per relatie uit op het tabblad Opdrachtgeversportaal; elke gebruiker kan het ook zelf uitzetten (staat het voor de relatie uit, dan zegt de pagina Meldingen in het portaal dat).
+De portaalgebruikers van de opdrachtgever krijgen een mail als hun aanvraag aanvaard of geweigerd wordt, als een dossier gepland, verplaatst of geannuleerd wordt, als het bureau een offerte of een bericht stuurt, en als er een rapport, brief, certificaat, factuur of creditnota uitgegeven wordt. Elke mail noemt in het onderwerp het schip, de referentie van de opdrachtgever en uw dossiernummer, en in de tekst het schip en de haven; onderaan staat de naam van uw bureau. De mail bevat geen bijlage, wel een link naar het portaal. U zet het per relatie uit op het tabblad Opdrachtgeversportaal; elke gebruiker kan het ook zelf uitzetten (staat het voor de relatie uit, dan zegt de pagina Meldingen in het portaal dat).
 
 De mail over de planning vertrekt tien minuten na uw laatste wijziging. Verschuift u een dossier in die tijd nog eens, dan krijgt de opdrachtgever één mail, met het laatste uur. → [Verplaatsen en de eindtijd](planning.md#verplaatsen-en-de-eindtijd)
 

@@ -58,7 +58,7 @@ The firm can put a request form on its own website. Whoever fills it in needs no
 
 ## Notifications to the principal
 
-The principal's portal users receive an email when their request is accepted or declined, when a file is scheduled, moved or cancelled, when the firm sends a quotation or a message, and when a report, letter, certificate, invoice or credit note is issued. The email has no attachment, only a link to the portal. You turn it off per contact on the Principal portal tab; each user can also turn it off (if it is off for the contact, the Notifications page in the portal says so).
+The principal's portal users receive an email when their request is accepted or declined, when a file is scheduled, moved or cancelled, when the firm sends a quotation or a message, and when a report, letter, certificate, invoice or credit note is issued. Each email gives the vessel, the principal's reference and your file number in the subject, and the vessel and the port in the text; the name of your firm is at the bottom. The email has no attachment, only a link to the portal. You turn it off per contact on the Principal portal tab; each user can also turn it off (if it is off for the contact, the Notifications page in the portal says so).
 
 The email about the schedule goes out ten minutes after your last change. If you move a file again within that time, the principal receives one email, with the latest time. → [Moving and the end time](planning.md#moving-and-the-end-time)
 

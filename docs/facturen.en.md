@@ -33,6 +33,8 @@ Quaymark creates a draft for the principal of the file:
 - otherwise one line per surveyor with their hours times their hourly rate, and a separate line for the surcharge (weekend, public holiday or night) where it applies, the night surcharge only for the hours at night;
 - then the expenses marked **Recharge**.
 
+The first line names the vessel and the port. They are also at the top of the invoice, under **Our file**, so your client sees at once what it is about.
+
 Anything already on another invoice is left out. The rates come from [Rates](tarieven.md). If an hourly rate is missing, the line is at 0.00 and Quaymark says so.
 
 If Quaymark says **There is nothing to invoice**, the survey type has no fixed fee, the file has no open time entries and no expense is set to **Recharge**. Fill in the fixed fee under [Rates](tarieven.md), enter the time, or set an expense to **Recharge**, and propose the invoice again.
