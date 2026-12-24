@@ -4,79 +4,96 @@ hide:
   - toc
 title: Handbuch für maritime Besichtigungsbüros
 description: "Handbuch von Quaymark: Akten, Feststellungen vor Ort mit Beweiskraft, Berichte, Schreiben und Bescheinigungen für maritime Besichtigungs- und Sachverständigenbüros."
+# Per tabblad van het menu één zin. De lijst met pagina's komt vanzelf uit het menu (_appkit/tools/docs-site/onthaal_onderwerpen.py).
+onderwerpen:
+  "Erste Schritte":
+    icoon: rocket-launch-outline
+    zin: "Der Startbildschirm, die Anmeldung, die Zwei-Faktor-Authentifizierung und Ihr Passwort."
+  "Wie mache ich…?":
+    icoon: help-circle-outline
+    zin: "Kurze Antworten in wenigen Schritten, mit einem Link zur Erklärung des Bildschirms."
+  "Aufträge und Akten":
+    icoon: folder-open-outline
+    zin: "Von der Anfrage und der Auftragsbestätigung bis zur Akte, mit Ihren Beziehungen und Schiffen."
+  "Außendienst-App":
+    icoon: cellphone
+    zin: "An Bord, auch offline: Ihre Akten, Feststellungen mit Fotos, die Checkliste und Ihre Zeit."
+  "Planung und Personal":
+    icoon: calendar-account-outline
+    zin: "Wer macht was, und wann: Planung, Bereitschaft, Qualifikationen und Freiberufler."
+  "Abrechnung":
+    icoon: receipt-text-outline
+    zin: "Angebote, Rechnungen, und was bezahlt ist oder noch offensteht."
+  "Einstellungen":
+    icoon: cog-outline
+    zin: "Die Firmendaten, Besichtigungsarten, Tarife, Vorlagen und Aufbewahrungsfristen."
+  "Videos":
+    icoon: play-circle-outline
+    kort: true
+    zin: "Die Anleitungsfilme dieses Handbuchs an einem Ort."
 ---
 
-<div class="qm-hero" markdown>
+<div class="onthaal" markdown>
+<div class="onthaal__tekst" markdown>
 
-# Quaymark Dokumentation
+# Vom Auftrag bis zur Rechnung, auf einer Plattform
 
-Das Handbuch für Quaymark, die Plattform für maritime Besichtigungsbüros. Vom Auftrag bis zum herausgegebenen Bericht:
-Akten, Feststellungen vor Ort mit Beweiskraft, Schreiben, Bescheinigungen und das Beweispaket.
+Das Handbuch von Quaymark. Jede Seite beschreibt, was Sie auf dem Bildschirm sehen: vom Auftrag und den Feststellungen an Bord bis zum Bericht und zur Rechnung.
+
+<button class="onthaal__zoek" type="button" onclick="document.querySelector('.md-search__input').focus()">Wonach suchen Sie?</button>
+
+<div class="onthaal__knoppen" markdown>
+
+[Erste Schritte](aan-de-slag.md){ .onthaal__knop .onthaal__knop--vol }
+[Alle Themen](#alle-themen){ .onthaal__knop }
+
+</div>
+</div>
+<div class="onthaal__beeld" markdown>
+
+![Der Startbildschirm von Quaymark mit den Kacheln je Status und den Karten, die Aufmerksamkeit brauchen.](images/startscherm-de.png){ .off-glb }
+
+</div>
+</div>
+
+## Neu hier? Beginnen Sie mit diesen drei
+
+<div class="begin" markdown>
+
+1.  **[Erste Schritte](aan-de-slag.md)**
+
+    Der Startbildschirm, die Anmeldung und die Sicherheit Ihres Kontos.
+
+2.  **[Eine neue Akte anlegen](hoe/nieuw-dossier.md)**
+
+    In wenigen Schritten, auch wenn der Auftrag per E-Mail oder als PDF kommt.
+
+3.  **[Die Außendienst-App](veldapp/aan-de-slag.md)**
+
+    An Bord: Feststellungen mit Fotos, die Checkliste und die Unterschrift.
 
 </div>
 
-!!! info "Das Handbuch folgt der App"
-    Jede Seite beschreibt, was Sie in Quaymark auf dem Bildschirm sehen, auf Niederländisch, Französisch, Englisch und Deutsch.
-    Suchen Sie eher eine Aufgabe als einen Bildschirm? Beginnen Sie mit **Wie mache ich…?**.
+Lieber ansehen? Alle Filme finden Sie unter [Videos](videos.md).
 
-## Alle Themen
+## Alle Themen { #alle-themen }
 
-<div class="grid cards" markdown>
+<!-- alle-onderwerpen -->
 
--   :material-rocket-launch-outline: **Erste Schritte**
+## Keine Antwort gefunden?
 
-    ---
+<div class="hulp" markdown>
 
-    Der Startbildschirm, die Anmeldung, die Zwei-Faktor-Authentifizierung und Ihr Passwort.
+-   **Hilfe zu Ihrem Bildschirm**
 
-    [Erste Schritte](aan-de-slag.md)
+    Klicken Sie in Quaymark oben rechts auf die Hilfe-Schaltfläche. Sie erhalten die Erklärung zu dem Bildschirm, auf dem Sie sich befinden.
 
--   :material-help-circle-outline: **Wie mache ich…?**
+-   **Stellen Sie Ihre Frage**
 
-    ---
+    Öffnen Sie unten im Menü das [Kundenportal](aan-de-slag.md#kundenportal). Dort finden Sie Ihre Tickets bei ADM-Concept.
 
-    Kurze Antworten in wenigen Schritten: eine Akte anlegen, einen Bericht herausgeben, ein Protestschreiben, ein Beweispaket.
+-   **Rufen Sie uns an oder schreiben Sie uns**
 
-    [Alle Fragen](hoe/index.md)
-
--   :material-folder-open-outline: **Akten**
-
-    ---
-
-    Die Arbeitsliste des Büros: der Auftrag, Feststellungen und Checkliste, der Bericht, Schreiben und Bescheinigungen. Die Planung zeigt, wer was macht, und wann.
-
-    [Akten](dossiers.md) · [Planung](planning.md)
-
--   :material-cellphone: **Außendienst-App**
-
-    ---
-
-    An Bord, auch offline: Ihre Akten nach Tag, Feststellungen mit Fotos, die Checkliste, unterschreiben lassen und Ihre Zeit.
-
-    [Erste Schritte mit der Außendienst-App](veldapp/aan-de-slag.md) · [Offline](veldapp/zonder-bereik.md)
-
--   :material-ferry: **Beziehungen und Schiffe**
-
-    ---
-
-    Auftraggeber und andere Parteien mit ihren Ansprechpartnern, und die Schiffe mit ihren Dokumenten.
-
-    [Beziehungen](relaties.md) · [Schiffe](schepen.md)
-
--   :material-file-document-edit-outline: **Berichte und Vorlagen**
-
-    ---
-
-    Die Word-Vorlagen des Büros in vier Sprachen, und die Standardtexte für die Abschnitte.
-
-    [Vorlagen](sjablonen.md) · [Standardtexte](standaardteksten.md)
-
--   :material-cog-outline: **Einstellungen**
-
-    ---
-
-    Besichtigungsarten, Niederlassungen, Häfen, Standardordner, Auswahllisten.
-
-    [Besichtigungsarten](soorten-survey.md) · [Niederlassungen](vestigingen.md) · [Häfen](havens.md) · [Standardordner](standaardmappen.md) · [Auswahllisten](categorieen-en-plaatsen.md)
+    Telefonnummer und E-Mail-Adresse von ADM-Concept stehen auf der Seite [Contact](https://www.adm-concept.be/en/contact/) (auf Englisch).
 
 </div>

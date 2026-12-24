@@ -4,79 +4,96 @@ hide:
   - toc
 title: Manual for marine survey offices
 description: "Quaymark manual: files, on-site findings with evidential value, reports, letters and certificates for marine survey and loss adjusting offices."
+# Per tabblad van het menu één zin. De lijst met pagina's komt vanzelf uit het menu (_appkit/tools/docs-site/onthaal_onderwerpen.py).
+onderwerpen:
+  "Getting started":
+    icoon: rocket-launch-outline
+    zin: "The start screen, signing in, two-factor authentication and your password."
+  "How do I…?":
+    icoon: help-circle-outline
+    zin: "Short answers in a few steps, with a link to the explanation of the screen."
+  "Assignments and files":
+    icoon: folder-open-outline
+    zin: "From the request and the order confirmation to the file, with your relations and vessels."
+  "Field app":
+    icoon: cellphone
+    zin: "On board, even offline: your files, findings with photos, the checklist and your time."
+  "Scheduling and staff":
+    icoon: calendar-account-outline
+    zin: "Who does what, and when: schedule, on-call duty, qualifications and freelancers."
+  "Invoicing":
+    icoon: receipt-text-outline
+    zin: "Quotations, invoices, and what is paid or still outstanding."
+  "Settings":
+    icoon: cog-outline
+    zin: "The company details, survey types, rates, templates and retention periods."
+  "Videos":
+    icoon: play-circle-outline
+    kort: true
+    zin: "The instruction films of this manual in one place."
 ---
 
-<div class="qm-hero" markdown>
+<div class="onthaal" markdown>
+<div class="onthaal__tekst" markdown>
 
-# Quaymark Documentation
+# From instruction to invoice, in one platform
 
-The manual for Quaymark, the platform for marine survey offices. From the instruction to the issued report: files,
-on-site findings with evidential value, letters, certificates and the evidence package.
+The Quaymark manual. Every page describes what you see on screen: from the instruction and the findings on board to the report and the invoice.
+
+<button class="onthaal__zoek" type="button" onclick="document.querySelector('.md-search__input').focus()">What are you looking for?</button>
+
+<div class="onthaal__knoppen" markdown>
+
+[Getting started](aan-de-slag.md){ .onthaal__knop .onthaal__knop--vol }
+[All topics](#all-topics){ .onthaal__knop }
+
+</div>
+</div>
+<div class="onthaal__beeld" markdown>
+
+![The Quaymark start screen with the tiles per status and the cards that need attention.](images/startscherm-en.png){ .off-glb }
+
+</div>
+</div>
+
+## New here? Start with these three
+
+<div class="begin" markdown>
+
+1.  **[Getting started](aan-de-slag.md)**
+
+    The start screen, signing in and the security of your account.
+
+2.  **[Create a new file](hoe/nieuw-dossier.md)**
+
+    In a few steps, also when the instruction arrives by email or as a PDF.
+
+3.  **[The field app](veldapp/aan-de-slag.md)**
+
+    On board: findings with photos, the checklist and getting a signature.
 
 </div>
 
-!!! info "The manual follows the app"
-    Every page describes what you see on screen in Quaymark, in Dutch, French, English and German.
-    Looking for a task rather than a screen? Start with **How do I…?**.
+Prefer to watch? All the films are together under [Videos](videos.md).
 
-## All topics
+## All topics { #all-topics }
 
-<div class="grid cards" markdown>
+<!-- alle-onderwerpen -->
 
--   :material-rocket-launch-outline: **Getting started**
+## Didn't find the answer?
 
-    ---
+<div class="hulp" markdown>
 
-    The start screen, signing in, two-factor authentication and your password.
+-   **Help for your screen**
 
-    [Getting started](aan-de-slag.md)
+    In Quaymark, click the help button at the top right. You get the explanation of the screen you are on.
 
--   :material-help-circle-outline: **How do I…?**
+-   **Ask your question**
 
-    ---
+    Open the [Customer portal](aan-de-slag.md#customer-portal) at the bottom of the menu. Your tickets at ADM-Concept are there.
 
-    Short answers in a few steps: create a file, issue a report, a letter of protest, an evidence package.
+-   **Call or email us**
 
-    [All questions](hoe/index.md)
-
--   :material-folder-open-outline: **Files**
-
-    ---
-
-    The office's work list: the instruction, findings and checklist, the report, letters and certificates. The schedule shows who does what, and when.
-
-    [Files](dossiers.md) · [Schedule](planning.md)
-
--   :material-cellphone: **Field app**
-
-    ---
-
-    On board, even offline: your files by day, findings with photos, the checklist, getting a signature and your time.
-
-    [Getting started with the field app](veldapp/aan-de-slag.md) · [Offline](veldapp/zonder-bereik.md)
-
--   :material-ferry: **Relations and vessels**
-
-    ---
-
-    Principals and other parties with their contacts, and the vessels with their documents.
-
-    [Relations](relaties.md) · [Vessels](schepen.md)
-
--   :material-file-document-edit-outline: **Reports and templates**
-
-    ---
-
-    The office's Word templates in four languages, and the standard texts for the sections.
-
-    [Templates](sjablonen.md) · [Standard texts](standaardteksten.md)
-
--   :material-cog-outline: **Settings**
-
-    ---
-
-    Survey types, offices, ports, standard folders, categories and locations.
-
-    [Survey types](soorten-survey.md) · [Offices](vestigingen.md) · [Ports](havens.md) · [Standard folders](standaardmappen.md) · [Choice lists](categorieen-en-plaatsen.md)
+    The phone number and email address of ADM-Concept are on the [Contact](https://www.adm-concept.be/en/contact/) page.
 
 </div>

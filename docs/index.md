@@ -4,79 +4,96 @@ hide:
   - toc
 title: Handleiding voor maritieme surveybureaus
 description: "Handleiding van Quaymark: dossiers, vaststellingen ter plaatse met bewijswaarde, rapporten, brieven en certificaten voor maritieme survey- en expertisebureaus."
+# Per tabblad van het menu één zin. De lijst met pagina's komt vanzelf uit het menu (_appkit/tools/docs-site/onthaal_onderwerpen.py).
+onderwerpen:
+  "Aan de slag":
+    icoon: rocket-launch-outline
+    zin: "Het startscherm, aanmelden, tweestapsverificatie en uw wachtwoord."
+  "Hoe doe ik…?":
+    icoon: help-circle-outline
+    zin: "Korte antwoorden in een paar stappen, met een link naar de uitleg bij het scherm."
+  "Opdrachten en dossiers":
+    icoon: folder-open-outline
+    zin: "Van de aanvraag en de opdrachtbevestiging tot het dossier, en uw relaties en schepen."
+  "Veldapp":
+    icoon: cellphone
+    zin: "Aan boord, ook zonder bereik: uw dossiers, vaststellingen met foto's, de checklist en uw tijd."
+  "Planning en personeel":
+    icoon: calendar-account-outline
+    zin: "Wie doet wat, en wanneer: planning, wachtdiensten, bevoegdheden en freelancers."
+  "Facturatie":
+    icoon: receipt-text-outline
+    zin: "Offertes, facturen, en wat er betaald is of nog openstaat."
+  "Instellingen":
+    icoon: cog-outline
+    zin: "De gegevens van het bureau, soorten survey, tarieven, sjablonen en bewaartermijnen."
+  "Video's":
+    icoon: play-circle-outline
+    kort: true
+    zin: "De instructiefilms van deze handleiding op één plaats."
 ---
 
-<div class="qm-hero" markdown>
+<div class="onthaal" markdown>
+<div class="onthaal__tekst" markdown>
 
-# Quaymark Documentatie
+# Van opdracht tot factuur, in één platform
 
-De handleiding voor Quaymark, het platform voor maritieme survey- en expertisebureaus. Van de opdracht tot het
-uitgegeven rapport: dossiers, vaststellingen ter plaatse met bewijswaarde, brieven, certificaten en het bewijspakket.
+De handleiding van Quaymark. Elke pagina beschrijft wat u op uw scherm ziet: van de opdracht en de vaststellingen aan boord tot het rapport en de factuur.
+
+<button class="onthaal__zoek" type="button" onclick="document.querySelector('.md-search__input').focus()">Waar zoekt u naar?</button>
+
+<div class="onthaal__knoppen" markdown>
+
+[Aan de slag](aan-de-slag.md){ .onthaal__knop .onthaal__knop--vol }
+[Alle onderwerpen](#alle-onderwerpen){ .onthaal__knop }
+
+</div>
+</div>
+<div class="onthaal__beeld" markdown>
+
+![Het startscherm van Quaymark met de tegels per status en de kaarten onder Vraagt aandacht.](images/startscherm.png){ .off-glb }
+
+</div>
+</div>
+
+## Nieuw hier? Begin met deze drie
+
+<div class="begin" markdown>
+
+1.  **[Aan de slag](aan-de-slag.md)**
+
+    Het startscherm, aanmelden en de beveiliging van uw account.
+
+2.  **[Een nieuw dossier aanmaken](hoe/nieuw-dossier.md)**
+
+    In enkele stappen, ook wanneer de opdracht per mail of als pdf komt.
+
+3.  **[De veldapp](veldapp/aan-de-slag.md)**
+
+    Aan boord: vaststellingen met foto's, de checklist en laten tekenen.
 
 </div>
 
-!!! info "De handleiding volgt de app"
-    Elke pagina beschrijft wat u in Quaymark op het scherm ziet, in het Nederlands, het Frans, het Engels en het Duits.
-    Zoekt u een taak eerder dan een scherm, begin dan bij **Hoe doe ik…?**.
+Liever kijken? De films staan samen op [Video's](videos.md).
 
-## Alle onderwerpen
+## Alle onderwerpen { #alle-onderwerpen }
 
-<div class="grid cards" markdown>
+<!-- alle-onderwerpen -->
 
--   :material-rocket-launch-outline: **Aan de slag**
+## Geen antwoord gevonden?
 
-    ---
+<div class="hulp" markdown>
 
-    Het startscherm, aanmelden, tweestapsverificatie en uw wachtwoord.
+-   **Uitleg bij uw scherm**
 
-    [Aan de slag](aan-de-slag.md)
+    Klik in Quaymark rechtsboven op de hulpknop. U krijgt de uitleg bij het scherm waar u op staat.
 
--   :material-help-circle-outline: **Hoe doe ik…?**
+-   **Stel uw vraag**
 
-    ---
+    Open onderaan in het menu het [Klantenportaal](aan-de-slag.md#klantenportaal). Daar staan uw tickets bij ADM-Concept.
 
-    Korte antwoorden in een paar stappen: een dossier aanmaken, een rapport uitgeven, een protestbrief, een bewijspakket.
+-   **Bel of mail ons**
 
-    [Alle vragen](hoe/index.md)
-
--   :material-folder-open-outline: **Dossiers**
-
-    ---
-
-    De werklijst van het bureau: de opdracht, vaststellingen en checklist, het rapport, brieven en certificaten. De planning toont wie wat doet, en wanneer.
-
-    [Dossiers](dossiers.md) · [Planning](planning.md)
-
--   :material-cellphone: **Veldapp**
-
-    ---
-
-    Aan boord, ook zonder bereik: uw dossiers per dag, vaststellingen met foto's, de checklist, laten tekenen en uw tijd.
-
-    [Aan de slag met de veldapp](veldapp/aan-de-slag.md) · [Zonder bereik](veldapp/zonder-bereik.md)
-
--   :material-ferry: **Relaties en schepen**
-
-    ---
-
-    Opdrachtgevers en andere partijen met hun contactpersonen, en de schepen met hun documenten.
-
-    [Relaties](relaties.md) · [Schepen](schepen.md)
-
--   :material-file-document-edit-outline: **Rapporten en sjablonen**
-
-    ---
-
-    De Word-sjablonen van het bureau in vier talen, en de standaardteksten voor de rubrieken.
-
-    [Sjablonen](sjablonen.md) · [Standaardteksten](standaardteksten.md)
-
--   :material-cog-outline: **Instellingen**
-
-    ---
-
-    Soorten survey, vestigingen, havens, standaardmappen, categorieën en plaatsen.
-
-    [Soorten survey](soorten-survey.md) · [Vestigingen](vestigingen.md) · [Havens](havens.md) · [Standaardmappen](standaardmappen.md) · [Keuzelijsten](categorieen-en-plaatsen.md)
+    Het telefoonnummer en het e-mailadres van ADM-Concept staan op de pagina [Contact](https://www.adm-concept.be/contact/).
 
 </div>

@@ -65,6 +65,10 @@ links vanuit de zijlade) blijven gelijk. Pagina's staan er **zonder titel**: dan
 pagina, en hoeft een schermnaam niet nog eens in `nav_translations`. Enkel de **secties** (Home en de groepen) staan daar, in
 fr, en en de.
 
+**De openingspagina vult zichzelf** (24/12/2026): *Alle onderwerpen* komt bij elke bouw uit de `nav:`. Een nieuwe pagina hoeft er dus
+niet bij; een nieuw **tabblad** vraagt een `icoon` en een `zin` in de kop van de vier `index*.md`, onder `onderwerpen:`, anders
+weigert de bouw. Uitleg: `adm-appkit/docs/docs-site-vormgeving.md`, *Het onthaal*.
+
 ## De beelden (sinds 13/11/2026)
 Gegenereerd, in de vier talen, zoals bij CrediMatch: `tools/beelden.mjs` op de gedeelde kern (`adm-appkit/tools/beeldgenerator`). Een nieuw beeld =
 een recept in dat script (naam, route, merkteken) + een verwijzing in elke taalversie van de pagina (`beeld.png`, `beeld-fr.png`, `-en`, `-de`).
