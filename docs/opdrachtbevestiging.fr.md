@@ -8,10 +8,10 @@ Avec une confirmation de mission, vous établissez que le donneur d'ordre accept
 
 ## Définir les conditions générales
 
-En bas du menu, cliquez sur **Administration**, puis sur la tuile **Conditions générales**. Cet écran demande le droit de gérer les conditions générales (par défaut, seul l'administrateur).
+En bas du menu, cliquez sur **Administration**, puis sur la tuile **Conditions générales**. Cet écran demande le droit **Gérer les conditions générales** (par défaut, seul l'administrateur ; vous le donnez sous **Administration**, **Rôles**).
 
-1. Cliquez sur **Nouvelle version**. Le texte de la version en vigueur est déjà prêt, en quatre langues.
-2. Adaptez le texte. Le texte néerlandais est obligatoire ; une langue laissée vide affiche le texte néerlandais.
+1. Cliquez sur **Nouvelle version**. Le texte de la version en vigueur est déjà prêt, dans chaque langue qu'elle comporte.
+2. Adaptez le texte. Une seule langue suffit : une langue laissée vide affiche le texte de la première langue remplie.
 3. Cliquez sur **Enregistrer la version**.
 
 Si rien n'a changé par rapport à la version en vigueur, Quaymark n'en enregistre pas de nouvelle : une version qui ne change rien ne reçoit pas de numéro. La nouvelle version s'applique à chaque confirmation envoyée ensuite. Une version n'est jamais modifiée ni supprimée : le donneur d'ordre accepte toujours une version précise. Double-cliquez sur une version pour voir son texte et son empreinte (SHA-256).
@@ -27,9 +27,9 @@ En haut de la fiche du dossier se trouve le cadre **Confirmation de mission**, a
 3. Choisissez la **Personne de contact** du donneur d'ordre, ou choisissez **Autre adresse** et remplissez l'**E-mail**.
 4. Cliquez sur **Envoyer**.
 
-Le donneur d'ordre reçoit un e-mail avec un lien. Le lien est valable 14 jours. **Renvoyer** crée un nouveau lien et retire le précédent ; **Retirer** invalide le lien sans en envoyer un nouveau.
+Le donneur d'ordre reçoit un e-mail avec un lien, avec le nom et l'adresse de réponse de votre bureau. Vous retrouvez l'e-mail dans le journal du dossier, sous **E-mails**. Le lien est valable 14 jours. **Renvoyer** crée un nouveau lien et retire le précédent ; **Retirer** invalide le lien sans en envoyer un nouveau.
 
-La confirmation décrit la mission : le numéro de dossier, le type d'expertise, le navire, le port, la date, la référence du donneur d'ordre, le tarif et la description. Le tarif provient de l'offre acceptée, sinon de l'accord-cadre avec le donneur d'ordre, sinon des tarifs du bureau. Les tarifs et l'accord-cadre sont en euros, et le tarif figure ainsi dans la confirmation. Si la devise du dossier n'est pas l'euro, le montant dans cette devise est ajouté à titre indicatif, avec le taux de la BCE du jour : la facture convertit plus tard au taux de son propre jour. Une offre est déjà dans la devise du dossier. → [Tarifs](tarieven.md)
+La confirmation décrit la mission : le numéro de dossier, le type d'expertise, le navire, le nom du port, la date, la référence du donneur d'ordre, le tarif et la description. Le tarif provient de l'offre acceptée, sinon de l'accord-cadre avec le donneur d'ordre, sinon des tarifs du bureau. Les tarifs et l'accord-cadre sont en euros, et le tarif figure ainsi dans la confirmation. Si la devise du dossier n'est pas l'euro, le montant dans cette devise est ajouté à titre indicatif, avec le taux de la BCE du jour : la facture convertit plus tard au taux de son propre jour. Une offre est déjà dans la devise du dossier. → [Tarifs](tarieven.md)
 
 ## Ce que voit le donneur d'ordre
 

@@ -4,7 +4,7 @@ description: "Offline arbeiten mit der Außendienst-App: was auf dem Gerät wart
 
 # Offline
 
-An Bord fällt die Verbindung oft weg: im Laderaum, im Maschinenraum, vor Anker. Die Außendienst-App arbeitet dann weiter. Was Sie tun, speichert sie zuerst auf dem Gerät. Sobald wieder eine Verbindung besteht, geht es an Quaymark.
+An Bord fällt die Verbindung oft weg: im Laderaum, im Maschinenraum, vor Anker. Die Außendienst-App arbeitet dann weiter. Was Sie tun, speichert sie zuerst auf dem Gerät. Bei der nächsten Synchronisierung mit Verbindung geht es an Quaymark. → [Wann es gesendet wird](#wann-es-gesendet-wird)
 
 ## Was Sie offline sehen
 
@@ -34,13 +34,13 @@ Was gesendet ist, bekommt ein Häkchen.
 
 ## Noch zu senden
 
-Wartet etwas, steht oben rechts in Meine Akten **… wartend**, und im Menü steht **Noch zu senden** mit der Anzahl. Tippen Sie darauf für die Liste: pro Aktion, was es ist und wann Sie es getan haben, mit *wartet auf Versand*. Steht dort **Alles wurde gesendet.**, hat Quaymark alles.
+Wartet etwas, steht oben rechts in Meine Akten **… wartend**, und im Menü steht **Noch zu senden** mit der Anzahl. Tippen Sie darauf für die Liste: pro Aktion, was es ist und wann Sie es getan haben, mit *wartet auf Versand*. Steht dort **Alles wurde gesendet.**, hat Quaymark alle Ihre Aktionen. Ein Foto, das noch unterwegs ist, steht nicht in dieser Liste: Es wird bei der nächsten Synchronisierung gesendet.
 
 ![Der Bildschirm Noch zu senden mit einer Feststellung, ihrer Beschreibung, der Uhrzeit und wartet auf Versand.](../images/app-wachtrij-de.png "Noch zu senden"){ width="320" }
 
 ### Eine abgelehnte Aktion
 
-Manchmal lehnt Quaymark etwas ab: weil die Akte inzwischen abgeschlossen wurde, weil ein Text zu lang ist oder weil das Büro inzwischen dieselben Angaben geändert hat. Oben in Meine Akten steht dann rot *… abgelehnt — zum Prüfen tippen*. Unter **Noch zu senden** steht die Aktion rot, mit **Vom Server abgelehnt** und dem Grund.
+Manchmal lehnt Quaymark etwas ab: weil die Akte inzwischen abgeschlossen wurde, weil ein Text zu lang ist oder weil das Büro inzwischen dieselben Angaben geändert hat. Auch wenn das Büro die Akte einem anderen Sachverständigen übertragen oder den Status der Akte inzwischen geändert hat, lehnt Quaymark ab, was nicht mehr passt: Wenden Sie sich dann an das Büro. Oben in Meine Akten steht dann rot *… abgelehnt — zum Prüfen tippen*. Unter **Noch zu senden** steht die Aktion rot, mit **Vom Server abgelehnt** und dem Grund.
 
 - **Bearbeiten**: bei einer Feststellung und bei den Umständen und Anwesenden. Das Formular öffnet sich mit dem, was Sie ausgefüllt haben, und dem Grund darüber. Ändern Sie, was Quaymark abgelehnt hat, und tippen Sie auf **Speichern**: Die Aktion wird erneut gesendet, an ihrem Platz in der Reihe. Die Fotos einer Feststellung bleiben dabei (*… Foto(s) bereits gespeichert*). → [Das Büro hat inzwischen geändert](aan-boord.md#das-buro-hat-inzwischen-geandert)
 - **Erneut versuchen**: sendet sie sofort noch einmal. Sinnvoll, wenn die Ursache inzwischen behoben ist.
@@ -60,7 +60,7 @@ Ganz selten ist eine Aktion auf dem Gerät beschädigt. Sie bleibt in der Liste,
 
 ## Abmelden, während etwas wartet
 
-Melden Sie sich ab, während noch etwas wartet, sagt die App, wie viel. Es bleibt auf dem Gerät und wird gesendet, sobald Sie sich wieder anmelden. Ein Kollege, der sich auf demselben Gerät anmeldet, sendet es nicht. → [Abmelden](aan-de-slag.md#abmelden)
+Melden Sie sich ab, während noch etwas wartet, sagt die App, wie viel. Es bleibt auf dem Gerät und wird gesendet, sobald Sie sich wieder anmelden. Ihre Aktionen werden nicht unter dem Namen eines Kollegen gesendet, der sich auf demselben Gerät anmeldet. Geben Sie das Gerät weiter, warten Sie, bis alles gesendet ist, auch die Fotos. → [Abmelden](aan-de-slag.md#abmelden)
 
 ## Häufige Fehler
 
@@ -68,7 +68,7 @@ Melden Sie sich ab, während noch etwas wartet, sagt die App, wie viel. Es bleib
     Die App zeigt nur, was sie schon einmal abgerufen hat. Wurde die Akte zugewiesen, als Sie schon an Bord waren, ist sie noch nicht auf Ihrem Gerät. Synchronisieren Sie, sobald Sie Verbindung haben.
 
 !!! warning "Arbeit, die nicht im Büro ankommt"
-    Schauen Sie unter **Noch zu senden**. Steht sie noch dort, wartet sie auf Verbindung oder wurde abgelehnt. Steht dort **Alles wurde gesendet.**, hat Quaymark sie.
+    Schauen Sie unter **Noch zu senden**. Steht sie noch dort, wartet sie auf Verbindung oder wurde abgelehnt. Steht dort **Alles wurde gesendet.**, sind Ihre Aktionen angekommen. Fehlt nur ein Foto, synchronisieren Sie noch einmal mit guter Verbindung.
 
 ## Siehe auch
 

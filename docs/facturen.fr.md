@@ -16,9 +16,9 @@ Cliquez sur **Factures** dans le menu de gauche. La liste montre les plus récen
 - **Payée** : entièrement payée (voir [Paiements](betalingen.md)) ;
 - **Créditée** : corrigée par une note de crédit.
 
-Une note de crédit elle-même est **Émise**, avec un signe moins devant le montant : ainsi, un export totalise ce qui a réellement été facturé. La colonne **Solde dû** montre ce qui reste à payer sur une facture. Choisissez **À payer** dans **Statut** pour ne voir que les factures ouvertes et échues. Le même statut figure sur la facture elle-même et dans l'onglet **Temps et frais** du dossier.
+Une note de crédit elle-même est **Émise**, avec un signe moins devant le montant : ainsi, un export totalise ce qui a réellement été facturé. La colonne **Solde dû** montre ce qui reste à payer sur une facture. Choisissez **À payer** dans **Statut** pour ne voir que les factures ouvertes et échues. Choisissez une année dans **Année** pour ne voir que les factures de cette année : le chiffre d'affaires de l'année, hors TVA, figure alors au-dessus de la liste. C'est le même montant que sur la carte du chiffre d'affaires du tableau de bord, et un clic sur cette carte ouvre la liste sur cette année. Le même statut figure sur la facture elle-même et dans l'onglet **Temps et frais** du dossier.
 
-Chaque utilisateur du bureau voit les factures ; les établir et les émettre demande un droit distinct.
+Par défaut, chaque collaborateur voit les factures ; un freelance ne les voit pas. Les établir, les émettre et les envoyer demande le droit **Établir et émettre factures et notes de crédit**. L'administrateur règle ces droits sous **Administration**, **Rôles**.
 
 ![Factures avec Nouvelle facture et un Brouillon pour HQ-2026-0007](images/facturen-fr.png "Les factures")
 
@@ -35,9 +35,18 @@ Quaymark crée un brouillon pour le donneur d'ordre du dossier :
 
 Ce qui figure déjà sur une autre facture n'est pas repris. Les tarifs viennent de [Tarifs](tarieven.md). S'il manque un tarif horaire, la ligne est à 0,00 et Quaymark le signale.
 
+Si Quaymark indique **Il n'y a rien à facturer**, le type d'expertise n'a pas de forfait, le dossier n'a pas de prestations ouvertes et aucuns frais ne sont sur **Refacturer**. Indiquez le forfait dans [Tarifs](tarieven.md), encodez les prestations ou mettez des frais sur **Refacturer**, puis proposez à nouveau la facture.
+
 ## Adapter le brouillon
 
 Un brouillon n'a pas encore de numéro et se modifie librement : client, site, date, date de la prestation, langue, référence et lignes. **Ajouter une ligne** ajoute une ligne. La **devise** se choisit dans la même liste que sur le dossier. Un brouillon inutile se jette avec **Supprimer**, à droite en rouge.
+
+Après une modification, cliquez d'abord sur **Enregistrer** : **Aperçu (PDF)**, **Émettre** et **Supprimer** réapparaissent ensuite. Une ligne en cours de saisie est enregistrée aussi.
+
+Si vous retirez une ligne qui vient du dossier, Quaymark demande à l'enregistrement ce qu'il faut en faire, dans la fenêtre **Ne figure plus sur cette facture** :
+
+- **Facturer plus tard** : le travail revient dans [À facturer](#a-facturer) et dans la prochaine proposition de ce dossier ;
+- **Ne pas refacturer** : le travail ne revient plus dans À facturer. Des frais passent sur Ne pas refacturer ; des prestations restent liées à cette facture.
 
 La **date de la prestation** est le jour où le travail a été fourni. Une facture issue de **Proposer une facture** reçoit le dernier jour des prestations qui y figurent ; sans prestations, le champ reste vide. La date figure sur la facture et est transmise via Peppol.
 
@@ -56,17 +65,23 @@ Si nécessaire, adaptez-la par ligne. La mention légale qui accompagne l'autoli
 
 ## Émettre
 
+Il faut pour cela les [données du bureau](bureaugegevens.md) (nom, adresse, numéro de TVA et IBAN) et le pays du client sur sa [fiche relation](relaties.md). En cas d'autoliquidation, son numéro de TVA doit aussi figurer sur cette fiche.
+
 Cliquez sur **Émettre** et confirmez. La facture reçoit alors :
 
 - son **numéro**, par site et par année (F-HQ-2026-0001) ;
-- son **échéance** selon le délai de paiement du donneur d'ordre (sur sa fiche de relation), à défaut celui du bureau ;
+- son **échéance** selon le délai de paiement du donneur d'ordre (sur sa fiche relation), à défaut celui du bureau ;
 - une **communication structurée** et un **QR de paiement** qu'une application bancaire peut scanner.
 
-Le PDF est figé avec son empreinte (SHA-256). La facture ne peut ensuite plus être modifiée ni supprimée. Une facture ne peut pas être datée dans le futur, ni avant la dernière facture émise du même site.
+Le PDF est figé avec son empreinte (SHA-256). La facture ne peut ensuite plus être modifiée ni supprimée. Une facture ne peut pas être datée dans le futur, ni avant la dernière facture émise du même site. Si un collègue a modifié le brouillon entre-temps, Quaymark n'émet rien et montre le nouvel état : vérifiez-le et cliquez à nouveau.
 
 ## Envoyer par e-mail
 
-Une facture ou une note de crédit émise s'envoie avec **Envoyer par e-mail** dans le bloc **Par e-mail**. L'adresse est déjà remplie : celle du client sur la facture ; vous pouvez la modifier. Le PDF est joint, avec un court texte dans la langue de la facture : le numéro et la date, et pour une facture le montant, l'échéance et la communication. Chaque e-mail reste dans le bloc, avec l'adresse et son état.
+Une facture ou une note de crédit émise s'envoie avec **Envoyer par e-mail** dans le bloc **Par e-mail**. Une adresse figure déjà sous **À** ; vous pouvez la modifier. Quaymark prend l'adresse à laquelle cette facture a été envoyée en dernier, sinon **E-mail pour les factures** sur la fiche relation du client, sinon son adresse ordinaire. Si le dernier e-mail à une adresse a été rejeté, Quaymark propose une autre adresse connue.
+
+Le PDF est joint, avec un court texte dans la langue de la facture : le numéro et la date, et pour une facture ce qui **reste à payer**, l'échéance et la communication. Si elle est payée ou créditée, l'e-mail indique qu'il n'y a plus rien à payer. La fenêtre montre cette phrase avant l'envoi.
+
+Chaque e-mail reste dans le bloc, avec l'adresse et le statut chez le destinataire : par exemple **Envoyé**, **Remis** ou **Rejeté**. S'il est rejeté, l'e-mail n'est pas arrivé : vérifiez l'adresse et renvoyez-le.
 
 Une version d'essai n'envoie pas d'e-mail à l'extérieur ; la fenêtre le signale alors.
 

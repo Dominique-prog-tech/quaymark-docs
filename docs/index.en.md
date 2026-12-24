@@ -2,19 +2,19 @@
 hide:
   - navigation
   - toc
-title: Manual for marine survey offices
-description: "Quaymark manual: files, on-site findings with evidential value, reports, letters and certificates for marine survey and loss adjusting offices."
+title: Manual for marine survey firms
+description: "Quaymark manual: files, on-site findings with evidential value, reports, letters and certificates for marine survey and loss adjusting firms."
 # Per tabblad van het menu één zin. De lijst met pagina's komt vanzelf uit het menu (_appkit/tools/docs-site/onthaal_onderwerpen.py).
 onderwerpen:
   "Getting started":
     icoon: rocket-launch-outline
-    zin: "The start screen, signing in, two-factor authentication and your password."
+    zin: "The start screen, signing in, two-step verification and your password."
   "How do I…?":
     icoon: help-circle-outline
     zin: "Short answers in a few steps, with a link to the explanation of the screen."
-  "Assignments and files":
+  "Instructions and survey files":
     icoon: folder-open-outline
-    zin: "From the request and the order confirmation to the file, with your relations and vessels."
+    zin: "From the request and the confirmation of instruction to the file, with your contacts and vessels."
   "Field app":
     icoon: cellphone
     zin: "On board, even offline: your files, findings with photos, the checklist and your time."
@@ -88,12 +88,20 @@ Prefer to watch? All the films are together under [Videos](videos.md).
 
     In Quaymark, click the help button at the top right. You get the explanation of the screen you are on.
 
--   **Ask your question**
+-   **View your tickets**
 
-    Open the [Customer portal](aan-de-slag.md#customer-portal) at the bottom of the menu. Your tickets at ADM-Concept are there.
+    Open the [Customer portal](aan-de-slag.md#customer-portal) at the bottom of the menu. Your tickets at ADM Concept are there.
+
+-   **Ask the manual**
+
+    Click **Ask the manual** at the top right and type your question. You get an answer based on this manual.
+
+-   **Report an error or a wish**
+
+    Click **Send a report** at the top right. Your report arrives as a ticket at ADM Concept. → [Send a report](aan-de-slag.md#send-a-report)
 
 -   **Call or email us**
 
-    The phone number and email address of ADM-Concept are on the [Contact](https://www.adm-concept.be/en/contact/) page.
+    The phone number and email address of ADM Concept are on the [Contact](https://www.adm-concept.be/en/contact/) page.
 
 </div>

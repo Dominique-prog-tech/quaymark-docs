@@ -26,7 +26,7 @@ Installeer de app **Quaymark** uit de App Store of uit Google Play. Er is één 
 2. Vul uw **Gebruikersnaam of e-mail** en uw **Wachtwoord** in. Het oog naast het wachtwoord toont wat u typte.
 3. Tik op **Aanmelden**.
 
-Gebruikt u **tweestapsverificatie**, dan vraagt de app daarna een **Code**: uit uw authenticator-app, of uit een mail die u net kreeg. Hebt u uw authenticator niet bij de hand, tik dan op **Ik gebruik een herstelcode**. Tik op **Bevestigen**. Met **Terug naar aanmelden** begint u opnieuw. → [Tweestapsverificatie](../aan-de-slag.md#tweestapsverificatie)
+Gebruikt u **tweestapsverificatie**, dan vraagt de app daarna de **Code** uit uw authenticator-app. Hebt u uw authenticator niet bij de hand, tik dan op **Ik gebruik een herstelcode**. Tik op **Bevestigen**. Met **Terug naar aanmelden** begint u opnieuw. → [Tweestapsverificatie](../aan-de-slag.md#tweestapsverificatie)
 
 U blijft aangemeld. De app opent op [Mijn dossiers](mijn-dossiers.md).
 
@@ -59,7 +59,7 @@ Onderaan het menu staan **Afmelden** en de versie van de app. Vraagt kantoor wel
 
 Tik op **Afmelden**, in het menu of op het profiel. Afmelden geldt enkel voor dit toestel.
 
-Staat er nog iets op het toestel dat niet verstuurd is, dan zegt de app hoeveel. Het blijft bewaard en vertrekt zodra **u** zich opnieuw aanmeldt. Kies **Annuleren** om aangemeld te blijven, of **Toch afmelden**. Meldt een collega zich op hetzelfde toestel aan, dan ziet hij uw dossiers niet, en uw werk vertrekt niet onder zijn naam.
+Staat er nog iets op het toestel dat niet verstuurd is, dan zegt de app hoeveel. Het blijft bewaard en vertrekt zodra **u** zich opnieuw aanmeldt. Kies **Annuleren** om aangemeld te blijven, of **Toch afmelden**. Meldt een collega zich op hetzelfde toestel aan, dan ziet hij uw dossiers niet, en uw handelingen vertrekken niet onder zijn naam. Geeft u het toestel door, wacht dan tot alles verstuurd is, ook de foto's.
 
 ## Werk Quaymark bij
 

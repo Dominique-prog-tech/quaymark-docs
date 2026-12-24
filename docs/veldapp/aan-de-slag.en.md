@@ -26,7 +26,7 @@ Install the **Quaymark** app from the App Store or Google Play. There is one app
 2. Enter your **Username or email** and your **Password**. The eye next to the password shows what you typed.
 3. Tap **Sign in**.
 
-If you use **two-step verification**, the app then asks for a **Code**: from your authenticator app, or from an email you just received. Don't have your authenticator at hand? Tap **I am using a recovery code**. Tap **Confirm**. **Back to sign-in** starts over. → [Two-factor authentication](../aan-de-slag.md#two-factor-authentication)
+If you use **two-step verification**, the app then asks for the **Code** from your authenticator app. Don't have your authenticator at hand? Tap **I am using a recovery code**. Tap **Confirm**. **Back to sign-in** starts over. → [Two-step verification](../aan-de-slag.md#two-step-verification)
 
 You stay signed in. The app opens on [My files](mijn-dossiers.md).
 
@@ -59,7 +59,7 @@ At the bottom of the menu are **Sign out** and the version of the app. If the of
 
 Tap **Sign out**, in the menu or on the profile. Signing out only applies to this device.
 
-If something on the device has not been sent yet, the app says how many items. They stay saved and are sent as soon as **you** sign in again. Choose **Cancel** to stay signed in, or **Sign out anyway**. If a colleague signs in on the same device, they do not see your files, and your work is not sent under their name.
+If something on the device has not been sent yet, the app says how many items. They stay saved and are sent as soon as **you** sign in again. Choose **Cancel** to stay signed in, or **Sign out anyway**. If a colleague signs in on the same device, they do not see your files, and your actions are not sent under their name. If you pass the device on, wait until everything has been sent, photos included.
 
 ## Update Quaymark
 

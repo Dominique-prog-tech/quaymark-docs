@@ -1,20 +1,20 @@
 ---
-description: "The office's measuring instruments with their calibrations: what is valid, what expires soon, and how to correct a mistake."
+description: "The firm's measuring instruments with their calibrations: what is valid, what expires soon, and how to correct a mistake."
 ---
 
 # Measuring instruments
 
-The office's measuring instruments, such as ultrasonic thickness gauges, hydrometers, thermometers and sounding tapes, with their calibrations. A measurement is only as reliable as the instrument it was taken with. Here the office shows which instruments it has and until when they are calibrated.
+The firm's measuring instruments, such as ultrasonic thickness gauges, hydrometers, thermometers and sounding tapes, with their calibrations. A measurement is only as reliable as the instrument it was taken with. Here the firm shows which instruments it has and until when they are calibrated.
 
 ## Opening the screen
 
-At the bottom of the menu, click **Administration**, then the **Measuring instruments** tile. Only the office administrator sees this screen.
+At the bottom of the menu, click **Administration**, then the **Measuring instruments** tile. Only the firm's administrator sees this screen.
 
 ![Measuring instruments with the status of each instrument and Instrument types](images/meetapparatuur-en.png "Measuring instruments")
 
 ## The list
 
-- Each row is an instrument: the office's own name (for example *H-03*), the type, the make and model, the serial number and the office.
+- Each row is an instrument: the firm's own name (for example *H-03*), the type, the make and model, the serial number and the office.
 - **Calibrated on** and **Valid until** come from the calibration that applies: the latest calibration that was not corrected.
 - The **Status** says whether the instrument is **Valid**, expires within 30 days (**Expires soon**), has **Expired** or was **Never calibrated**. A calibration without an end date stays valid until the next one.
 - Tick **Only what needs attention** to see only what expires, has expired or was never calibrated. An inactive instrument does not count: it is out of service.
@@ -23,11 +23,11 @@ At the bottom of the menu, click **Administration**, then the **Measuring instru
 ## Adding an instrument
 
 1. Click **Add instrument**.
-2. Choose the **Type** and enter the **Name**: the office's own name, which is also on the instrument.
+2. Choose the **Kind** and enter the **Name**: the firm's own name, which is also on the instrument.
 3. Fill in the **Office**, **Make**, **Model**, **Serial number** and a **Note** if needed.
 4. Click **Save**. The record opens on the **Calibrations** tab.
 
-Double-clicking a row opens the instrument's record. What you change on the **General** tab appears in the **History**. **Delete** moves the instrument and its calibrations to the recycle bin.
+Double-clicking a row opens the instrument's record. What you change on the **General** tab appears in the **History**. **Delete** moves the instrument and its calibrations to the recycle bin (**Administration**, **Recycle bin**), where the administrator can restore it.
 
 ## Calibrations
 
@@ -57,12 +57,12 @@ For the draft survey (under each measurement) and on the **Bunkers** tab (for th
 1. Choose the instrument in the list. The types that fit the measurement are at the top (the hydrometer for the draft survey, the thermometer and the sounding tape for the bunkers), each with its status on the day of measurement.
 2. Click **Choose instrument**.
 
-Quaymark saves the instrument as it was, with the calibration that applied on the day of measurement: for the bunkers the day of the soundings, for the draft survey the planned day of the file (otherwise the day of choosing). A later calibration or correction does not change that. To refresh it, click **Remove** and choose the instrument again. While the file is open you can remove an instrument; after that it is fixed.
+Quaymark saves the instrument as it was, with the calibration that applied on the day of measurement: for the bunkers the day of the soundings, for the draft survey the **Date of the reading**, otherwise the scheduled day of the file, and otherwise the day of choosing. A later calibration or correction does not change that. To refresh it, click **Remove** and choose the instrument again. While the file is open you can remove an instrument; after that it is fixed.
 
 If the calibration had expired, or the instrument had none on that day, a warning appears. Quaymark refuses nothing: on board you must always be able to measure, and the report says honestly how things were.
 
 - **In the report**, under the draft survey or the bunker survey, there is one line per instrument: the type, the name, the make, the model and the serial number, and the calibration with its validity and certificate number, or that it had expired. The line comes with the markers `{{draftsurvey}}` and `{{bunker}}`: if your template does not show them yet, add them (see [Templates](sjablonen.md)).
-- **In the evidence package**, the folder `meetapparatuur/` holds the certificate (pdf) of each calibration used, with an overview in `meetapparatuur.json` and `meetapparatuur.csv`.
+- **In the evidence package**, the folder `instruments/` holds the certificate (pdf) of each calibration used, with an overview in `instruments.json` and `instruments.csv`. The names follow the language of the file: `meetapparatuur/` in Dutch, `messgeraete/` in German.
 
 ## The bell
 
@@ -70,7 +70,7 @@ Whoever manages the measuring instruments gets a notification on the bell at the
 
 ## Instrument types
 
-Next to the list you manage the office's **types**: a code (lowercase letters, digits and _), the name in four languages, active and the order. The code is fixed once the type is saved, because instruments refer to it. You fix a typo with a new type and set the wrong one to inactive. A new office starts with five types: ultrasonic thickness gauge, hydrometer/densimeter, thermometer, sounding/ullage tape and other instrument.
+Next to the list you manage the firm's **types**: a code (lowercase letters, digits and _), the name per language (one language is enough), active and the order. The code is fixed once the type is saved, because instruments refer to it. You fix a typo with a new type and set the wrong one to inactive. A new firm starts with five types: ultrasonic thickness gauge, hydrometer/densimeter, thermometer, sounding/ullage tape and other instrument. Without an active type, **Add instrument** is not shown.
 
 ## See also
 

@@ -1,10 +1,10 @@
 ---
-description: "The office's technical terms in four languages, used as fixed translations when you translate a report."
+description: "The firm's technical terms in four languages, used as fixed translations when you translate a report."
 ---
 
 # Glossary
 
-The office's technical terms in the four languages, for example *luikhoofd*, *hiloire*, *hatch coaming* and *Süllrand*. When you translate a report, they are used as fixed translations.
+The firm's technical terms in the four languages, for example *luikhoofd*, *hiloire*, *hatch coaming* and *Süllrand*. When you translate a report, they are used as fixed translations.
 
 ## Opening the screen
 

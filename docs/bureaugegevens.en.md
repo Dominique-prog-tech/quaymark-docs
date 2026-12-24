@@ -8,14 +8,15 @@ Your own company details. They appear on every invoice and credit note; the name
 
 ## Opening the screen
 
-At the bottom of the menu, click **Administration**, then the **Company details** tile. Only the office's administrator sees this screen.
+At the bottom of the menu, click **Administration**, then the **Company details** tile. Only the firm's administrator sees this screen.
 
 ![Company details with Legal name, VAT number and IBAN](images/bureaugegevens-en.png "The company details")
 
 ## What you fill in
 
-- **Legal name**: the name on the invoice. Empty means: the name under which the office is registered in Quaymark.
-- **Address**, **Country**, **E-mail** and **Phone**.
+- **Legal name**: the name on the invoice. Empty means: the name under which the firm is registered in Quaymark.
+- **Address**, **Country** and **Phone**.
+- **Email**: when a customer replies to an email from Quaymark, the reply goes to this address. Without it, the reply does not reach you; a message at the top of the screen then says so.
 - **VAT number**. Quaymark checks the check digits of a Belgian number.
 - **IBAN** and **BIC**: the account on the invoice and in the payment QR code.
 - **Payment term**: the number of days between the invoice date and the due date.

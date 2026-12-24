@@ -6,25 +6,25 @@ description: "Die Startseite Ihres Büros."
 
 Die **Übersicht** ist die Startseite Ihres Büros: der erste Eintrag im Menü.
 
-![Startseite mit Abzurechnen und Braucht Aufmerksamkeit](images/startscherm-de.png "Die Startseite")
+![Die Startseite mit den Kacheln je Status, Zu fakturieren und Umsatz, und den Karten unter Braucht Aufmerksamkeit](images/startscherm-de.png "Die Startseite")
 
-- **Oben** die offenen Akten nach Status: neu, geplant, in Bearbeitung und in Berichterstellung. Ein Klick auf eine Kachel öffnet die Liste mit diesem Status. Wer Rechnungen ansehen darf, sieht auch, was noch **abzurechnen** ist (eine Schätzung), und den **Umsatz** dieses Jahres.
+- **Oben** stehen die offenen Akten nach Status: neu, geplant, in Bearbeitung und in Berichterstellung. Ein Klick auf eine Kachel öffnet die Liste mit diesem Status. Wer Rechnungen ansehen darf, sieht auch, was noch **zu fakturieren** ist (eine Schätzung), und den **Umsatz** dieses Jahres; ein Klick darauf öffnet die Rechnungen dieses Jahres.
 - **Braucht Aufmerksamkeit**: Karten mit den ersten Zeilen und unten einem Link zur vollständigen Liste.
     - **Fristen** (wenn das Büro in einer Rahmenvereinbarung eine Frist vereinbart hat): die offenen Akten ohne Bericht, deren Frist heute oder am nächsten Arbeitstag abläuft oder schon abgelaufen ist. → [Frist bis zum Bericht](dossiers.md#frist-bis-zum-bericht)
     - **Zu entscheidende Anfragen**: Aufträge aus dem Auftraggeberportal oder dem Webformular. → [Anfragen](aanvragen.md)
-    - **Wartet auf Prüfung** (wenn Sie Berichte herausgeben dürfen): die Berichte, für die ein Kollege eine Prüfung angefordert hat.
-    - **Abzurechnen** (wenn Sie Rechnungen ansehen dürfen): die größten Schätzungen zuerst. → [Abzurechnen](facturen.md#abzurechnen)
+    - **Wartet auf Prüfung** (wenn Sie Berichte herausgeben dürfen): die Berichte, für die ein Kollege eine Prüfung angefordert hat und die Sie prüfen dürfen. Ihre eigenen Akten stehen also nicht dabei.
+    - **Zu fakturieren** (wenn Sie Rechnungen ansehen dürfen): die größten Schätzungen zuerst. → [Zu fakturieren](facturen.md#zu-fakturieren)
     - **Bereitschaft**: wer jetzt pro Niederlassung Bereitschaft hat, mit einem roten Zähler, wenn der Plan der nächsten vier Wochen nicht stimmt. → [Bereitschaft](wachtdiensten.md)
-- **Umsatz** (wenn Sie Rechnungen ansehen dürfen): pro Monat, mit dem Vorjahr als Linie, die größten Auftraggeber und der Anteil jeder Besichtigungsart. In EUR, ohne MwSt.
+- **Umsatz** (wenn Sie Rechnungen ansehen dürfen): pro Monat, mit dem Vorjahr als Linie, die größten Auftraggeber und der Anteil jeder Besichtigungsart. In EUR, ohne USt.
 - Das **Menü links** zeigt die Bildschirme, auf die Sie Zugriff haben. Unten stehen **Verwaltung** (die Einstellungen des Büros) und **Kundenportal** (Ihre Rechnungen und Tickets bei ADM Concept).
-- Oben rechts: die **Feedback-Schaltfläche**, diese **Hilfe** und Ihre Einstellungen (Sprache, Anzeige).
+- Oben rechts: die Schaltfläche **Eine Meldung senden**, die **Hilfe** zum Bildschirm, die Schaltfläche **Fragen Sie das Handbuch** und Ihre Einstellungen (Sprache, Anzeige). → [Eine Meldung senden](#eine-meldung-senden)
 - Die **Versionsnummer** unten im Menü öffnet „Was ist neu“.
 
 ## Anmelden
 
 Melden Sie sich mit Ihrem **Benutzernamen oder Ihrer E-Mail-Adresse** und Ihrem Passwort an.
 
-- Passwort vergessen? Klicken Sie auf **Passwort vergessen?** und geben Sie die E-Mail-Adresse Ihres Kontos ein: Sie erhalten eine E-Mail mit einem Link, um ein neues Passwort zu wählen. Der Link gilt 1 Stunde. Noch kein Passwort? Ihr Administrator gibt Ihnen einen **Link zum Zurücksetzen**.
+- Passwort vergessen? Klicken Sie auf **Passwort vergessen?** und geben Sie die E-Mail-Adresse Ihres Kontos ein: Sie erhalten eine E-Mail mit einem Link, um ein neues Passwort zu wählen. Der Link gilt 1 Stunde. Noch kein Passwort? ADM Concept gibt Ihnen einen **Link zum Zurücksetzen**.
 - Hier wählen Sie auch die **Sprache** des Bildschirms.
 - Ist die Zwei-Faktor-Authentifizierung aktiv, fragt der nächste Bildschirm nach einem Code aus Ihrer App.
 - Haben Sie einen Passkey, wählen Sie **Mit einem Passkey anmelden**: Ihr Gerät fragt nach Fingerabdruck, Gesicht oder PIN, ohne Passwort und Code.
@@ -37,14 +37,16 @@ Ihr Konto verwendet die **Zwei-Faktor-Authentifizierung**: neben Ihrem Passwort 
 
 - Öffnen Sie die **Authenticator-App** auf Ihrem Telefon und geben Sie den sechsstelligen Code ein.
 - Der Code wechselt alle dreißig Sekunden. Klappt es nicht, warten Sie auf den nächsten Code.
-- Telefon verloren? Wenden Sie sich an Ihren **Administrator**.
+- Telefon verloren? Klicken Sie auf **App nicht verfügbar? Wiederherstellungscode verwenden** und geben Sie einen Ihrer Wiederherstellungscodes ein. Haben Sie keinen mehr, wenden Sie sich an ADM Concept.
 
 ## Zwei-Faktor-Authentifizierung
 
 Mit der Zwei-Faktor-Authentifizierung fragt die Anwendung bei der Anmeldung neben Ihrem Passwort auch nach einem **Code aus einer App** auf Ihrem Telefon.
 
 - Scannen Sie den **QR-Code** mit einer Authenticator-App.
-- Geben Sie zur Bestätigung den **Code** ein, den die App anzeigt.
+- Geben Sie zur Bestätigung den **Code** ein, den die App anzeigt, und klicken Sie auf **Bestätigen und aktivieren**.
+- Danach zeigt der Bildschirm Ihre **Wiederherstellungscodes**. Bewahren Sie sie woanders als auf Ihrem Telefon auf: Mit einem solchen Code melden Sie sich an, wenn Sie Ihr Telefon verloren haben. Jeder Code funktioniert einmal.
+- Sind die Codes fast aufgebraucht oder verloren? Mit **Neue Wiederherstellungscodes** erhalten Sie eine neue Reihe; die alten funktionieren dann nicht mehr.
 - Sie können sie hier später wieder ausschalten; dafür fragt der Bildschirm zuerst Ihr **Passwort**.
 
 ## Passkeys
@@ -62,10 +64,24 @@ Unten im Menü öffnet **Verwaltung** alle Einstellungen des Büros, als Kacheln
 
 - Sie sehen nur die Kacheln, für die Sie das Recht haben.
 - Fahren Sie mit der Maus über eine Kachel für eine kurze Erklärung; ein Klick öffnet den Bildschirm.
+- **Rollen** (Gruppe Zugang): welche Rechte eine Rolle in Ihrem Büro hat. Hier geben Sie einem Kollegen ein Recht, das in diesem Handbuch genannt wird.
+- **Papierkorb** (Gruppe Daten): Was Sie löschen, steht hier. Suchen Sie die Zeile und klicken Sie auf **Wiederherstellen**, um sie zurückzuholen. Standardmäßig sieht nur der Administrator des Büros diese Kachel.
+- **Aktionsprotokoll** (Gruppe Daten): wer was wann getan hat.
 
 ## Kundenportal
 
-**Kundenportal**, direkt über Abmelden, öffnet in einem neuen Tab Ihr Portal bei ADM Concept: die Rechnungen Ihres Abonnements, Ihre Tickets und die Ankündigungen von Quaymark. Es ist etwas anderes als das **Auftraggeberportal**, in dem Ihre Auftraggeber ihre Akten verfolgen.
+**Kundenportal**, direkt über Abmelden, öffnet in einem neuen Browser-Tab Ihr Portal bei ADM Concept: die Rechnungen Ihres Abonnements, Ihre Tickets und die Ankündigungen von Quaymark. Es ist etwas anderes als das **Auftraggeberportal**, in dem Ihre Auftraggeber ihre Akten verfolgen.
+
+## Eine Meldung senden
+
+Stimmt etwas nicht oder geht etwas besser? Klicken Sie oben rechts auf **Eine Meldung senden** (die Sprechblase).
+
+- Wählen Sie die **Art** (Problem oder Wunsch / Vorschlag) und beschreiben Sie kurz, was passiert ist.
+- Setzen Sie das Häkchen bei **Screenshot mitsenden**, wenn ein Bild hilft. Ihr Browser fragt dann, welches Fenster Sie teilen. Achten Sie darauf, was auf dem Bildschirm steht: Der Screenshot geht an ADM Concept.
+- Der Bildschirm, auf dem Sie sich befinden, und die Version von Quaymark werden automatisch mitgeschickt.
+- Ihre Meldung geht als Ticket bei ADM Concept ein. Die Antwort lesen Sie bei Ihren Tickets im [Kundenportal](#kundenportal).
+
+Suchen Sie eine Erklärung, ist **Fragen Sie das Handbuch** schneller: Sie geben eine Frage ein und erhalten eine Antwort auf Basis dieses Handbuchs.
 
 ## Passwort ändern
 
@@ -76,15 +92,15 @@ Hier wählen Sie ein neues Passwort für Ihr Konto.
 
 ## Passwort festlegen
 
-Sie sind über den Link aus der E-Mail von **Passwort vergessen?** hierhergekommen, oder über den **Link zum Zurücksetzen**, den Ihr Administrator für Sie erstellt hat.
+Sie sind über den Link aus der E-Mail von **Passwort vergessen?** hierhergekommen, oder über den **Link zum Zurücksetzen**, den ADM Concept für Sie erstellt hat.
 
 - Wählen Sie ein **neues Passwort** und geben Sie es zur Bestätigung ein zweites Mal ein.
 - Danach melden Sie sich mit diesem Passwort an.
-- Der Link funktioniert nicht mehr? Er gilt nur eine begrenzte Zeit: fordern Sie mit **Neuen Link anfordern** einen neuen an, oder bitten Sie Ihren Administrator darum.
+- Der Link funktioniert nicht mehr? Er gilt nur eine begrenzte Zeit: fordern Sie mit **Neuen Link anfordern** einen neuen an, oder bitten Sie ADM Concept darum.
 
 ## Testversion
 
-Haben Sie auf quaymark.eu eine Testversion angefordert, erhalten Sie eine eigene Umgebung auf den Namen Ihres Büros, gefüllt mit erfundenen Beispieldaten: Beziehungen, Schiffe und Akten mit Feststellungen und Fotos.
+Haben Sie auf quaymark.eu eine Testversion angefordert, erhalten Sie eine eigene Umgebung auf den Namen Ihres Büros, gefüllt mit erfundenen Beispieldaten: Geschäftspartner, Schiffe und Akten mit Feststellungen und Fotos.
 
 - Sie melden sich mit den Daten aus der **Willkommens-E-Mail** an und wählen sofort ein eigenes Passwort.
 - Bei Ihrer ersten Anmeldung werden Sie der **Sachverständige** der Beispielakten: Sie sehen sie in Ihrer Planung, bei den Fristen und in der Außendienst-App.
@@ -98,7 +114,7 @@ Haben Sie auf quaymark.eu eine Testversion angefordert, erhalten Sie eine eigene
 ADM One kann Ihre Umgebung einschränken. Quaymark hält sich daran und sagt Ihnen beim Speichern oder Senden, warum.
 
 - **Nur lesen**: Sie können alles ansehen, aber nichts speichern.
-- **Keine neue Arbeit**: Laufende Akten schließen Sie ab (Feststellungen, Berichte, Leistungen), aber eine neue Beziehung, eine neue Akte, ein Angebot oder eine Rechnung ist vorerst nicht möglich.
+- **Keine neue Arbeit**: Laufende Akten schließen Sie ab (Feststellungen, Berichte, Leistungen), aber ein neuer Geschäftspartner, eine neue Akte, ein Angebot oder eine Rechnung ist vorerst nicht möglich.
 - **Noch nicht freigegeben**: Alles funktioniert, aber es geht nichts nach außen, bis ADM Concept die Umgebung freigibt.
 
 Fragen? Wenden Sie sich an ADM Concept.

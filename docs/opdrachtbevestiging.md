@@ -8,10 +8,10 @@ Met een opdrachtbevestiging legt u vast dat de opdrachtgever de opdracht, het ta
 
 ## De algemene voorwaarden instellen
 
-Klik onderaan het menu op **Platformbeheer** en dan op de tegel **Algemene voorwaarden**. Dit scherm vraagt het recht om de algemene voorwaarden te beheren (standaard enkel de beheerder).
+Klik onderaan het menu op **Platformbeheer** en dan op de tegel **Algemene voorwaarden**. Dit scherm vraagt het recht **Algemene voorwaarden beheren** (standaard enkel de beheerder; u geeft het onder **Platformbeheer**, **Rollen**).
 
-1. Klik op **Nieuwe versie**. De tekst van de geldende versie staat al klaar, in vier talen.
-2. Pas de tekst aan. De Nederlandse tekst is verplicht; een taal die u leeg laat, toont de Nederlandse tekst.
+1. Klik op **Nieuwe versie**. De tekst van de geldende versie staat al klaar, in elke taal die ze heeft.
+2. Pas de tekst aan. Eén taal volstaat: een taal die u leeg laat, toont de tekst van de eerste ingevulde taal.
 3. Klik op **Versie vastleggen**.
 
 Is er niets gewijzigd tegenover de geldende versie, dan legt Quaymark geen nieuwe vast: een versie die niets verandert, krijgt geen nummer. De nieuwe versie geldt voor elke bevestiging die u daarna verstuurt. Een versie wordt nooit gewijzigd of verwijderd: de opdrachtgever aanvaardt altijd één bepaalde versie. Dubbelklik op een versie om haar tekst en haar vingerafdruk (SHA-256) te zien.
@@ -27,9 +27,9 @@ Bovenaan de dossierfiche staat het kader **Opdrachtbevestiging**, met de stand v
 3. Kies de **Contactpersoon** van de opdrachtgever, of kies **Ander adres** en vul het **E-mail** in.
 4. Klik op **Verzenden**.
 
-De opdrachtgever krijgt een mail met een link. De link werkt 14 dagen. **Opnieuw versturen** maakt een nieuwe link en trekt de vorige in; **Intrekken** maakt de link ongeldig zonder een nieuwe te sturen.
+De opdrachtgever krijgt een mail met een link, met de naam en het antwoordadres van uw bureau. U vindt de mail terug in het journaal van het dossier, onder **Mails**. De link werkt 14 dagen. **Opnieuw versturen** maakt een nieuwe link en trekt de vorige in; **Intrekken** maakt de link ongeldig zonder een nieuwe te sturen.
 
-De bevestiging beschrijft de opdracht: het dossiernummer, de soort survey, het schip, de haven, de datum, de referentie van de opdrachtgever, het tarief en de omschrijving. Het tarief komt uit de aanvaarde offerte, anders uit de raamafspraak met de opdrachtgever, anders uit de tarieven van het bureau. Tarieven en raamafspraak staan in euro, en zo staat het tarief ook in de bevestiging. Is de munt van het dossier geen euro, dan komt het bedrag in die munt erbij als indicatie, met de koers van de ECB van die dag: de factuur rekent later om met de koers van haar eigen dag. Een offerte staat al in de munt van het dossier. → [Tarieven](tarieven.md)
+De bevestiging beschrijft de opdracht: het dossiernummer, de soort survey, het schip, de haven bij naam, de datum, de referentie van de opdrachtgever, het tarief en de omschrijving. Het tarief komt uit de aanvaarde offerte, anders uit de raamafspraak met de opdrachtgever, anders uit de tarieven van het bureau. Tarieven en raamafspraak staan in euro, en zo staat het tarief ook in de bevestiging. Is de munt van het dossier geen euro, dan komt het bedrag in die munt erbij als indicatie, met de koers van de ECB van die dag: de factuur rekent later om met de koers van haar eigen dag. Een offerte staat al in de munt van het dossier. → [Tarieven](tarieven.md)
 
 ## Wat de opdrachtgever ziet
 

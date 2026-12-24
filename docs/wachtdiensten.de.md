@@ -8,7 +8,7 @@ Schiffe kommen auch nachts und am Wochenende. Je Niederlassung hat immer jemand 
 
 ## Bildschirm öffnen
 
-Klicken Sie im Menü links auf **Bereitschaft** und wählen Sie die Niederlassung. Oben steht, wer jetzt Bereitschaft hat. Ansehen erfordert das Recht, die Planung anzusehen; ändern das Recht zu planen.
+Klicken Sie im Menü links auf **Bereitschaft** und wählen Sie die Niederlassung. Oben steht, wer jetzt Bereitschaft hat. Ansehen erfordert das Recht, die Planung anzusehen; ändern das Recht zu planen. Diese Rechte vergibt der Administrator unter **Verwaltung**, Gruppe Zugang, Kachel **Rollen**.
 
 ## Dienstplan erstellen
 

@@ -4,7 +4,7 @@ description: "Travailler hors connexion avec l'application de terrain : ce qui a
 
 # Hors connexion
 
-À bord, le réseau disparaît souvent : dans une cale, dans une salle des machines, au mouillage. L'application de terrain continue alors de fonctionner. Ce que vous faites, elle l'enregistre d'abord sur l'appareil. Dès qu'il y a de nouveau du réseau, cela part vers Quaymark.
+À bord, le réseau disparaît souvent : dans une cale, dans une salle des machines, au mouillage. L'application de terrain continue alors de fonctionner. Ce que vous faites, elle l'enregistre d'abord sur l'appareil. À la synchronisation suivante avec du réseau, cela part vers Quaymark. → [Quand cela part](#quand-cela-part)
 
 ## Ce que vous voyez hors connexion
 
@@ -34,13 +34,13 @@ Ce qui est envoyé reçoit une coche.
 
 ## À envoyer
 
-Si quelque chose attend, il est écrit **… en attente** en haut à droite de Mes dossiers, et **À envoyer** figure dans le menu avec le nombre. Touchez-le pour la liste : par action, ce que c'est et quand vous l'avez fait, avec *en attente d'envoi*. S'il est écrit **Tout a été envoyé.**, Quaymark a tout.
+Si quelque chose attend, il est écrit **… en attente** en haut à droite de Mes dossiers, et **À envoyer** figure dans le menu avec le nombre. Touchez-le pour la liste : par action, ce que c'est et quand vous l'avez fait, avec *en attente d'envoi*. S'il est écrit **Tout a été envoyé.**, Quaymark a reçu toutes vos actions. Une photo encore en route ne figure pas dans cette liste : elle part à la synchronisation suivante.
 
 ![L'écran À envoyer avec une Constatation, sa description, l'heure et en attente d'envoi.](../images/app-wachtrij-fr.png "À envoyer"){ width="320" }
 
 ### Une action refusée
 
-Il arrive que Quaymark refuse quelque chose : parce que le dossier a été clôturé entre-temps, parce qu'un texte est trop long, ou parce que le bureau a modifié les mêmes données entre-temps. En haut de Mes dossiers, il est alors écrit en rouge *… refusé(s) — touchez pour vérifier*. Dans **À envoyer**, l'action figure en rouge, avec **Refusé par le serveur** et le motif.
+Il arrive que Quaymark refuse quelque chose : parce que le dossier a été clôturé entre-temps, parce qu'un texte est trop long, ou parce que le bureau a modifié les mêmes données entre-temps. Si le bureau a confié le dossier à un autre expert, ou a modifié le statut du dossier entre-temps, Quaymark refuse aussi ce qui ne convient plus : contactez alors le bureau. En haut de Mes dossiers, il est alors écrit en rouge *… refusé(s) — touchez pour vérifier*. Dans **À envoyer**, l'action figure en rouge, avec **Refusé par le serveur** et le motif.
 
 - **Modifier** : pour une constatation et pour les conditions et présents. Le formulaire s'ouvre avec ce que vous avez rempli et le motif au-dessus. Modifiez ce que Quaymark a refusé et touchez **Enregistrer** : l'action repart, à sa place dans la file. Les photos d'une constatation restent avec elle (*… photo(s) déjà enregistrée(s)*). → [Le bureau a modifié entre-temps](aan-boord.md#le-bureau-a-modifie-entre-temps)
 - **Réessayer** : l'envoie aussitôt une nouvelle fois. Utile si la cause a disparu entre-temps.
@@ -60,7 +60,7 @@ Il arrive, rarement, qu'une action soit endommagée sur l'appareil. Elle reste d
 
 ## Se déconnecter avec quelque chose en attente
 
-Si vous vous déconnectez alors que quelque chose attend encore, l'application dit combien. Cela reste sur l'appareil et part dès que vous vous reconnectez. Un collègue qui se connecte sur le même appareil ne l'envoie pas. → [Se déconnecter](aan-de-slag.md#se-deconnecter)
+Si vous vous déconnectez alors que quelque chose attend encore, l'application dit combien. Cela reste sur l'appareil et part dès que vous vous reconnectez. Vos actions ne partent pas sous le nom d'un collègue qui se connecte sur le même appareil. Si vous passez l'appareil à quelqu'un d'autre, attendez que tout soit envoyé, photos comprises. → [Se déconnecter](aan-de-slag.md#se-deconnecter)
 
 ## Erreurs fréquentes
 
@@ -68,7 +68,7 @@ Si vous vous déconnectez alors que quelque chose attend encore, l'application d
     L'application n'affiche que ce qu'elle a déjà récupéré. Si le dossier a été attribué alors que vous étiez déjà à bord, il n'est pas encore sur votre appareil. Synchronisez dès que vous avez du réseau.
 
 !!! warning "Du travail qui n'arrive pas au bureau"
-    Regardez dans **À envoyer**. S'il y figure encore, il attend le réseau, ou il a été refusé. S'il est écrit **Tout a été envoyé.**, Quaymark l'a.
+    Regardez dans **À envoyer**. S'il y figure encore, il attend le réseau, ou il a été refusé. S'il est écrit **Tout a été envoyé.**, vos actions sont arrivées. S'il ne manque qu'une photo, synchronisez encore une fois avec un bon réseau.
 
 ## Voir aussi
 

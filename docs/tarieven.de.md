@@ -4,7 +4,7 @@ description: "Die Tarife des Büros: Pauschale oder Stundensatz pro Besichtigung
 
 # Tarife
 
-Die Tarife, mit denen Quaymark eine Rechnung vorschlägt. Beträge ohne MwSt., in Euro. Für eine Akte in einer anderen Währung rechnet der Vorschlag sie um (siehe [Rechnungen](facturen.md#fremdwahrungen)).
+Die Tarife, mit denen Quaymark eine Rechnung vorschlägt. Beträge ohne USt., in Euro. Für eine Akte in einer anderen Währung rechnet der Vorschlag sie um (siehe [Rechnungen](facturen.md#fremdwahrungen)).
 
 ## Bildschirm öffnen
 
@@ -22,17 +22,17 @@ Oben steht die **Tarifliste**, die Sie sehen. Die erste Liste gilt **Von Anfang 
 2. Klicken Sie auf **Anlegen**. Die neue Liste beginnt als Kopie der an diesem Tag geltenden Tarife.
 3. Passen Sie die Beträge an und klicken Sie auf **Speichern**.
 
-Eine Akte rechnet mit der Liste ihres **Auftragsdatums**, ohne Datum mit der Liste des Tages, an dem sie angelegt wurde. Eine Akte, die im Dezember einging, behält so die Tarife vom Dezember, auch wenn sie erst im Januar abgerechnet wird. Ein Angebot rechnet mit der Liste seines Datums. Die Rahmenvereinbarung des Auftraggebers wird am selben Tag gewählt.
+Eine Akte rechnet mit der Liste ihres **Auftragsdatums**, ohne Datum mit der Liste des Tages, an dem sie angelegt wurde. Eine Akte, die im Dezember einging, behält so die Tarife vom Dezember, auch wenn sie erst im Januar fakturiert wird. Ein Angebot rechnet mit der Liste seines Datums. Die Rahmenvereinbarung des Auftraggebers wird am selben Tag gewählt.
 
 Eine Liste bleibt änderbar. Eine Liste, die noch nicht gilt, können Sie mit **Löschen** entfernen: Akten rechnen dann mit der Liste davor. Die erste Liste und eine Liste, die schon gilt, bleiben. Wählen Sie einen Tag, der schon vorbei ist, warnt das Fenster: Eine Akte mit einem Auftragsdatum ab diesem Tag erhält die neuen Tarife beim nächsten Rechnungsvorschlag. Eine ausgestellte Rechnung ändert sich nie.
 
 ## Pro Besichtigungsart
 
-Jede Besichtigungsart erhält eine **Pauschale** (einen festen Betrag pro Akte) oder einen **Stundensatz**, nicht beides: Füllen Sie das eine aus, ist das andere in dieser Zeile deaktiviert. Lassen Sie beide leer für eine Art, die Sie nicht nach einem festen Tarif abrechnen.
+Jede Besichtigungsart erhält eine **Pauschale** (einen festen Betrag pro Akte) oder einen **Stundensatz**, nicht beides: Füllen Sie das eine aus, ist das andere in dieser Zeile deaktiviert. Lassen Sie beide leer für eine Art, die Sie nicht nach einem festen Tarif fakturieren.
 
 ## Pro Sachverständigen
 
-Ein Sachverständiger kann einen eigenen **Stundensatz** haben. Er gilt vor dem Stundensatz der Besichtigungsart. Leer bedeutet: der Stundensatz der Art.
+Ein Sachverständiger kann einen eigenen **Stundensatz** haben. Er gilt vor dem Stundensatz der Besichtigungsart. Leer bedeutet: der Stundensatz der Art. Ein Sachverständiger, der nicht mehr aktiv ist, steht nur noch dort, wenn für ihn ein Satz eingetragen ist.
 
 ## Zuschläge
 
@@ -40,7 +40,7 @@ Ein Zuschlag in Prozent für das **Wochenende**, einen **Feiertag** und die **Na
 
 ## Rahmenvereinbarungen
 
-Ein Auftraggeber mit eigenen Vereinbarungen erhält seine Tarife im Datensatz der Beziehung, Registerkarte Rahmenvereinbarungen. Sie gehen dieser Tabelle vor, auch dem Tarif eines Sachverständigen. → [Rahmenvereinbarungen](relaties.md#rahmenvereinbarungen)
+Ein Auftraggeber mit eigenen Vereinbarungen erhält seine Tarife auf dem Datenblatt des Geschäftspartners, Registerkarte Rahmenvereinbarungen. Sie gehen dieser Tabelle vor, auch dem Tarif eines Sachverständigen. → [Rahmenvereinbarungen](relaties.md#rahmenvereinbarungen)
 
 ## Siehe auch
 

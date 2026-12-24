@@ -15,7 +15,8 @@ Klik onderaan het menu op **Platformbeheer** en dan op de tegel **Bureaugegevens
 ## Wat u invult
 
 - **Wettelijke naam**: de naam op de factuur. Leeg betekent: de naam waaronder het bureau in Quaymark staat.
-- **Adres**, **Land**, **E-mail** en **Telefoon**.
+- **Adres**, **Land** en **Telefoon**.
+- **E-mail**: antwoordt een klant op een mail van Quaymark, dan komt zijn antwoord op dit adres toe. Zonder adres komt het niet bij u aan; een melding bovenaan het scherm zegt dat dan.
 - **Btw-nummer**. Quaymark kijkt een Belgisch nummer na op zijn controlegetal.
 - **IBAN** en **BIC**: de rekening op de factuur en in de betaal-QR.
 - **Betaaltermijn**: het aantal dagen tussen de factuurdatum en de vervaldatum.

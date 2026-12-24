@@ -10,7 +10,7 @@ Cet écran montre où les dommages s'accumulent : à quel terminal, sur quel nav
 
 ## Ouvrir l'écran
 
-Cliquez dans le menu sur **Analyses**. Il faut pour cela le droit de voir les analyses ; les rôles Utilisateur et Administrateur l'ont par défaut.
+Cliquez dans le menu sur **Analyses**. Il faut pour cela le droit **Voir les analyses** ; les rôles Utilisateur et Administrateur l'ont par défaut. L'administrateur règle cela sous **Administration**, **Rôles**.
 
 ## Choisir ce que vous voyez
 
@@ -49,9 +49,9 @@ L'assistant répond à quatre types de questions :
 Bon à savoir :
 
 - Le modèle de langage choisit seulement la question et les filtres ; Quaymark calcule lui-même. **Vos données ne vont pas au modèle de langage**, seulement votre question.
-- Vous ne recevez que des questions sur ce que vous pouvez voir : la facturation seulement avec le droit de voir les factures.
+- Vous ne recevez que des questions sur ce que vous pouvez voir : la facturation seulement avec le droit **Voir les factures**.
 - Si un nom ne trouve rien, le tableau le dit. Si un nom correspond à plusieurs donneurs d'ordre, navires ou experts, le tableau affiche les candidats : précisez alors.
-- L'assistant fonctionne avec la **clé IA propre du bureau**. Demandez à ADM-Concept comment la configurer.
+- L'assistant fonctionne avec la **clé IA propre du bureau**. Demandez à ADM Concept comment la configurer.
 
 ## Délais
 

@@ -14,14 +14,14 @@ Sur la carte **Conditions et présents**, vous consignez les conditions de l'exp
 
 1. Choisissez le **Temps**, la **Mer** et la **Visibilité**. Avec **—**, vous laissez un choix vide.
 2. Remplissez éventuellement **Poste / amarrage**, par exemple *Kaai 730, port side alongside*.
-3. Sous **Présents**, touchez **Ajouter un présent** et remplissez le **Nom**, et éventuellement la **Fonction** et la **Partie** que la personne représente. La croix retire un présent.
+3. Sous **Présents**, touchez **Ajouter un présent** et remplissez le **Nom**, et éventuellement la **Fonction** et la **Partie** que la personne représente. La croix retire la personne.
 4. Touchez **Enregistrer**.
 
-Un présent avec une fonction ou une partie doit aussi avoir un nom ; sinon l'application dit *Donnez un nom à chaque présent, ou retirez la ligne.* Il peut y avoir au plus 30 présents. Le bureau voit et modifie les mêmes données sur le dossier. → [Dossiers](../dossiers.md#dossier)
+Une personne présente avec une fonction ou une partie doit aussi avoir un nom ; sinon l'application dit *Donnez un nom à chaque présent, ou retirez la ligne.* Il peut y avoir au plus 30 personnes présentes. Le bureau voit et modifie les mêmes données sur le dossier. → [Dossiers](../dossiers.md#dossier)
 
 ### Le bureau a modifié entre-temps
 
-Si le bureau a modifié les conditions ou les présents pendant que votre modification attendait encore sur l'appareil, Quaymark n'écrase rien. Votre modification figure alors en rouge dans **À envoyer**.
+Si le bureau a modifié les conditions ou les personnes présentes pendant que votre modification attendait encore sur l'appareil, Quaymark n'écrase rien. Votre modification figure alors en rouge dans **À envoyer**.
 
 1. Touchez **Modifier**. En haut, il est écrit *Le bureau a modifié ceci entre-temps. Voici ce qui figure maintenant au bureau :*, avec ce que le bureau a rempli. Votre propre choix figure en dessous.
 2. Reprenez tout ce que le bureau a rempli avec **Reprendre ceux du bureau**, ou choisissez champ par champ ce qui doit figurer.
@@ -44,7 +44,7 @@ L'application confirme l'enregistrement, et l'événement figure aussitôt sur l
 
 Les choix sont : **Arrivée en rade**, **NOR remise**, **NOR acceptée**, **Amarré**, **Panneaux ouverts**, **Début du chargement**, **Début du déchargement**, **Interruption**, **Reprise**, **Fin du chargement**, **Fin du déchargement**, **Panneaux fermés**, **Documents à bord**, **Départ** et **Autre**.
 
-La carte montre les cinq derniers événements ; **Tout afficher** les montre tous. Ce que le bureau a rempli porte la mention *Bureau*, avec les heures telles que le bureau les voit : à l'heure du site.
+La carte montre les cinq derniers événements ; **Tout afficher** les montre tous. Ce que le bureau a rempli porte la mention *Bureau*. Ce qui figure chez Quaymark s'affiche dans l'application à l'heure locale du port, comme au bureau.
 
 Dans l'application, vous pouvez seulement ajouter un événement. Le bureau corrige une erreur dans l'onglet **Chronologie**. → [Chronologie](../dossiers.md#chronologie)
 

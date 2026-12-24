@@ -16,7 +16,7 @@ The files are grouped by when they are scheduled:
 - **Today**, **Tomorrow**, **This week** (up to and including Sunday) and **Later**;
 - **Not scheduled**: assigned, but without a time yet.
 
-Each row shows the number and the survey type, and below it the time, the vessel, the port and the terminal. The time is in the time zone of the file's branch, not that of your phone. A file on another day also shows its date.
+Each row shows the number and the survey type, and below it the time, the vessel, the port and the terminal. The time is in the time zone of the file's office, not that of your phone. A file on another day also shows its date.
 
 Tap a file to open it. → [The file](dossier.md)
 
@@ -42,7 +42,7 @@ A message may appear at the top of the list:
 | Message | What it means |
 |---|---|
 | *Offline — last fetched state* | There is no connection. You see the list from last time; your work waits on the device |
-| **… pending** (top right) | That many actions or photos are still waiting. Tap it for the list **Still to send** |
+| **… pending** (top right) | That many actions are still waiting, refused photos included. A photo that is only waiting to be sent does not count. Tap it for the list **Still to send** |
 | *… refused — tap to review* (red) | Quaymark refused something. Tap to see what and why |
 | *Nothing fetched yet* | You signed in without a connection. As soon as there is one, your files arrive |
 
@@ -60,7 +60,7 @@ On a tablet the list and the file are side by side: the list on the left, the fi
     The list only shows open files of which you are the surveyor. If the file was only just assigned, tap **Sync**. If it still does not appear, check at the office that you are the surveyor and that the file is not closed or cancelled.
 
 !!! warning "The time does not match my phone"
-    The app shows the time in the time zone of the file's branch, not that of your phone. The schedule at the office does the same.
+    The app shows the time in the time zone of the file's office, not that of your phone. The schedule at the office does the same.
 
 ## See also
 

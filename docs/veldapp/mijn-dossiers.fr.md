@@ -16,7 +16,7 @@ Les dossiers sont regroupés selon le moment où ils sont planifiés :
 - **Aujourd'hui**, **Demain**, **Cette semaine** (jusqu'au dimanche inclus) et **Plus tard** ;
 - **Non planifié** : attribué, mais encore sans moment.
 
-Chaque ligne affiche le numéro et le type d'expertise, puis le moment, le navire, le port et le terminal. Le moment est à l'heure de l'établissement du dossier, pas à celle de votre téléphone. Un dossier d'un autre jour porte aussi sa date.
+Chaque ligne affiche le numéro et le type d'expertise, puis le moment, le navire, le port et le terminal. Le moment est à l'heure du site du dossier, pas à celle de votre téléphone. Un dossier d'un autre jour porte aussi sa date.
 
 Touchez un dossier pour l'ouvrir. → [Le dossier](dossier.md)
 
@@ -42,7 +42,7 @@ Un message peut figurer en haut de la liste :
 | Message | Ce qu'il signifie |
 |---|---|
 | *Hors connexion — dernier état récupéré* | Il n'y a pas de connexion. Vous voyez la liste de la dernière fois ; votre travail attend sur l'appareil |
-| **… en attente** (en haut à droite) | Autant d'actions ou de photos attendent encore. Touchez-le pour la liste **À envoyer** |
+| **… en attente** (en haut à droite) | Autant d'actions attendent encore, photos refusées comprises. Une photo qui attend seulement l'envoi ne compte pas. Touchez-le pour la liste **À envoyer** |
 | *… refusé(s) — touchez pour vérifier* (en rouge) | Quaymark a refusé quelque chose. Touchez pour voir quoi et pourquoi |
 | *Rien n'a encore été récupéré* | Vous vous êtes connecté hors connexion. Dès qu'il y a du réseau, vos dossiers arrivent |
 
@@ -60,7 +60,7 @@ Sur une tablette, la liste et le dossier sont côte à côte : à gauche la list
     La liste n'affiche que les dossiers ouverts dont vous êtes l'expert. Si le dossier vient d'être attribué, touchez **Synchroniser**. S'il n'apparaît toujours pas, vérifiez au bureau que vous êtes l'expert et que le dossier n'est pas clôturé ou annulé.
 
 !!! warning "L'heure ne correspond pas à mon téléphone"
-    L'application affiche l'heure de l'établissement du dossier, pas celle de votre téléphone. C'est aussi le cas dans le planning au bureau.
+    L'application affiche l'heure du site du dossier, pas celle de votre téléphone. C'est aussi le cas dans le planning au bureau.
 
 ## Voir aussi
 

@@ -34,6 +34,8 @@ Eén rapportsjabloon: de versies per taal en het Word-document zelf.
 - `{{draftsurvey}}` zet de draft survey in het rapport: het resultaat en de tabel met begin- en eindmeting. Zonder meting blijft er niets staan.
 - `{{ijkmeting}}` zet de meting op ijkschalen in het rapport: het resultaat en de tabel met de ijkbrief en de metingen vóór en na. Zonder meting blijft er niets staan.
 - `{{laytime}}` zet de laytime in het rapport: de voorwaarden, de uitkomst en de tabel per periode. Zonder voorwaarden blijft er niets staan; staat de markering nog niet in uw rapportsjabloon, voeg ze dan toe.
+- `{{fotobijlage}}` zet de foto's van het dossier in het rapport, vier per blad; `{{fotobijlage:2}}` zet er twee per blad, groter.
+- `{{vergelijking}}` zet de vergelijking met het gekoppelde dossier in het rapport, bijvoorbeeld een off-hire naast zijn on-hire, per plaats aan boord. Zonder gekoppeld dossier blijft er niets staan. Zie [Dossiers](dossiers.md).
 - `{{codes}}` zet de gescande codes in het rapport: soort, code, het nummer van de vaststelling, tijd, bron en controlecijfer. Zonder codes blijft er niets staan.
 - `{{bunker}}` zet de bunker survey in het rapport: per product vóór, na, geleverd en het verschil met de leveringsbon, en de tabel per tank. Zonder peiling blijft er niets staan.
 - `{{aanbevelingen}}` zet de punten van de checklist met een gebrek in het rapport, met de prioriteit voorop: punt, uitslag, bevinding en aanbeveling. Zonder gebrek blijft er niets staan. De checklisttabel zelf heeft ook een kolom met de aanbeveling.
@@ -42,6 +44,7 @@ Eén rapportsjabloon: de versies per taal en het Word-document zelf.
 - Het sjabloon **Statement of facts** bepaalt het uitzicht van dat document, in de vier talen.
 - Het sjabloon **Draft survey report** bepaalt het uitzicht van dat document, in de vier talen.
 - Het sjabloon **Factuur** bepaalt het uitzicht van de facturen en creditnota's, in de vier talen. De betaal-QR komt op de plaats van het veld BetaalQr. Zie [Facturen](facturen.md).
+- Een brief, een certificaat, de statement of facts, het draft survey report of een gezamenlijke vaststelling waarvan u het sjabloon **nooit wijzigde**, volgt Quaymark: komt er een verbeterd sjabloon mee, dan staat het er vanzelf als nieuwe versie bij, en de oude blijft in de lijst. Wat u zelf bewaarde, blijft staan. Het rapport, de factuur en de offerte veranderen nooit vanzelf.
 - **Bewaren als nieuwe versie** controleert het document en de markeringen. Een onbekende markering wordt geweigerd met de reden erbij. **Controleren** kijkt enkel naar de velden, niet naar de markeringen.
 - Onderaan zegt het paneel **Markeringen** hoeveel onderdelen de bewaarde versie nog niet gebruikt, met hun markering: bijvoorbeeld een onderdeel dat Quaymark later toevoegde (een nieuw onderdeel komt enkel vanzelf in het sjabloon van een nieuw bureau). Een markering zonder gegevens laat niets achter in het rapport: toevoegen is veilig.
 

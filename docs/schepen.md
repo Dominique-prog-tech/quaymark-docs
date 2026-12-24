@@ -30,7 +30,7 @@ De gegevens van één schip.
 - Een schip dat u niet meer gebruikt, zet u op **niet actief**: het verdwijnt uit de keuzelijst van nieuwe dossiers en van een aanvraag (behalve als het nummer van de aanvraag overeenkomt). De kolom **Actief** in de lijst toont het.
 - Opent u een schip dat in de prullenbak staat (bijvoorbeeld vanuit een oud dossier), dan zegt de fiche dat bovenaan en is het enkel nog te lezen.
 
-Een bewaard schip heeft het tabblad **Documenten** (plannen, certificaten, tabellen, in mappen) en het journaal. Die documenten verschijnen ook op elk dossier van het schip, onder **Van het schip**. **Verwijderen** verplaatst het schip naar de prullenbak. Een nieuw schip krijgt meteen de [standaardmappen](standaardmappen.md) van het bureau, ook als het vanuit een dossier, een aanvraag of een offerte ontstaat.
+Een bewaard schip heeft het tabblad **Documenten** (plannen, certificaten, tabellen, in mappen) en het journaal. Die documenten verschijnen ook op elk dossier van het schip, onder **Van het schip**. **Verwijderen** verplaatst het schip naar de prullenbak. Terugzetten doet de beheerder onder **Platformbeheer**, **Prullenbak**, met **Herstellen**. Een nieuw schip krijgt meteen de [standaardmappen](standaardmappen.md) van het bureau, ook als het vanuit een dossier, een aanvraag of een offerte ontstaat.
 
 Het tabblad **Surveyhistoriek** toont alle dossiers van het schip, nieuwste eerst: datum, soort survey, opdrachtgever, haven en status. Een on-hire en zijn off-hire staan bij elkaar vermeld onder **Gekoppeld dossier** (zie het blok Omstandigheden en aanwezigen van een [dossier](dossiers.md#dossier)). Een klik op een rij opent het dossier.
 
@@ -42,7 +42,7 @@ Het tabblad **Ruimen en tanks** houdt per schip de ruimen en tanks bij, zodat ee
 
 - een **Naam** (Ruim 1, Tank 3P) en een **Soort**: ruim, ladingtank, ballasttank, brandstoftank of andere;
 - de **Capaciteit** met haar eenheid (m³, L, bbl, t, kg, LT of ST);
-- de **Peiltabel**: een bijlage van het schip (tabblad Documenten), bijvoorbeeld de sounding table van een tank. Een klik op de naam opent ze: een pdf in een venster, een ander bestand als download. Staat het document in de prullenbak, dan toont de lijst **Document niet meer beschikbaar**: zet het terug, of kies een andere peiltabel;
+- de **Peiltabel**: een bijlage van het schip (tabblad Documenten), bijvoorbeeld de sounding table van een tank. Een klik op de naam opent ze: een pdf in een venster, een ander bestand als download. Staat het document in de prullenbak, dan toont de lijst **Document niet meer beschikbaar**: zet het terug, of kies een andere peiltabel. Staat de peiltabel nog niet bij de documenten, dan laadt u ze meteen op in het venster;
 - een **Opmerking**.
 
 **Voorvullen uit de aantallen** maakt Ruim 1 tot het aantal ruimen, en Tank 1 tot het aantal tanks, zoals ingevuld op het tabblad Algemeen. Een naam die al bestaat, slaat het over. Onder **⋯** op een regel staan **Bewerken**, **Hoger** en **Lager** (een plaats hoger of lager in de lijst) en **Verwijderen**; een dubbelklik op een regel opent ze ook.

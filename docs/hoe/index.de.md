@@ -14,7 +14,7 @@ Kurze Antworten auf die Fragen, die bei der Arbeit wiederkehren. Jeder Schritt v
 - [Wie vergleiche ich ein Off-Hire mit dem On-Hire?](off-hire-vergelijken.md)
 - [Wie mache ich einen Draft Survey?](draft-survey.md)
 
-## Beziehungen
+## Geschäftspartner
 
 - [Wie gebe ich einem Auftraggeber Zugang zum Auftraggeberportal?](klantenportaal.md)
 - [Wie stelle ich ein Anfrageformular auf unsere Website?](aanvraagformulier.md)

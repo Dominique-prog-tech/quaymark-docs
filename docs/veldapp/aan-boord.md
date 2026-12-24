@@ -44,7 +44,7 @@ De app zegt bijvoorbeeld *Onderbreking vastgelegd.*, en de gebeurtenis staat met
 
 De keuzes zijn: **Aankomst op de rede**, **NOR ingediend**, **NOR aanvaard**, **Aangemeerd**, **Luiken open**, **Start laden**, **Start lossen**, **Onderbreking**, **Hervatting**, **Einde laden**, **Einde lossen**, **Luiken dicht**, **Documenten aan boord**, **Vertrek** en **Andere**.
 
-De kaart toont de laatste vijf gebeurtenissen; **Toon alle** toont ze allemaal. Wat kantoor invulde, staat er met *Kantoor* bij, met de uren zoals kantoor ze ziet: in de tijd van de vestiging.
+De kaart toont de laatste vijf gebeurtenissen; **Toon alle** toont ze allemaal. Wat kantoor invulde, staat er met *Kantoor* bij. Wat bij Quaymark staat, toont de app in de lokale tijd van de haven, net als kantoor.
 
 In de app voegt u een gebeurtenis enkel toe. Een vergissing zet kantoor recht op het tabblad **Tijdlijn**. → [Tijdlijn](../dossiers.md#tijdlijn)
 

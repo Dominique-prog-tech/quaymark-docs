@@ -8,23 +8,23 @@ Het **Dashboard** is de startpagina van uw bureau: het eerste item in het menu.
 
 ![Het startscherm met de tegels per status, Te factureren en Omzet, en de kaarten onder Vraagt aandacht](images/startscherm.png "Het startscherm")
 
-- **Bovenaan** de open dossiers per status: nieuw, gepland, in uitvoering en in rapportage. Een klik op een tegel opent de lijst met die status. Wie facturen mag bekijken, ziet ook wat er nog **te factureren** is (een raming) en de **omzet** van dit jaar.
+- **Bovenaan** staan de open dossiers per status: nieuw, gepland, in uitvoering en in rapportage. Een klik op een tegel opent de lijst met die status. Wie facturen mag bekijken, ziet ook wat er nog **te factureren** is (een raming) en de **omzet** van dit jaar; een klik daarop opent de facturen van dat jaar.
 - **Vraagt aandacht**: kaarten met de eerste regels en onderaan een link naar de volledige lijst.
     - **Termijnen** (als het bureau in een raamafspraak een termijn afsprak): de open dossiers zonder rapport waarvan de termijn vandaag of de volgende werkdag vervalt, of al voorbij is. → [Termijn tot het rapport](dossiers.md#termijn-tot-het-rapport)
     - **Aanvragen te beslissen**: opdrachten uit het opdrachtgeversportaal of het webformulier. → [Aanvragen](aanvragen.md)
-    - **Wacht op review** (wie rapporten mag uitgeven): de rapporten waarvoor een collega een review vroeg.
+    - **Wacht op review** (wie rapporten mag uitgeven): de rapporten waarvoor een collega een review vroeg en die u mag nakijken. Uw eigen dossiers staan er dus niet bij.
     - **Te factureren** (wie facturen mag bekijken): de grootste ramingen eerst. → [Te factureren](facturen.md#te-factureren)
     - **Wachtdiensten**: wie nu van wacht staat per vestiging, met een rode teller als de rol de komende vier weken niet klopt. → [Wachtdiensten](wachtdiensten.md)
 - **Omzet** (wie facturen mag bekijken): per maand, met vorig jaar als lijn ernaast, de grootste opdrachtgevers en het aandeel van elke soort survey. In EUR, zonder btw.
 - Het **menu links** toont de schermen waartoe u toegang hebt. Onderaan staan **Platformbeheer** (de instellingen van het bureau) en **Klantenportaal** (uw facturen en tickets bij ADM Concept).
-- Rechtsboven: de **feedbackknop**, deze **hulp** en uw voorkeuren (taal, weergave).
+- Rechtsboven: de knop **Een melding sturen**, de **hulp** bij het scherm, de knop **Vraag het de handleiding** en uw voorkeuren (taal, weergave). → [Een melding sturen](#een-melding-sturen)
 - Het **versienummer** onderaan het menu opent "Wat is nieuw".
 
 ## Aanmelden
 
 Meld u aan met uw **gebruikersnaam of e-mailadres** en uw wachtwoord.
 
-- Wachtwoord kwijt? Klik op **Wachtwoord vergeten?** en vul het e-mailadres van uw account in: u krijgt een mail met een link om een nieuw wachtwoord te kiezen. De link is 1 uur geldig. Nog geen wachtwoord? Uw beheerder bezorgt u een **herstel-link**.
+- Wachtwoord kwijt? Klik op **Wachtwoord vergeten?** en vul het e-mailadres van uw account in: u krijgt een mail met een link om een nieuw wachtwoord te kiezen. De link is 1 uur geldig. Nog geen wachtwoord? ADM Concept bezorgt u een **herstel-link**.
 - U kiest hier ook de **taal** van het scherm.
 - Staat tweestapsverificatie aan, dan vraagt het volgende scherm een code uit uw app.
 - Hebt u een passkey, kies dan **Aanmelden met een passkey**: uw toestel vraagt uw vingerafdruk, gezicht of pincode, zonder wachtwoord en code.
@@ -37,14 +37,16 @@ Uw account gebruikt **tweestapsverificatie**: naast uw wachtwoord is er een code
 
 - Open de **authenticator-app** op uw telefoon en vul de code van zes cijfers in.
 - De code wisselt elke dertig seconden. Lukt het niet, wacht dan op de volgende code.
-- Telefoon kwijt? Neem contact op met uw **beheerder**.
+- Telefoon kwijt? Klik op **App niet beschikbaar? Gebruik een herstelcode** en vul een van uw herstelcodes in. Hebt u er geen meer, vraag het dan aan ADM Concept.
 
 ## Tweestapsverificatie
 
 Met tweestapsverificatie vraagt de toepassing bij het aanmelden naast uw wachtwoord ook een **code uit een app** op uw telefoon.
 
 - Scan de **QR-code** met een authenticator-app.
-- Vul ter bevestiging de **code** in die de app toont.
+- Vul ter bevestiging de **code** in die de app toont en klik op **Verifiëren en inschakelen**.
+- Daarna toont het scherm uw **herstelcodes**. Bewaar ze ergens anders dan op uw telefoon: met zo'n code meldt u zich aan als u uw telefoon kwijt bent. Elke code werkt één keer.
+- Zijn de codes bijna op of kwijt? Met **Nieuwe herstelcodes** krijgt u een nieuwe reeks; de oude werken dan niet meer.
 - U kunt het hier later weer uitschakelen; daarvoor vraagt het scherm eerst uw **wachtwoord**.
 
 ## Passkeys
@@ -62,10 +64,24 @@ Onderaan het menu opent **Platformbeheer** alle instellingen van het bureau, als
 
 - U ziet enkel de tegels waarvoor u het recht hebt.
 - Ga met de muis over een tegel voor een korte uitleg; een klik opent het scherm.
+- **Rollen** (groep Toegang): welke rechten een rol draagt in uw bureau. Hier geeft u een collega een recht dat in deze handleiding genoemd wordt.
+- **Prullenbak** (groep Gegevens): wat u verwijdert, staat hier. Zoek de rij en klik op **Herstellen** om ze terug te zetten. Standaard ziet enkel de beheerder van het bureau deze tegel.
+- **Actielogboek** (groep Gegevens): wie wat wanneer gedaan heeft.
 
 ## Klantenportaal
 
 **Klantenportaal**, pal boven Afmelden, opent in een nieuw tabblad uw portaal bij ADM Concept: de facturen van uw abonnement, uw tickets en de aankondigingen van Quaymark. Het is iets anders dan het **opdrachtgeversportaal**, waarin uw opdrachtgevers hun dossiers volgen.
+
+## Een melding sturen
+
+Loopt er iets mis of kan iets beter? Klik rechtsboven op **Een melding sturen** (het tekstballonnetje).
+
+- Kies de **soort** (Probleem of Wens / suggestie) en beschrijf kort wat er gebeurde.
+- Vink **Schermafdruk meesturen** aan als een beeld helpt. Uw browser vraagt dan welk venster u deelt. Let op wat er op dat scherm staat: de afdruk gaat mee naar ADM Concept.
+- Het scherm waarop u staat en de versie van Quaymark gaan vanzelf mee.
+- Uw melding komt als ticket binnen bij ADM Concept. Het antwoord leest u bij uw tickets in het [Klantenportaal](#klantenportaal).
+
+Zoekt u uitleg, dan is **Vraag het de handleiding** sneller: u typt een vraag en krijgt een antwoord op basis van deze handleiding.
 
 ## Wachtwoord wijzigen
 
@@ -76,11 +92,11 @@ Hier kiest u een nieuw wachtwoord voor uw account.
 
 ## Wachtwoord instellen
 
-U kwam hier via de link uit de mail van **Wachtwoord vergeten?**, of via de **herstel-link** die uw beheerder voor u maakte.
+U kwam hier via de link uit de mail van **Wachtwoord vergeten?**, of via de **herstel-link** die ADM Concept voor u maakte.
 
 - Kies een **nieuw wachtwoord** en vul het ter bevestiging een tweede keer in.
 - Daarna meldt u zich aan met dat wachtwoord.
-- Werkt de link niet meer? Hij is maar een beperkte tijd geldig: vraag een nieuwe aan met **Nieuwe link aanvragen**, of aan uw beheerder.
+- Werkt de link niet meer? Hij is maar een beperkte tijd geldig: vraag een nieuwe aan met **Nieuwe link aanvragen**, of aan ADM Concept.
 
 ## Proefversie
 

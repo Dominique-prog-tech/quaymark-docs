@@ -4,7 +4,7 @@ description: "An Bord erfassen mit der Außendienst-App: Umstände und Anwesende
 
 # An Bord erfassen
 
-Neben Feststellungen erfassen Sie an Bord auch die Umstände, die Anwesenden, den Zeitablauf, Notizen, Codes, Unterlagen und Peilungen. Jedes hat seine Karte in der Akte, und alles funktioniert offline.
+Neben Feststellungen erfassen Sie an Bord auch die Umstände, die Anwesenden, die Ereignisse, Notizen, Codes, Unterlagen und Peilungen. Jedes hat seine Karte in der Akte, und alles funktioniert offline.
 
 ## Umstände und Anwesende
 
@@ -31,7 +31,7 @@ Wählen Sie genau das, was das Büro schon hat, wird nichts gesendet: Es ist sch
 
 ## Zeitablauf
 
-Bei einer Besichtigungsart mit Zeitablauf (dem Statement of Facts) trägt die Akte die Karte **Zeitablauf**. Darauf halten Sie fest, was mit dem Schiff geschieht: von der Ankunft bis zur Abfahrt.
+Bei einer Besichtigungsart mit Zeitleiste (dem Statement of Facts) trägt die Akte die Karte **Zeitablauf**. Darauf halten Sie fest, was mit dem Schiff geschieht: von der Ankunft bis zur Abfahrt.
 
 ![Die Karte Zeitablauf von ZB-2026-0003 mit zehn Ereignissen und Alle anzeigen (10): die letzten fünf, etwa Beginn der Beladung um 13:00 und Unterbrechung um 18:20, jedes mit Häkchen und Büro.](../images/app-tijdlijn-de.png "Der Zeitablauf"){ width="320" }
 
@@ -44,9 +44,9 @@ Die App sagt zum Beispiel *Unterbrechung erfasst.*, und das Ereignis steht sofor
 
 Die Auswahl: **Ankunft auf Reede**, **NOR übergeben**, **NOR angenommen**, **Festgemacht**, **Luken geöffnet**, **Beginn der Beladung**, **Beginn der Löschung**, **Unterbrechung**, **Wiederaufnahme**, **Ende der Beladung**, **Ende der Löschung**, **Luken geschlossen**, **Dokumente an Bord**, **Abfahrt** und **Andere**.
 
-Die Karte zeigt die letzten fünf Ereignisse; **Alle anzeigen** zeigt alle. Was das Büro ausgefüllt hat, trägt den Vermerk *Büro*, mit den Uhrzeiten, wie das Büro sie sieht: in der Zeit der Niederlassung.
+Die Karte zeigt die letzten fünf Ereignisse; **Alle anzeigen** zeigt alle. Was das Büro ausgefüllt hat, trägt den Vermerk *Büro*. Was bei Quaymark steht, zeigt die App in der Ortszeit des Hafens, wie im Büro.
 
-In der App fügen Sie ein Ereignis nur hinzu. Einen Fehler berichtigt das Büro auf der Registerkarte **Zeitablauf**. → [Zeitablauf](../dossiers.md#zeitablauf)
+In der App fügen Sie ein Ereignis nur hinzu. Einen Fehler berichtigt das Büro auf der Registerkarte **Zeitleiste**. → [Zeitleiste](../dossiers.md#zeitleiste)
 
 ## Sprachnotizen
 
@@ -95,7 +95,7 @@ Ein Foto oder PDF darf höchstens 50 MB groß sein, ein Video höchstens 200 MB 
 
 ## Bunkerbesichtigung
 
-Bei einer Besichtigungsart mit Bunkerbesichtigung trägt die Akte die Karte **Bunkerbesichtigung**. Tippen Sie darauf, um die Brennstofftanks des Schiffs zu sehen.
+Bei einer Besichtigungsart mit Bunker Survey trägt die Akte die Karte **Bunkerbesichtigung**. Tippen Sie darauf, um die Brennstofftanks des Schiffs zu sehen.
 
 <!-- AFBEELDING: het scherm Bunker survey met tanks (app-bunker-de) -->
 
@@ -106,7 +106,7 @@ Bei einer Besichtigungsart mit Bunkerbesichtigung trägt die Akte die Karte **Bu
 
 Volumen und Temperatur sind Pflicht. Die App zeigt eine **Schätzung** in Tonnen als Hilfe vor Ort; Quaymark rechnet selbst neu. Einen Tank, den das Schiff noch nicht hatte, fügen Sie mit **Tank hinzufügen** hinzu.
 
-Eine Peilung beginnt mit den Werten der vorigen. Eine Korrektur ist eine neue Peilung: Die letzte pro Tank zählt. → [Bunkerbesichtigung](../dossiers.md#bunkerbesichtigung)
+Eine Peilung beginnt mit den Werten der vorigen. Eine Korrektur ist eine neue Peilung: Die letzte pro Tank zählt. Im Büro steht sie auf der Registerkarte **Bunker**. → [Bunker Survey](../dossiers.md#bunker-survey)
 
 ### Messgeräte
 

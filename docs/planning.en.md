@@ -10,11 +10,15 @@ Who does which file, and when: one column per surveyor, with the files as blocks
 
 Click **Schedule** in the menu on the left. You see today; at the top right you choose a day, a work week or a week, and the arrows let you browse.
 
+Scheduling and recording absences requires the right **Schedule and record absences**; with only **View the schedule** you can look but not change. The administrator sets these rights under **Administration**, **Roles**.
+
+The schedule refreshes every minute. If you move a file that a colleague has moved in the meantime, nothing happens: Quaymark shows the new schedule and asks you to drag again if you still want to.
+
 ![Schedule with To schedule, Add absence and the column of Demo Surveyor](images/planning-en.png "The schedule")
 
 ## To schedule
 
-On the left are the open files without a surveyor or a time, with their number, status, survey type, vessel, port and surveyor (if already chosen), and the time if it is already known. Double-click a card to open the file.
+On the left are the open files without a surveyor or a time, with their number, status, survey type, vessel, port and surveyor (if already chosen), and the time if it is already known. Double-click a card to open the file. From six cards on, a search field appears above them: by number, vessel, survey type, port or surveyor.
 
 ## Scheduling a file
 
@@ -26,15 +30,25 @@ You can also fill in the time on the file itself: **Scheduled for** and **Schedu
 
 - Move a block to another hour, another day or another surveyor.
 - Stretch a block to change the end time. Without an end time, a file takes two hours on the schedule.
-- Click a block for **Open file** or **Back to To schedule**: the time is cleared, the surveyor stays, and a file with status **Scheduled** becomes **New** again.
+- Click a block for **Open survey file** or **Back to To schedule**: the time is cleared, the surveyor stays, and a file with status **Scheduled** becomes **New** again.
 
 Each file is shown in the time of its office, as on the file itself.
 
-The planning shows the hours from 06:00 to 20:00. If the days shown contain something earlier or later, such as a vessel arriving at night or an on-call duty, it adds those hours, in grey; if it runs past midnight, the whole day.
+If the principal follows their files in the portal, they receive an email about the scheduled time ten minutes after your last change. So you can still move things: they receive one email at most, with the difference from the last time they were given. If you move a file, take it off the schedule or cancel it, the email says so too. → [Notifications to the principal](aanvragen.md#notifications-to-the-principal)
+
+The schedule shows the hours from 06:00 to 20:00. If the days shown contain something earlier or later, such as a vessel arriving at night or an on-call duty, it adds those hours, in grey; if it runs past midnight, the whole day.
+
+## Columns
+
+Every user of the firm has a column. With **Choose columns** you take people who never go on site, such as the administration, off the schedule. This applies to the whole firm. If a survey or on-call duty is in their name after all, the column comes back by itself.
+
+A file of someone whose account is disabled is in the **Unassigned** column. Drag it to a colleague's column.
 
 ## Absences
 
-**Add absence** records leave, sick leave, training or another absence, for a user, from one day up to and including another. It appears at the top of that user's column. Click it and choose **Edit absence** to change or delete it; a deleted absence goes to the recycle bin. Sick leave is health data: colleagues who do not plan only see **Absent**, without the note. The user themselves and those who plan see the type and the note.
+**Add absence** records leave, sick leave, training or another absence, for a user, from one day up to and including another. It appears at the top of that user's column. Click it and choose **Edit absence** to change or delete it; a deleted absence goes to the recycle bin (**Administration**, **Recycle bin**), with the name, the type and the days. Sick leave is health data: colleagues who do not schedule only see **Absent**, without the note. The user themselves and those who schedule see the type and the note.
+
+If surveys are already scheduled on those days, a message at the top lists them after you save. A click on a survey shows its day.
 
 ## Public holidays
 
@@ -45,6 +59,8 @@ The public holidays of the country of your offices appear automatically, at the 
 If a file falls on an absence of the surveyor, a public holiday or another file of the same surveyor, that is allowed: a vessel does not wait for a holiday to end, and two short jobs in the same port go together. The block then turns red, and the schedule says why.
 
 If the survey type requires a qualification the surveyor does not hold validly on that day, the schedule warns in the same way. See [Qualifications](bevoegdheden.md).
+
+You get the same warnings on a file's record and when accepting a request, as soon as you choose a surveyor and a time.
 
 ## My calendar
 

@@ -88,12 +88,20 @@ Liever kijken? De films staan samen op [Video's](videos.md).
 
     Klik in Quaymark rechtsboven op de hulpknop. U krijgt de uitleg bij het scherm waar u op staat.
 
--   **Stel uw vraag**
+-   **Bekijk uw tickets**
 
-    Open onderaan in het menu het [Klantenportaal](aan-de-slag.md#klantenportaal). Daar staan uw tickets bij ADM-Concept.
+    Open onderaan in het menu het [Klantenportaal](aan-de-slag.md#klantenportaal). Daar staan uw tickets bij ADM Concept.
+
+-   **Vraag het de handleiding**
+
+    Klik rechtsboven op **Vraag het de handleiding** en typ uw vraag. U krijgt een antwoord op basis van deze handleiding.
+
+-   **Meld een fout of een wens**
+
+    Klik rechtsboven op **Een melding sturen**. Uw melding komt als ticket binnen bij ADM Concept. → [Een melding sturen](aan-de-slag.md#een-melding-sturen)
 
 -   **Bel of mail ons**
 
-    Het telefoonnummer en het e-mailadres van ADM-Concept staan op de pagina [Contact](https://www.adm-concept.be/contact/).
+    Het telefoonnummer en het e-mailadres van ADM Concept staan op de pagina [Contact](https://www.adm-concept.be/contact/).
 
 </div>

@@ -42,7 +42,7 @@ Bovenaan de lijst kan een melding staan:
 | Melding | Wat het betekent |
 |---|---|
 | *Zonder bereik — laatst opgehaalde stand* | Er is geen verbinding. U ziet de lijst van de laatste keer; uw werk wacht op het toestel |
-| **… wachtend** (rechtsboven) | Zoveel handelingen of foto's wachten nog. Tik erop voor de lijst **Nog te versturen** |
+| **… wachtend** (rechtsboven) | Zoveel handelingen wachten nog, geweigerde foto's inbegrepen. Een foto die enkel op verzending wacht, telt niet mee. Tik erop voor de lijst **Nog te versturen** |
 | *… geweigerd — tik om na te kijken* (rood) | Quaymark weigerde iets. Tik erop om te zien wat en waarom |
 | *Nog niets opgehaald* | U meldde u aan zonder bereik. Zodra er bereik is, komen uw dossiers |
 

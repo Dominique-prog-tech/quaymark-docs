@@ -10,7 +10,7 @@ Diese Seite zeigt, wo sich Schäden häufen: an welchem Terminal, bei welchem Sc
 
 ## Die Seite öffnen
 
-Klicken Sie im Menü auf **Analysen**. Dafür ist das Recht nötig, Analysen anzusehen; die Rollen Benutzer und Administrator haben es standardmäßig.
+Klicken Sie im Menü auf **Analysen**. Dafür ist das Recht **Analysen ansehen** nötig; die Rollen Benutzer und Administrator haben es standardmäßig. Das regelt der Administrator unter **Verwaltung**, **Rollen**.
 
 ## Auswählen, was Sie sehen
 
@@ -44,14 +44,14 @@ Der Assistent beantwortet vier Arten von Fragen:
 - **Schäden gruppiert**: Feststellungen pro Terminal, Schiff, Ladung, Besichtigungsart, Hafen, Auftraggeber, Kategorie oder Ort, pro Schweregrad. Dieselben Zahlen wie diese Seite.
 - **Akten**: eine Liste oder eine Zählung, nach Status, Auftraggeber, Schiff, Hafen, Sachverständigen, Besichtigungsart, Niederlassung und Zeitraum.
 - **Durchlaufzeit bis zum Bericht**: die Tage vom Auftrag bis zum ersten herausgegebenen Bericht, als Durchschnitt, Median, kürzeste und längste.
-- **Fakturierung**: fakturiert pro Auftraggeber oder pro Monat (netto, Gutschriften abgezogen) oder die offenen und überfälligen Rechnungen.
+- **Rechnungsstellung**: fakturiert pro Auftraggeber oder pro Monat (netto, Rechnungskorrekturen abgezogen) oder die offenen und überfälligen Rechnungen.
 
 Gut zu wissen:
 
 - Das Sprachmodell wählt nur die Frage und die Filter; Quaymark rechnet selbst. **Ihre Daten gehen nicht an das Sprachmodell**, nur Ihre Frage.
-- Sie erhalten nur Fragen zu dem, was Sie sehen dürfen: die Fakturierung nur mit dem Recht, Rechnungen anzusehen.
+- Sie erhalten nur Fragen zu dem, was Sie sehen dürfen: die Rechnungsstellung nur mit dem Recht **Rechnungen ansehen**.
 - Findet ein Name nichts, sagt die Tabelle das. Passt ein Name zu mehr als einem Auftraggeber, Schiff oder Sachverständigen, zeigt die Tabelle die Kandidaten: Fragen Sie dann genauer.
-- Der Assistent funktioniert mit dem **eigenen KI-Schlüssel des Büros**. Fragen Sie ADM-Concept, wie Sie ihn einrichten.
+- Der Assistent funktioniert mit dem **eigenen KI-Schlüssel des Büros**. Fragen Sie ADM Concept, wie Sie ihn einrichten.
 
 ## Fristen
 

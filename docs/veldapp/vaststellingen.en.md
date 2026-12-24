@@ -34,7 +34,7 @@ At the moment you take the photo, the app records:
 
 Next to each photo the screen shows the first characters of the fingerprint, with 📍 if there is a position, and 🖼 for a photo from the library. The photo stays unchanged: the app does not shrink or edit anything. Quaymark recalculates the fingerprint when the photo arrives. If the photo was changed on the device in the meantime, it is not sent.
 
-A photo **From library** carries that mark: the office can see that it was not taken with the app's camera. For evidence, preferably take the photo with **Photo**.
+A photo **From library** carries that mark: the list in the evidence package says that it was not taken with the app's camera. For evidence, preferably take the photo with **Photo**. In the report that photo says "added on", with the moment you chose it, without a place.
 
 Once the photo has been sent and Quaymark has recalculated its fingerprint, the app deletes its copy from the device. The original is then with the firm.
 
@@ -42,7 +42,7 @@ Once the photo has been sent and Quaymark has recalculated its fingerprint, the 
 
 A finding is only ever **added**, never changed or deleted: that way it remains clear what was recorded on board. A finding that is at Quaymark can therefore no longer be changed in the app. You correct a mistake at the office with **Correct**, with a reason; the old version stays visible, struck through. → [Findings](../dossiers.md#findings)
 
-If you spot the mistake before it is sent, you can discard the finding on **Still to send**. Its photos go with it. → [Offline](zonder-bereik.md)
+Even while the finding is still waiting to be sent, you cannot change or discard it. Add the right finding, and have the office correct the wrong one.
 
 If Quaymark refused the finding, for example because a text was too long, you edit it on **Still to send** with **Edit**. → [A refused action](zonder-bereik.md#a-refused-action)
 
@@ -52,7 +52,7 @@ If Quaymark refused the finding, for example because a text was too long, you ed
     If the app finds no camera, it says so and opens the library. Then use a photo you took with the device.
 
 !!! warning "A photo without a position"
-    Allow the app to use your location (in the device settings). Deep in a hold there is sometimes no GPS reception: the photo is then sent without a position, with the reason.
+    Allow the app to use your location (in the device settings). Deep in a hold there is sometimes no GPS reception: the photo is then sent without a position. The reason stays on the device.
 
 ## See also
 

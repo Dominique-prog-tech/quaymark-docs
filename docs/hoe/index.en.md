@@ -14,7 +14,7 @@ Short answers to the questions that come up in daily work. Each step links to th
 - [How do I compare an off-hire with the on-hire?](off-hire-vergelijken.md)
 - [How do I do a draft survey?](draft-survey.md)
 
-## Relations
+## Contacts
 
 - [How do I give a principal access to the principal portal?](klantenportaal.md)
 - [How do I put a request form on our website?](aanvraagformulier.md)
@@ -27,4 +27,4 @@ Short answers to the questions that come up in daily work. Each step links to th
 ## Settings
 
 - [How do I put our logo in the report?](logo-in-rapport.md)
-- [How do I settle a freelancer?](freelancer-afrekenen.md)
+- [How do I issue a freelancer's statement?](freelancer-afrekenen.md)

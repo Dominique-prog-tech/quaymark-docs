@@ -10,7 +10,7 @@ Op dit scherm ziet u waar de schade zich opstapelt: bij welke terminal, welk sch
 
 ## Het scherm openen
 
-Klik in het menu op **Analyses**. Daarvoor is het recht om analyses te bekijken nodig; de rollen Gebruiker en Beheerder hebben het standaard.
+Klik in het menu op **Analyses**. Daarvoor is het recht **Analyses bekijken** nodig; de rollen Gebruiker en Beheerder hebben het standaard. De beheerder regelt dat onder **Platformbeheer**, **Rollen**.
 
 ## Kiezen wat u ziet
 
@@ -49,9 +49,9 @@ De assistent beantwoordt vier soorten vragen:
 Goed om te weten:
 
 - Het taalmodel kiest enkel de vraag en de filters; Quaymark rekent zelf. **Uw gegevens gaan niet naar het taalmodel**, enkel uw vraag.
-- U krijgt enkel vragen over wat u mag zien: facturatie enkel met het recht om facturen te bekijken.
+- U krijgt enkel vragen over wat u mag zien: facturatie enkel met het recht **Facturen bekijken**.
 - Vindt een naam niets, dan zegt de tabel dat. Past een naam bij meer dan één opdrachtgever, schip of surveyor, dan toont de tabel de kandidaten: vraag dan preciezer.
-- De assistent werkt met de **eigen AI-sleutel van het bureau**. Vraag ADM-Concept hoe u die instelt.
+- De assistent werkt met de **eigen AI-sleutel van het bureau**. Vraag ADM Concept hoe u die instelt.
 
 ## Termijnen
 

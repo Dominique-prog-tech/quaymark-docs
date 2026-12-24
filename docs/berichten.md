@@ -10,9 +10,9 @@ Een opdrachtgever stelt zijn vraag over een dossier in het opdrachtgeversportaal
 
 ## Het tabblad Berichten
 
-Op elk dossier met een opdrachtgever staat het tabblad **Berichten**. Lezen kan met het recht om dossiers te bekijken; schrijven met het recht om dossiers te bewerken.
+Op elk dossier met een opdrachtgever staat het tabblad **Berichten**. Lezen kan wie dossiers mag bekijken; schrijven vraagt het recht **Dossiers bewerken** (**Platformbeheer**, **Rollen**).
 
-- Schrijf uw bericht en klik op **Versturen**. Voeg bijlagen toe als dat helpt: hoogstens 5, elk hoogstens 10 MB (pdf, foto's, Word, Excel of een mail).
+- Schrijf uw bericht en klik op **Versturen**. Voeg bijlagen toe als dat helpt: hoogstens 5, elk hoogstens 10 MB (PDF, foto, Word, Excel, tekst of mail). U kunt meer dan één keer kiezen; met het kruisje haalt u een bestand weg. Kan een bestand niet mee, dan valt enkel dat bestand weg en zegt het scherm waarom.
 - De berichten van de opdrachtgever staan links, die van het bureau rechts. Onder uw eigen berichten staat **Gelezen op** met de datum, of **Nog niet gelezen**.
 - Een bericht dat u nog niet had gelezen, krijgt het label **Nieuw**. Het tabblad openen leest het gesprek.
 - Een bericht wordt nooit gewijzigd of verwijderd. Een vergissing zet u recht met een nieuw bericht.
@@ -29,16 +29,16 @@ Klik in het menu op **Berichten** voor elk gesprek met een opdrachtgever, het re
 
 ## Het belletje
 
-Het belletje rechtsboven toont een nieuw bericht van een opdrachtgever aan de surveyor van het dossier en aan wie aan de kant van het bureau al in dat gesprek schreef. Heeft het dossier geen surveyor en schreef nog niemand, dan ziet iedereen die dossiers mag bewerken het. Een klik op de melding opent het gesprek.
+Het belletje rechtsboven toont een nieuw bericht van een opdrachtgever aan de surveyor van het dossier en aan wie aan de kant van het bureau al in dat gesprek schreef. Heeft het dossier geen surveyor en schreef nog niemand, dan ziet iedereen die dossiers mag bewerken het. Dat geldt ook als geen van hen het belletje kan lezen, bijvoorbeeld een freelancer of iemand wiens account uitgezet is. Een klik op de melding opent het gesprek.
 
 ## Wat de opdrachtgever ziet
 
 In het opdrachtgeversportaal staat het gesprek onderaan de pagina van het dossier, onder **Berichten**. Het bureau verschijnt er met de naam van de medewerker en de naam van het bureau.
 
 - Bij een bericht van het bureau krijgt de opdrachtgever een mail met een link naar het portaal. De tekst zelf staat niet in de mail: die blijft achter de aanmelding met tweestapsverificatie.
-- Zolang de opdrachtgever uw vorige bericht niet las, krijgt hij voor een nieuw bericht geen tweede mail.
+- Las de opdrachtgever uw vorige bericht nog niet en vertrok daarover de laatste 24 uur al een mail, dan krijgt hij voor een nieuw bericht geen tweede. Daarna wel weer.
 - De mail volgt de meldingsvoorkeur van de opdrachtgever. → [Relaties](relaties.md#opdrachtgeversportaal)
 
 ## In het bewijspakket
 
-Het gesprek gaat mee in het bewijspakket van het dossier, in de map `berichten/`: `gesprek.json` en `gesprek.csv` met afzender, tijd, tekst en wanneer de andere kant het las, en de bijlagen. Elke bijlage wordt nagerekend tegen haar vingerafdruk (SHA-256); klopt er één niet, dan maakt Quaymark geen pakket. → [Dossiers](dossiers.md)
+Het gesprek gaat mee in het bewijspakket van het dossier, in de map `berichten/`: `gesprek.json` en `gesprek.csv` (de namen staan in de taal van het dossier) met afzender, tijd, tekst en wanneer de andere kant het las, en de bijlagen. Elke bijlage wordt nagerekend tegen haar vingerafdruk (SHA-256); klopt er één niet, dan maakt Quaymark geen pakket. → [Dossiers](dossiers.md)

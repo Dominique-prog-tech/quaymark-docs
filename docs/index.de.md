@@ -14,7 +14,7 @@ onderwerpen:
     zin: "Kurze Antworten in wenigen Schritten, mit einem Link zur Erklärung des Bildschirms."
   "Aufträge und Akten":
     icoon: folder-open-outline
-    zin: "Von der Anfrage und der Auftragsbestätigung bis zur Akte, mit Ihren Beziehungen und Schiffen."
+    zin: "Von der Anfrage und der Auftragsbestätigung bis zur Akte, mit Ihren Geschäftspartnern und Schiffen."
   "Außendienst-App":
     icoon: cellphone
     zin: "An Bord, auch offline: Ihre Akten, Feststellungen mit Fotos, die Checkliste und Ihre Zeit."
@@ -88,12 +88,20 @@ Lieber ansehen? Alle Filme finden Sie unter [Videos](videos.md).
 
     Klicken Sie in Quaymark oben rechts auf die Hilfe-Schaltfläche. Sie erhalten die Erklärung zu dem Bildschirm, auf dem Sie sich befinden.
 
--   **Stellen Sie Ihre Frage**
+-   **Sehen Sie Ihre Tickets ein**
 
-    Öffnen Sie unten im Menü das [Kundenportal](aan-de-slag.md#kundenportal). Dort finden Sie Ihre Tickets bei ADM-Concept.
+    Öffnen Sie unten im Menü das [Kundenportal](aan-de-slag.md#kundenportal). Dort finden Sie Ihre Tickets bei ADM Concept.
+
+-   **Fragen Sie das Handbuch**
+
+    Klicken Sie oben rechts auf **Fragen Sie das Handbuch** und geben Sie Ihre Frage ein. Sie erhalten eine Antwort auf Basis dieses Handbuchs.
+
+-   **Melden Sie einen Fehler oder einen Wunsch**
+
+    Klicken Sie oben rechts auf **Eine Meldung senden**. Ihre Meldung geht als Ticket bei ADM Concept ein. → [Eine Meldung senden](aan-de-slag.md#eine-meldung-senden)
 
 -   **Rufen Sie uns an oder schreiben Sie uns**
 
-    Telefonnummer und E-Mail-Adresse von ADM-Concept stehen auf der Seite [Contact](https://www.adm-concept.be/en/contact/) (auf Englisch).
+    Telefonnummer und E-Mail-Adresse von ADM Concept stehen auf der Seite [Contact](https://www.adm-concept.be/en/contact/) (auf Englisch).
 
 </div>

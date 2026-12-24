@@ -12,7 +12,7 @@ Klik onderaan het menu op **Platformbeheer** en dan op de tegel **Standaardmappe
 
 ## Velden en functies
 
-- Links de mappen **voor dossiers**, rechts die **voor schepen**. Een map heeft een naam in de vier talen.
+- Links de mappen **voor dossiers**, rechts die **voor schepen**. Een map heeft een naam per taal; één taal volstaat.
 - **Sleep** een map om de volgorde te wijzigen of om ze in een andere map te zetten.
 - Twee mappen met dezelfde naam op dezelfde plaats kan niet: een nieuw dossier of schip zou er maar één krijgen.
 - Een map **verwijdert** u pas als ze geen submappen meer heeft; bestaande dossiers en schepen houden hun map.

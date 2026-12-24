@@ -10,11 +10,15 @@ Wer welche Akte bearbeitet, und wann: eine Spalte pro Sachverständigen, mit den
 
 Klicken Sie im Menü links auf **Planung**. Sie sehen den heutigen Tag; oben rechts wählen Sie einen Tag, eine Arbeitswoche oder eine Woche, und mit den Pfeilen blättern Sie.
 
+Planen und Abwesenheiten erfassen erfordert das Recht **Planen und Abwesenheiten erfassen**; wer nur **Planung ansehen** hat, kann nichts ändern. Diese Rechte regelt der Administrator unter **Verwaltung**, **Rollen**.
+
+Die Planung aktualisiert sich jede Minute. Verschieben Sie eine Akte, die eine Kollegin oder ein Kollege inzwischen schon verschoben hat, geschieht nichts: Quaymark zeigt die neue Planung und bittet Sie, erneut zu ziehen, wenn Sie das noch möchten.
+
 ![Planung mit Zu planen, Abwesenheit hinzufügen und Demo Surveyor](images/planning-de.png "Die Planung")
 
 ## Zu planen
 
-Links stehen die offenen Akten ohne Sachverständigen oder ohne Zeitpunkt, mit Nummer, Status, Besichtigungsart, Schiff, Hafen und Sachverständigem (wenn bereits gewählt) sowie dem Zeitpunkt, wenn er schon bekannt ist. Doppelklicken Sie auf eine Karte, um die Akte zu öffnen.
+Links stehen die offenen Akten ohne Sachverständigen oder ohne Zeitpunkt, mit Nummer, Status, Besichtigungsart, Schiff, Hafen und Sachverständigem (wenn bereits gewählt) sowie dem Zeitpunkt, wenn er schon bekannt ist. Doppelklicken Sie auf eine Karte, um die Akte zu öffnen. Ab sechs Karten steht darüber ein Suchfeld: nach Nummer, Schiff, Besichtigungsart, Hafen oder Sachverständigem.
 
 ## Eine Akte einplanen
 
@@ -30,11 +34,21 @@ Sie können den Zeitpunkt auch in der Akte selbst eintragen: **Geplant am** und 
 
 Jede Akte steht in der Zeit ihrer Niederlassung, wie in der Akte selbst.
 
+Verfolgt der Auftraggeber seine Akten im Portal, erhält er zehn Minuten nach Ihrer letzten Änderung eine E-Mail zum geplanten Zeitpunkt. So können Sie noch verschieben: Er erhält höchstens eine E-Mail, mit dem Unterschied zum letzten Zeitpunkt, der ihm genannt wurde. Verschieben Sie eine Akte, nehmen Sie sie aus der Planung oder stornieren Sie sie, sagt die E-Mail auch das. → [Benachrichtigungen an den Auftraggeber](aanvragen.md#benachrichtigungen-an-den-auftraggeber)
+
 Die Planung zeigt die Stunden von 06:00 bis 20:00. Enthalten die gezeigten Tage etwas Früheres oder Späteres, etwa ein Schiff, das nachts einläuft, oder einen Bereitschaftsdienst, zeigt sie diese Stunden dazu, in Grau; läuft es über Mitternacht, den ganzen Tag.
+
+## Spalten
+
+Jeder Benutzer des Büros hat eine Spalte. Mit **Spalten wählen** nehmen Sie Personen, die nie vor Ort sind, zum Beispiel die Verwaltung, aus der Planung. Das gilt für das ganze Büro. Steht doch ein Auftrag oder eine Bereitschaft auf ihrem Namen, erscheint die Spalte von selbst wieder.
+
+Eine Akte einer Person, deren Konto deaktiviert ist, steht in der Spalte **Nicht zugewiesen**. Ziehen Sie sie in die Spalte einer Kollegin oder eines Kollegen.
 
 ## Abwesenheiten
 
-**Abwesenheit hinzufügen** erfasst Urlaub, Krankheit, Schulung oder eine andere Abwesenheit, für einen Benutzer, von einem Tag bis einschließlich einem Tag. Sie steht oben in der Spalte dieses Benutzers. Klicken Sie darauf und wählen Sie **Abwesenheit bearbeiten**, um sie zu ändern oder zu löschen; eine gelöschte Abwesenheit steht im Papierkorb. Krankheit ist ein Gesundheitsdatum: Kollegen, die nicht planen, sehen nur **Abwesend**, ohne Bemerkung. Der Benutzer selbst und wer plant, sehen die Art und die Bemerkung.
+**Abwesenheit hinzufügen** erfasst Urlaub, Krankheit, Schulung oder eine andere Abwesenheit, für einen Benutzer, von einem Tag bis einschließlich einem Tag. Sie steht oben in der Spalte dieses Benutzers. Klicken Sie darauf und wählen Sie **Abwesenheit bearbeiten**, um sie zu ändern oder zu löschen; eine gelöschte Abwesenheit steht im Papierkorb (**Verwaltung**, **Papierkorb**), mit dem Namen, der Art und den Tagen. Krankheit ist ein Gesundheitsdatum: Kollegen, die nicht planen, sehen nur **Abwesend**, ohne Bemerkung. Der Benutzer selbst und wer plant, sehen die Art und die Bemerkung.
+
+Fallen auf diese Tage schon Aufträge, nennt eine Meldung oben sie nach dem Speichern. Ein Klick auf einen Auftrag zeigt seinen Tag.
 
 ## Feiertage
 
@@ -45,6 +59,8 @@ Die gesetzlichen Feiertage des Landes Ihrer Niederlassungen erscheinen von selbs
 Fällt eine Akte auf eine Abwesenheit des Sachverständigen, einen Feiertag oder eine andere Akte desselben Sachverständigen, ist das erlaubt: Ein Schiff wartet nicht auf das Ende eines Feiertags, und zwei kurze Aufträge im selben Hafen passen zusammen. Der Block wird dann rot, und die Planung sagt warum.
 
 Verlangt die Besichtigungsart eine Qualifikation, die der Sachverständige an diesem Tag nicht gültig hat, warnt die Planung auf dieselbe Weise. Siehe [Qualifikationen](bevoegdheden.md).
+
+Dieselben Warnungen erhalten Sie in der Akte selbst und beim Annehmen einer Anfrage, sobald Sie einen Sachverständigen und einen Termin wählen.
 
 ## Mein Kalender
 

@@ -4,7 +4,7 @@ description: "Die Daten des Büros: Firmenname, Adresse, USt-IdNr., IBAN und Zah
 
 # Firmendaten
 
-Die Daten Ihres Büros. Sie stehen auf jeder Rechnung und Gutschrift; Name und Adresse auch in den Berichten.
+Die Daten Ihres Büros. Sie stehen auf jeder Rechnung und Rechnungskorrektur; Name und Adresse auch in den Berichten.
 
 ## Bildschirm öffnen
 
@@ -15,7 +15,8 @@ Klicken Sie unten im Menü auf **Verwaltung** und dann auf die Kachel **Firmenda
 ## Was Sie eintragen
 
 - **Firmenname**: der Name auf der Rechnung. Leer bedeutet: der Name, unter dem das Büro in Quaymark geführt wird.
-- **Adresse**, **Land**, **E-Mail** und **Telefon**.
+- **Adresse**, **Land** und **Telefon**.
+- **E-Mail**: Antwortet ein Kunde auf eine E-Mail von Quaymark, geht seine Antwort an diese Adresse. Ohne Adresse erreicht sie Sie nicht; eine Meldung oben auf dem Bildschirm sagt das dann.
 - **USt-IdNr.** Quaymark prüft die Prüfziffer einer belgischen Nummer.
 - **IBAN** und **BIC**: das Konto auf der Rechnung und im Zahlungs-QR-Code.
 - **Zahlungsziel**: die Anzahl Tage zwischen Rechnungsdatum und Fälligkeit.
@@ -24,7 +25,7 @@ Klicken Sie unten im Menü auf **Verwaltung** und dann auf die Kachel **Firmenda
 - Im Feld **Bericht und Auftraggeberportal**: **Auftraggeberportal**, mit **Bericht erst nach der Unterzeichnung über OKSign im Portal** sieht der Auftraggeber einen herausgegebenen Bericht erst, wenn er unterschrieben ist. → [Bericht unterschreiben lassen](dossiers.md#bericht-unterschreiben-lassen)
 - Im selben Feld: **Fotos im Bericht**, mit **Datum und Uhrzeit auf den Fotos im Bericht** erhält jedes Foto im Fotoanhang Datum und Uhrzeit im Bild. Nur auf der Kopie im Bericht: Das Original bleibt unverändert. → [Fotos aus dem Büro](dossiers.md#fotos-aus-dem-buro)
 
-Das **Land** bestimmt den MwSt.-Satz und die Regel für ausländische Kunden (siehe [Rechnungen](facturen.md)).
+Das **Land** bestimmt den USt.-Satz und die Regel für ausländische Kunden (siehe [Rechnungen](facturen.md)).
 
 Ohne Name, Straße und USt-IdNr. kann keine Rechnung ausgestellt werden; ohne IBAN auch nicht. Fehlt etwas, sagt eine Meldung oben auf der Seite, was. **Abbrechen** und der Link **Verwaltung** bringen Sie zurück zu den Kacheln.
 

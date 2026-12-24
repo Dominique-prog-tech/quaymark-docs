@@ -42,7 +42,7 @@ Oben in der Liste kann eine Meldung stehen:
 | Meldung | Was sie bedeutet |
 |---|---|
 | *Offline — zuletzt abgerufener Stand* | Es gibt keine Verbindung. Sie sehen die Liste vom letzten Mal; Ihre Arbeit wartet auf dem Gerät |
-| **… wartend** (oben rechts) | So viele Aktionen oder Fotos warten noch. Tippen Sie darauf für die Liste **Noch zu senden** |
+| **… wartend** (oben rechts) | So viele Aktionen warten noch, abgelehnte Fotos eingeschlossen. Ein Foto, das nur auf den Versand wartet, zählt nicht mit. Tippen Sie darauf für die Liste **Noch zu senden** |
 | *… abgelehnt — zum Prüfen tippen* (rot) | Quaymark hat etwas abgelehnt. Tippen Sie darauf, um zu sehen, was und warum |
 | *Noch nichts abgerufen* | Sie haben sich ohne Verbindung angemeldet. Sobald eine besteht, kommen Ihre Akten |
 

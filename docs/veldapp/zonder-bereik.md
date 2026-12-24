@@ -4,13 +4,13 @@ description: "Zonder bereik werken met de veldapp: wat op het toestel wacht, wan
 
 # Zonder bereik
 
-Aan boord valt het bereik vaak weg: in een ruim, in een machinekamer, op een ankerplaats. De veldapp werkt dan verder. Wat u doet, bewaart ze eerst op het toestel. Zodra er weer bereik is, vertrekt het naar Quaymark.
+Aan boord valt het bereik vaak weg: in een ruim, in een machinekamer, op een ankerplaats. De veldapp werkt dan verder. Wat u doet, bewaart ze eerst op het toestel. Bij de volgende synchronisatie met bereik vertrekt het naar Quaymark. → [Wanneer het vertrekt](#wanneer-het-vertrekt)
 
 ## Wat u ziet zonder bereik
 
 Bij elke synchronisatie haalt de app uw open dossiers volledig op. Zonder bereik ziet u de stand van de laatste keer, met bovenaan Mijn dossiers *Zonder bereik — laatst opgehaalde stand*.
 
-Synchroniseer dus voor u aan boord gaat, terwijl u nog bereik hebt. → [Synchroniseren](mijn-dossiers.md#synchroniseren)
+Synchroniseer dus vóór u aan boord gaat, terwijl u nog bereik hebt. → [Synchroniseren](mijn-dossiers.md#synchroniseren)
 
 ## Wat u kunt doen zonder bereik
 
@@ -34,13 +34,13 @@ Wat al verstuurd is, krijgt een vinkje.
 
 ## Nog te versturen
 
-Wacht er iets, dan staat rechtsboven op Mijn dossiers **… wachtend**, en in het menu **Nog te versturen** met het aantal. Tik erop voor de lijst: per handeling wat het is en wanneer u het deed, met *wacht op verzending*. Staat er **Alles is verstuurd.**, dan heeft Quaymark alles.
+Wacht er iets, dan staat rechtsboven op Mijn dossiers **… wachtend**, en in het menu **Nog te versturen** met het aantal. Tik erop voor de lijst: per handeling wat het is en wanneer u het deed, met *wacht op verzending*. Staat er **Alles is verstuurd.**, dan heeft Quaymark al uw handelingen. Een foto die nog onderweg is, staat niet in deze lijst: ze vertrekt bij de volgende synchronisatie.
 
 ![Het scherm Nog te versturen met één Vaststelling, haar omschrijving, het tijdstip en wacht op verzending.](../images/app-wachtrij.png "Nog te versturen"){ width="320" }
 
 ### Een geweigerde handeling
 
-Soms weigert Quaymark iets: omdat het dossier intussen afgesloten werd, omdat een tekst te lang is, of omdat kantoor intussen dezelfde gegevens wijzigde. Bovenaan Mijn dossiers staat dan in het rood *… geweigerd — tik om na te kijken*. Op **Nog te versturen** staat de handeling in het rood, met **Geweigerd door de server** en de reden.
+Soms weigert Quaymark iets: omdat het dossier intussen afgesloten werd, omdat een tekst te lang is, of omdat kantoor intussen dezelfde gegevens wijzigde. Ook als kantoor het dossier aan een andere surveyor gaf, of de status van het dossier intussen wijzigde, weigert Quaymark wat niet meer past: neem dan contact op met kantoor. Bovenaan Mijn dossiers staat dan in het rood *… geweigerd — tik om na te kijken*. Op **Nog te versturen** staat de handeling in het rood, met **Geweigerd door de server** en de reden.
 
 - **Aanpassen**: bij een vaststelling en bij de omstandigheden en aanwezigen. Het formulier opent met wat u invulde en de reden erboven. Pas aan wat Quaymark weigerde en tik op **Bewaren**: de handeling vertrekt opnieuw, op haar plaats in de rij. De foto's van een vaststelling blijven erbij (*… foto('s) al bewaard*). → [Kantoor wijzigde intussen](aan-boord.md#kantoor-wijzigde-intussen)
 - **Opnieuw proberen**: verstuurt ze meteen nog eens. Zinvol als de oorzaak intussen weg is.
@@ -60,7 +60,7 @@ Een enkele keer is een handeling op het toestel beschadigd. Ze blijft in de lijs
 
 ## Afmelden met iets in de wachtrij
 
-Meldt u zich af terwijl er nog iets wacht, dan zegt de app hoeveel. Het blijft op het toestel en vertrekt zodra u zich opnieuw aanmeldt. Een collega die zich op hetzelfde toestel aanmeldt, verstuurt het niet. → [Afmelden](aan-de-slag.md#afmelden)
+Meldt u zich af terwijl er nog iets wacht, dan zegt de app hoeveel. Het blijft op het toestel en vertrekt zodra u zich opnieuw aanmeldt. Uw handelingen vertrekken niet onder de naam van een collega die zich op hetzelfde toestel aanmeldt. Geeft u het toestel door, wacht dan tot alles verstuurd is, ook de foto's. → [Afmelden](aan-de-slag.md#afmelden)
 
 ## Veelgemaakte fouten
 
@@ -68,7 +68,7 @@ Meldt u zich af terwijl er nog iets wacht, dan zegt de app hoeveel. Het blijft o
     De app toont enkel wat ze ooit ophaalde. Werd het dossier toegewezen terwijl u al aan boord was, dan staat het nog niet op uw toestel. Synchroniseer zodra u bereik hebt.
 
 !!! warning "Werk dat niet aankomt op kantoor"
-    Kijk op **Nog te versturen**. Staat het er nog, dan wacht het op bereik, of werd het geweigerd. Staat er **Alles is verstuurd.**, dan heeft Quaymark het.
+    Kijk op **Nog te versturen**. Staat het er nog, dan wacht het op bereik, of werd het geweigerd. Staat er **Alles is verstuurd.**, dan zijn uw handelingen aangekomen. Ontbreekt er enkel een foto, synchroniseer dan nog eens met goed bereik.
 
 ## Zie ook
 

@@ -8,10 +8,10 @@ Mit einer Auftragsbestätigung halten Sie fest, dass der Auftraggeber den Auftra
 
 ## Die Geschäftsbedingungen einrichten
 
-Klicken Sie unten im Menü auf **Verwaltung** und dann auf die Kachel **Geschäftsbedingungen**. Diese Seite verlangt das Recht, die Allgemeinen Geschäftsbedingungen zu verwalten (standardmäßig nur der Administrator).
+Klicken Sie unten im Menü auf **Verwaltung** und dann auf die Kachel **Geschäftsbedingungen**. Diese Seite verlangt das Recht **Allgemeine Geschäftsbedingungen verwalten** (standardmäßig nur der Administrator; Sie geben es unter **Verwaltung**, **Rollen**).
 
-1. Klicken Sie auf **Neue Version**. Der Text der gültigen Version steht bereits da, in vier Sprachen.
-2. Passen Sie den Text an. Der niederländische Text ist Pflicht; eine leer gelassene Sprache zeigt den niederländischen Text.
+1. Klicken Sie auf **Neue Version**. Der Text der gültigen Version steht bereits da, in jeder Sprache, die sie hat.
+2. Passen Sie den Text an. Eine Sprache genügt: Eine leer gelassene Sprache zeigt den Text der ersten ausgefüllten Sprache.
 3. Klicken Sie auf **Version speichern**.
 
 Hat sich gegenüber der geltenden Fassung nichts geändert, legt Quaymark keine neue an: Eine Version, die nichts ändert, erhält keine Nummer. Die neue Version gilt für jede danach versendete Bestätigung. Eine Version wird nie geändert oder gelöscht: Der Auftraggeber akzeptiert immer eine bestimmte Version. Doppelklicken Sie auf eine Version, um ihren Text und ihren Fingerabdruck (SHA-256) zu sehen.
@@ -27,9 +27,9 @@ Oben auf der Akte steht der Rahmen **Auftragsbestätigung** mit dem Stand der Ak
 3. Wählen Sie den **Ansprechpartner** des Auftraggebers, oder wählen Sie **Andere Adresse** und füllen Sie die **E-Mail** aus.
 4. Klicken Sie auf **Senden**.
 
-Der Auftraggeber erhält eine E-Mail mit einem Link. Der Link ist 14 Tage gültig. **Erneut senden** erstellt einen neuen Link und zieht den vorherigen zurück; **Zurückziehen** macht den Link ungültig, ohne einen neuen zu senden.
+Der Auftraggeber erhält eine E-Mail mit einem Link, mit dem Namen und der Antwortadresse Ihres Büros. Sie finden die E-Mail im Journal der Akte unter **E-Mails**. Der Link ist 14 Tage gültig. **Erneut senden** erstellt einen neuen Link und zieht den vorherigen zurück; **Zurückziehen** macht den Link ungültig, ohne einen neuen zu senden.
 
-Die Bestätigung beschreibt den Auftrag: die Aktennummer, die Besichtigungsart, das Schiff, den Hafen, das Datum, die Referenz des Auftraggebers, den Tarif und die Beschreibung. Der Tarif stammt aus dem angenommenen Angebot, sonst aus der Rahmenvereinbarung mit dem Auftraggeber, sonst aus den Tarifen des Büros. Tarife und Rahmenvereinbarung sind in Euro, und so steht der Tarif auch in der Bestätigung. Ist die Währung der Akte nicht der Euro, kommt der Betrag in dieser Währung als Richtwert hinzu, mit dem EZB-Kurs des Tages: Die Rechnung rechnet später zum Kurs ihres eigenen Tages um. Ein Angebot steht bereits in der Währung der Akte. → [Tarife](tarieven.md)
+Die Bestätigung beschreibt den Auftrag: die Aktennummer, die Besichtigungsart, das Schiff, den Namen des Hafens, das Datum, die Referenz des Auftraggebers, den Tarif und die Beschreibung. Der Tarif stammt aus dem angenommenen Angebot, sonst aus der Rahmenvereinbarung mit dem Auftraggeber, sonst aus den Tarifen des Büros. Tarife und Rahmenvereinbarung sind in Euro, und so steht der Tarif auch in der Bestätigung. Ist die Währung der Akte nicht der Euro, kommt der Betrag in dieser Währung als Richtwert hinzu, mit dem EZB-Kurs des Tages: Die Rechnung rechnet später zum Kurs ihres eigenen Tages um. Ein Angebot steht bereits in der Währung der Akte. → [Tarife](tarieven.md)
 
 ## Was der Auftraggeber sieht
 
@@ -60,9 +60,9 @@ Jede Annahme oder Ablehnung erscheint auch als Notiz im Journal der Akte.
 
 Quaymark speichert, was der Auftraggeber zu sehen bekam (den Auftrag und die Version der Bedingungen, mit einem Fingerabdruck), und bei einer Antwort über den Link den Namen, die Uhrzeit, die IP-Adresse, den Browser und den Fingerabdruck der angezeigten Seite. Im Auftraggeberportal ist es das Konto des Auftraggebers. All dies wird nur hinzugefügt, nie geändert. Wird eine Akte nach ihrer Aufbewahrungsfrist gelöscht, geht ihre Bestätigung mit. → [Aufbewahrungsfristen](bewaartermijnen.md)
 
-## Einen Bericht ohne Bestätigung ausgeben
+## Einen Bericht ohne Bestätigung herausgeben
 
-Hat die Akte keine angenommene Bestätigung, zeigt der Reiter **Bericht** eine Warnung. Bei der Ausgabe verlangt Quaymark eine **Begründung**: Warum geben Sie den Bericht trotzdem aus? Sie wird mit Ihrem Namen und der Uhrzeit gespeichert und steht danach im Rahmen **Auftragsbestätigung**. Klicken Sie auf **Mit der Ausgabe fortfahren**, um weiterzumachen. → [Akten](dossiers.md)
+Hat die Akte keine angenommene Bestätigung, zeigt die Registerkarte **Bericht** eine Warnung. Bei der Herausgabe verlangt Quaymark eine **Begründung**: Warum geben Sie den Bericht trotzdem heraus? Sie wird mit Ihrem Namen und der Uhrzeit gespeichert und steht danach im Rahmen **Auftragsbestätigung**. Klicken Sie auf **Mit der Herausgabe fortfahren**, um weiterzumachen. → [Akten](dossiers.md)
 
 ## Siehe auch
 

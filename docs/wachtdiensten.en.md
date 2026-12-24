@@ -8,7 +8,7 @@ Vessels also arrive at night and at weekends. Per office someone is always **on 
 
 ## Opening the screen
 
-Click **On-call duty** in the menu on the left and choose the office. At the top you see who is on call now. Viewing requires the right to view the schedule; changing requires the right to schedule.
+Click **On-call duty** in the menu on the left and choose the office. At the top you see who is on call now. Viewing requires the right to view the schedule; changing requires the right to schedule. The administrator gives these rights under **Administration**, Access group, **Roles** tile.
 
 ## Generating the rota
 

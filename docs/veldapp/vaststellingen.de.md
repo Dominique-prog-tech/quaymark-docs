@@ -34,7 +34,7 @@ In dem Moment, in dem Sie das Foto aufnehmen, hält die App fest:
 
 Bei jedem Foto zeigt der Bildschirm die ersten Zeichen des Fingerabdrucks, mit 📍, wenn es eine Position gibt, und 🖼 bei einem Foto aus der Mediathek. Das Foto bleibt unverändert: Die App verkleinert und bearbeitet nichts. Quaymark rechnet den Fingerabdruck nach, wenn das Foto ankommt. Wurde das Foto inzwischen auf dem Gerät verändert, wird es nicht gesendet.
 
-Ein Foto **Aus der Mediathek** trägt dieses Merkmal: Im Büro ist zu sehen, dass es nicht mit der Kamera der App aufgenommen wurde. Nehmen Sie ein Beweisfoto also am besten mit **Foto** auf.
+Ein Foto **Aus der Mediathek** trägt dieses Merkmal: In der Liste des Beweispakets steht, dass es nicht mit der Kamera der App aufgenommen wurde. Nehmen Sie ein Beweisfoto also am besten mit **Foto** auf. Im Bericht steht bei diesem Foto „hinzugefügt am“ mit dem Zeitpunkt, zu dem Sie es gewählt haben, ohne Ort.
 
 Ist das Foto gesendet und hat Quaymark den Fingerabdruck nachgerechnet, löscht die App ihre Kopie vom Gerät. Das Original liegt dann beim Büro.
 
@@ -42,7 +42,7 @@ Ist das Foto gesendet und hat Quaymark den Fingerabdruck nachgerechnet, löscht 
 
 Eine Feststellung wird nur **hinzugefügt**, nie geändert oder gelöscht: So bleibt nachvollziehbar, was an Bord notiert wurde. Eine Feststellung, die bei Quaymark angekommen ist, können Sie in der App deshalb nicht mehr ändern. Einen Fehler berichtigen Sie im Büro mit **Berichtigen** und einem Grund; die alte Fassung bleibt durchgestrichen sichtbar. → [Feststellungen](../dossiers.md#feststellungen)
 
-Sehen Sie den Fehler noch vor dem Senden, können Sie die Feststellung unter **Noch zu senden** verwerfen. Ihre Fotos gehen mit. → [Offline](zonder-bereik.md)
+Auch solange die Feststellung noch auf den Versand wartet, können Sie sie nicht ändern oder verwerfen. Fügen Sie die richtige Feststellung hinzu und lassen Sie die falsche vom Büro berichtigen.
 
 Hat Quaymark die Feststellung abgelehnt, zum Beispiel weil ein Text zu lang war, bearbeiten Sie sie unter **Noch zu senden** mit **Bearbeiten**. → [Eine abgelehnte Aktion](zonder-bereik.md#eine-abgelehnte-aktion)
 
@@ -52,7 +52,7 @@ Hat Quaymark die Feststellung abgelehnt, zum Beispiel weil ein Text zu lang war,
     Findet die App keine Kamera, sagt sie es und öffnet die Mediathek. Verwenden Sie dann ein Foto, das Sie mit dem Gerät aufgenommen haben.
 
 !!! warning "Ein Foto ohne Position"
-    Erlauben Sie der App, Ihren Standort zu verwenden (in den Einstellungen des Geräts). Tief im Laderaum gibt es manchmal keinen GPS-Empfang: Das Foto wird dann ohne Position gesendet, mit dem Grund.
+    Erlauben Sie der App, Ihren Standort zu verwenden (in den Einstellungen des Geräts). Tief im Laderaum gibt es manchmal keinen GPS-Empfang: Das Foto wird dann ohne Position gesendet. Der Grund bleibt auf dem Gerät.
 
 ## Siehe auch
 

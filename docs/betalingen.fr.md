@@ -8,13 +8,15 @@ Cet écran montre quelles factures sont payées et ce qui reste dû. Les opérat
 
 ## Ouvrir l'écran
 
-Dans le menu, cliquez sur **Paiements**. Consulter demande le droit de consulter les factures ; lettrer, enregistrer et rappeler, le droit de modifier les factures.
+Dans le menu, cliquez sur **Paiements**. Consulter demande le droit **Voir les factures** ; interroger la banque, lettrer, enregistrer et rappeler, le droit **Établir et émettre factures et notes de crédit**. L'administrateur règle ces droits sous **Administration**, **Rôles**.
+
+![Paiements avec ce qui reste ouvert et le Rappel par facture](images/betalingen-fr.png "Les paiements")
 
 ## Lier la banque
 
-L'administrateur lie le compte bancaire du bureau dans le portail ADM One (Banque). Quaymark n'a rien à faire pour cela. En haut de l'écran figure le compte lié. Si la banque demande de relier à nouveau (après environ 180 jours), c'est indiqué aussi ; d'ici là, rien de nouveau n'arrive.
+L'administrateur lie le compte bancaire du bureau dans le portail ADM One (Banque). Quaymark n'a rien à faire pour cela. En haut de l'écran figure le compte lié, pour ceux qui peuvent interroger la banque. Si la banque demande de relier à nouveau (après environ 180 jours), c'est indiqué aussi ; d'ici là, rien de nouveau n'arrive.
 
-Quaymark récupère les opérations à l'ouverture de l'écran, au plus toutes les cinq minutes. **Récupérer maintenant** le fait immédiatement.
+Quaymark récupère les opérations à l'ouverture de l'écran, au plus toutes les cinq minutes. **Récupérer maintenant** le fait immédiatement. Si ADM One n'était pas joignable, l'écran l'indique et Quaymark réessaie dès que vous rouvrez l'écran.
 
 ## Lettrage automatique
 
@@ -22,7 +24,7 @@ Si la communication structurée d'une facture figure dans l'opération et que le
 
 ## À traiter
 
-Les recettes que Quaymark n'a pas lettrées lui-même, avec une **Proposition** quand c'est possible :
+Les recettes qui ne sont pas encore entièrement lettrées. Si vous n'en lettrez qu'une partie, la recette reste ici avec le reste comme **Montant**. Quand c'est possible, Quaymark fait une **Proposition** :
 
 - la communication correspond, mais pas le montant (paiement partiel, ou trop payé) ;
 - le numéro de facture figure dans le texte du virement ;
@@ -39,13 +41,17 @@ Les factures émises avec un solde, l'échéance la plus ancienne en premier, av
 
 ## Rappels
 
-Après le nombre de jours indiqué dans [Données du bureau](bureaugegevens.md) (par défaut 7, 21 et 35 après l'échéance), la facture affiche **Envoyer : Rappel**, puis **Envoyer : Deuxième rappel** et **Envoyer : Mise en demeure**. Entre deux étapes, il y a au moins la différence entre leurs délais (14 jours par défaut), même si vous commencez tard à rappeler. Un rappel ne part jamais tout seul : uniquement d'un clic, après une confirmation. Si votre bureau ne peut pas encore envoyer d'e-mails à l'extérieur, Quaymark indique que le rappel a été retenu.
+Après le nombre de jours indiqué dans [Données du bureau](bureaugegevens.md) (par défaut 7, 21 et 35 après l'échéance), la facture affiche **Envoyer : Rappel**, puis **Envoyer : Deuxième rappel** et **Envoyer : Mise en demeure**. Entre deux étapes, il y a au moins la différence entre leurs délais (14 jours par défaut), même si vous commencez tard à rappeler. Un rappel ne part jamais tout seul : uniquement d'un clic, puis avec **Envoyer** dans la fenêtre. Si votre bureau ne peut pas encore envoyer d'e-mails à l'extérieur, Quaymark indique que le rappel a été retenu.
 
-L'e-mail part via ADM One vers l'adresse sur la facture (sinon celle de la relation), dans la langue de la facture, avec la facture en PDF, le montant dû, le compte et la communication structurée. Il figure aussi dans le journal de la relation. Chaque étape est possible une fois par facture.
+La fenêtre montre l'adresse sous **À** ; vous pouvez la modifier. Quaymark prend l'adresse à laquelle la facture ou son rappel a été envoyé en dernier, sinon **E-mail pour les factures** sur la [fiche relation](relaties.md), sinon l'adresse ordinaire. Si le dernier e-mail à une adresse a été rejeté, Quaymark propose une autre adresse connue.
+
+L'e-mail part via ADM One, dans la langue de la facture, avec la facture en PDF, le montant dû, le compte et la communication structurée. Chaque étape est possible une fois par facture.
+
+La colonne **Rappel** montre la dernière étape, avec la date, l'adresse et le statut chez le destinataire, par exemple **Remis** ou **Rejeté**. L'e-mail figure aussi sur la relation, sous **Journal**, onglet **E-mails**.
 
 ## Traité
 
-Les paiements lettrés, avec le client, la devise, la remarque et qui les a lettrés. Un double-clic ouvre la facture. Au-delà de 200, la liste affiche les 200 derniers et le titre le dit. **Annuler** défait un mauvais lettrage : le paiement ne compte plus et l'opération revient sous À traiter. Le paiement reste conservé, avec qui l'a annulé.
+Les paiements lettrés, avec le client, la devise, la remarque et le nom de la personne qui les a lettrés. Un double-clic ouvre la facture. Au-delà de 200, la liste affiche les 200 derniers et le titre le dit. **Défaire le lettrage** corrige un mauvais lettrage : le paiement ne compte plus et l'opération revient sous À traiter. Le paiement reste conservé, avec le nom de la personne qui l'a défait.
 
 ## Voir aussi
 

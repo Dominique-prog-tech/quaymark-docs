@@ -34,7 +34,7 @@ Au moment où vous prenez la photo, l'application enregistre :
 
 À côté de chaque photo, l'écran affiche les premiers caractères de l'empreinte, avec 📍 s'il y a une position, et 🖼 pour une photo de la photothèque. La photo reste inchangée : l'application ne réduit rien et ne modifie rien. Quaymark recalcule l'empreinte à l'arrivée de la photo. Si la photo a été modifiée sur l'appareil entre-temps, elle ne part pas.
 
-Une photo **De la photothèque** porte cette marque : le bureau voit qu'elle n'a pas été prise avec l'appareil photo de l'application. Pour la preuve, prenez donc de préférence la photo avec **Photo**.
+Une photo **De la photothèque** porte cette marque : la liste du dossier de preuves indique qu'elle n'a pas été prise avec l'appareil photo de l'application. Pour la preuve, prenez donc de préférence la photo avec **Photo**. Dans le rapport, cette photo porte « ajoutée le », avec le moment où vous l'avez choisie, sans lieu.
 
 Une fois la photo envoyée et son empreinte recalculée par Quaymark, l'application efface sa copie de l'appareil. L'original est alors au bureau.
 
@@ -42,7 +42,7 @@ Une fois la photo envoyée et son empreinte recalculée par Quaymark, l'applicat
 
 Une constatation est seulement **ajoutée**, jamais modifiée ni supprimée : on peut ainsi établir ce qui a été noté à bord. Une constatation qui figure chez Quaymark ne peut donc plus être modifiée dans l'application. Une erreur se corrige au bureau avec **Rectifier**, et un motif ; l'ancienne version reste visible, barrée. → [Constatations](../dossiers.md#constatations)
 
-Si vous voyez l'erreur avant l'envoi, vous pouvez supprimer la constatation dans **À envoyer**. Ses photos disparaissent avec elle. → [Hors connexion](zonder-bereik.md)
+Même tant que la constatation attend l'envoi, vous ne pouvez ni la modifier ni la supprimer. Ajoutez la bonne constatation, et faites rectifier la mauvaise par le bureau.
 
 Si Quaymark a refusé la constatation, par exemple parce qu'un texte était trop long, vous la modifiez dans **À envoyer** avec **Modifier**. → [Une action refusée](zonder-bereik.md#une-action-refusee)
 
@@ -52,7 +52,7 @@ Si Quaymark a refusé la constatation, par exemple parce qu'un texte était trop
     Si l'application ne trouve pas d'appareil photo, elle le dit et ouvre la photothèque. Utilisez alors une photo prise avec l'appareil.
 
 !!! warning "Une photo sans position"
-    Autorisez l'application à utiliser votre position (dans les réglages de l'appareil). Au fond d'une cale, la réception GPS manque parfois : la photo part alors sans position, avec le motif.
+    Autorisez l'application à utiliser votre position (dans les réglages de l'appareil). Au fond d'une cale, la réception GPS manque parfois : la photo part alors sans position. Le motif reste sur l'appareil.
 
 ## Voir aussi
 

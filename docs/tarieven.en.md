@@ -8,7 +8,7 @@ The rates Quaymark uses to propose an invoice. Amounts excluding VAT, in euros. 
 
 ## Opening the screen
 
-At the bottom of the menu, click **Administration**, then the **Rates** tile. Only the office administrator sees this screen.
+At the bottom of the menu, click **Administration**, then the **Rates** tile. Only the firm's administrator sees this screen.
 
 ![Rates with Rate list, Per survey type, Per surveyor and Surcharges](images/tarieven-en.png "The rates")
 
@@ -22,7 +22,7 @@ If your rates change on a given day, create a new list:
 2. Click **Create**. The new list starts as a copy of the rates in force on that day.
 3. Adjust the amounts and click **Save**.
 
-A file is calculated with the list of its **date of instruction**, and without a date with the list of the day it was created. A file that came in in December thus keeps the December rates, even if it is only invoiced in January. A quotation is calculated with the list of its date. The client's framework agreement is chosen on the same day.
+A file is calculated with the list of its **date of instruction**, and without a date with the list of the day it was created. A file that came in in December thus keeps the December rates, even if it is only invoiced in January. A quotation is calculated with the list of its date. The principal's framework agreement is chosen on the same day.
 
 A list remains editable. A list that has not yet taken effect can be removed with **Delete**: files are then calculated with the previous list. The first list and a list already in force stay. If you choose a day that has already passed, the window warns you: a file with a date of instruction from that day gets the new rates in its next invoice proposal. An issued invoice never changes.
 
@@ -32,7 +32,7 @@ Each survey type gets a **Fixed fee** (a fixed amount per file) or an **Hourly r
 
 ## Per surveyor
 
-A surveyor can have an own **Hourly rate**. It takes precedence over the hourly rate of the survey type. Empty means: the hourly rate of the type.
+A surveyor can have their own **Hourly rate**. It takes precedence over the hourly rate of the survey type. Empty means: the hourly rate of the type. A surveyor who is no longer active is only still listed if a rate is filled in for them.
 
 ## Surcharges
 
@@ -40,7 +40,7 @@ A surcharge as a percentage for **weekends**, **public holidays** and **nights**
 
 ## Framework agreements
 
-A principal with its own agreements gets its rates on the relation record, Framework agreements tab. They take precedence over this rate card, including over a surveyor's rate. → [Framework agreements](relaties.md#framework-agreements)
+A principal with its own agreements gets its rates on the contact record, Framework agreements tab. They take precedence over this rate card, including over a surveyor's rate. → [Framework agreements](relaties.md#framework-agreements)
 
 ## See also
 

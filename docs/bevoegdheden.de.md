@@ -21,17 +21,17 @@ Klicken Sie im Menü links auf **Qualifikationen**.
 
 ## Hinzufügen und bearbeiten
 
-Nur der Administrator des Büros fügt Qualifikationen hinzu, bearbeitet oder löscht sie. **Qualifikation hinzufügen** fragt nach dem Sachverständigen, der Art, der Nummer, dem Ausstellungsdatum, dem Ablaufdatum und einer Bemerkung. Ein Doppelklick auf eine Zeile öffnet sie; **Bearbeiten** und **Löschen** stehen auch unter **⋯** in der Zeile. Eine gelöschte Qualifikation geht in den Papierkorb; der Verlauf hält fest, wer was geändert hat.
+Nur der Administrator des Büros fügt Qualifikationen hinzu, bearbeitet oder löscht sie. **Qualifikation hinzufügen** fragt nach dem Sachverständigen, der Art, der Nummer, dem Ausstellungsdatum, dem Ablaufdatum und einer Bemerkung. Ein Doppelklick auf eine Zeile öffnet sie; **Bearbeiten** und **Löschen** stehen auch unter **⋯** in der Zeile. Eine gelöschte Qualifikation geht in den Papierkorb (**Verwaltung**, **Papierkorb**), wo der Administrator sie wiederherstellen kann; der Verlauf hält fest, wer was geändert hat.
 
 ## Qualifikationsarten
 
-Unter der Liste verwaltet der Administrator die **Arten** des Büros: einen Code (Kleinbuchstaben, Ziffern und _), den Namen in vier Sprachen, aktiv und die Reihenfolge. Der Code steht fest, sobald die Art gespeichert ist: Qualifikationen und Besichtigungsarten verweisen darauf. Einen Tippfehler beheben Sie mit einer neuen Art; setzen Sie die falsche auf inaktiv.
+Unter der Liste verwaltet der Administrator die **Arten** des Büros: einen Code (Kleinbuchstaben, Ziffern und _), den Namen pro Sprache (eine Sprache genügt), aktiv und die Reihenfolge. Der Code steht fest, sobald die Art gespeichert ist: Qualifikationen und Besichtigungsarten verweisen darauf. Einen Tippfehler beheben Sie mit einer neuen Art; setzen Sie die falsche auf inaktiv.
 
 ## Verlangt pro Besichtigungsart
 
-Auf dem Formular einer Besichtigungsart (siehe [Besichtigungsarten](soorten-survey.md)) wählen Sie die **erforderlichen Qualifikationen**. Hat der Sachverständige einer Akte am geplanten Tag (sonst heute) keine gültige, dann:
+Auf dem Datenblatt einer Besichtigungsart (siehe [Besichtigungsarten](soorten-survey.md)) wählen Sie die **erforderlichen Qualifikationen**. Hat der Sachverständige einer Akte am geplanten Tag (sonst heute) keine gültige, dann:
 
-- zeigt das Formular der Akte eine Warnung unter dem Sachverständigen;
+- zeigt die Akte eine Warnung unter dem Sachverständigen;
 - wird der Block in der [Planung](planning.md) rot, mit dem Grund.
 
 Quaymark verweigert nichts: Es warnt, wie bei einer Abwesenheit.

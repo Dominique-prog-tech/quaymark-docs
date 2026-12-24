@@ -8,7 +8,7 @@ Schepen komen ook 's nachts en in het weekend. Per vestiging staat er altijd iem
 
 ## Het scherm openen
 
-Klik in het menu links op **Wachtdiensten** en kies de vestiging. Bovenaan staat wie nu van wacht staat. Bekijken kan met het recht om de planning te bekijken; wijzigen met het recht om te plannen.
+Klik in het menu links op **Wachtdiensten** en kies de vestiging. Bovenaan staat wie nu van wacht staat. Bekijken kan met het recht om de planning te bekijken; wijzigen met het recht om te plannen. Die rechten geeft de beheerder op **Platformbeheer**, groep Toegang, tegel **Rollen**.
 
 ## De rol genereren
 

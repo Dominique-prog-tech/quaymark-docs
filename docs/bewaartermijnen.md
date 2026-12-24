@@ -14,13 +14,13 @@ Klik onderaan het menu op **Platformbeheer** en dan op de tegel **Bewaartermijne
 
 ## Termijn per land
 
-De termijn loopt vanaf de dag waarop het dossier **afgesloten** werd. Het land van de vestiging van het dossier bepaalt hoe lang. De standaard is 7 jaar voor België en Nederland en 10 jaar voor Frankrijk en Duitsland; een ander land krijgt 10 jaar. Vul een **eigen termijn** in en kies **Bewaren** om ze aan te passen; leeg maken zet de standaard terug.
+De termijn loopt vanaf de dag waarop het dossier **afgesloten** werd. Het land van de vestiging van het dossier bepaalt hoe lang. De standaard is 7 jaar voor België en Nederland en 10 jaar voor Frankrijk en Duitsland; een ander land krijgt 10 jaar. Vul een **Eigen termijn (jaar)** in en kies **Bewaren** om ze aan te passen; leeg maken zet de standaard terug.
 
 Een soort survey kan een eigen termijn hebben, die dan voorgaat (zie [Soorten survey](soorten-survey.md)). Wordt een dossier heropend, dan vervalt zijn afsluitdatum; bij het opnieuw afsluiten begint de termijn opnieuw.
 
 ## Termijn verstreken
 
-De lijst toont de afgesloten dossiers waarvan de termijn voorbij is, de oudste eerst. Een dossier onder **juridische blokkering** staat er nooit tussen (zie [Dossiers](dossiers.md)).
+De lijst toont de afgesloten dossiers waarvan de termijn voorbij is, de oudste eerst. Een dossier onder **juridische blokkering** staat er nooit tussen, en ook niet een dossier waarvan het **gekoppelde dossier** geblokkeerd is, bijvoorbeeld de on-hire bij een off-hire (zie [Dossiers](dossiers.md)).
 
 Niets verdwijnt vanzelf. Vink de dossiers aan die weg mogen en kies **Definitief verwijderen**. Quaymark vraagt een bevestiging en kijkt op dat moment opnieuw na of de termijn echt voorbij is.
 
@@ -35,7 +35,7 @@ Wat blijft:
 
 Een aanvraag die u geweigerd hebt (uit het opdrachtgeversportaal of van de website) en die geen dossier werd, komt in deze lijst 12 maanden na de weigering. Een aanvraag waarover u nog niet beslist hebt, of die u aanvaard hebt, staat er nooit tussen.
 
-Ook hier verdwijnt niets vanzelf: vink de aanvragen aan en kies **Definitief verwijderen**. Quaymark vraagt een bevestiging en kijkt opnieuw na of de termijn voorbij is. De aanvraag verdwijnt met de gegevens van de indiener, haar bijlagen, de mails aan de indiener, de aanvaarding van uw voorwaarden en haar historiek. Dit kan niet ongedaan gemaakt worden.
+Ook hier verdwijnt niets vanzelf: vink de aanvragen aan en kies **Definitief verwijderen**. Quaymark vraagt een bevestiging en kijkt opnieuw na of de termijn voorbij is. De aanvraag verdwijnt met de gegevens van de indiener, haar bijlagen, de mails aan de indiener, de aanvaarding van uw voorwaarden en haar historiek. Ook in het actielogboek blijft het e-mailadres van de indiener niet staan. Dit kan niet ongedaan gemaakt worden.
 
 ## Verwijderregister
 

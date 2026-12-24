@@ -8,7 +8,7 @@ description: "Manuel de Quaymark : dossiers, constatations sur place à valeur p
 onderwerpen:
   "Premiers pas":
     icoon: rocket-launch-outline
-    zin: "L'écran d'accueil, la connexion, la double authentification et votre mot de passe."
+    zin: "L'écran d'accueil, la connexion, la vérification en deux étapes et votre mot de passe."
   "Comment faire… ?":
     icoon: help-circle-outline
     zin: "Des réponses courtes en quelques étapes, avec un lien vers l'explication de l'écran."
@@ -88,12 +88,20 @@ Vous préférez regarder ? Tous les films sont réunis sous [Vidéos](videos.md)
 
     Dans Quaymark, cliquez en haut à droite sur le bouton d'aide. Vous obtenez l'explication de l'écran où vous vous trouvez.
 
--   **Posez votre question**
+-   **Consultez vos tickets**
 
-    Ouvrez en bas du menu le [Portail client](aan-de-slag.md#portail-client). Vos tickets chez ADM-Concept s'y trouvent.
+    Ouvrez en bas du menu le [Portail client](aan-de-slag.md#portail-client). Vos tickets chez ADM Concept s'y trouvent.
+
+-   **Demandez au manuel**
+
+    Cliquez en haut à droite sur **Demander au manuel** et tapez votre question. Vous recevez une réponse basée sur ce manuel.
+
+-   **Signalez une erreur ou un souhait**
+
+    Cliquez en haut à droite sur **Signaler quelque chose**. Votre signalement arrive comme ticket chez ADM Concept. → [Signaler quelque chose](aan-de-slag.md#signaler-quelque-chose)
 
 -   **Appelez-nous ou écrivez-nous**
 
-    Le numéro de téléphone et l'adresse e-mail d'ADM-Concept figurent sur la page [Contact](https://www.adm-concept.be/fr/contact/).
+    Le numéro de téléphone et l'adresse e-mail d'ADM Concept figurent sur la page [Contact](https://www.adm-concept.be/fr/contact/).
 
 </div>

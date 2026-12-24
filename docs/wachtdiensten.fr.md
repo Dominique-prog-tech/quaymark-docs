@@ -8,7 +8,7 @@ Les navires arrivent aussi la nuit et le week-end. Par site, quelqu'un est toujo
 
 ## Ouvrir l'écran
 
-Cliquez sur **Gardes** dans le menu de gauche et choisissez le site. En haut figure qui est de garde en ce moment. La consultation demande le droit de consulter le planning ; la modification, le droit de planifier.
+Cliquez sur **Gardes** dans le menu de gauche et choisissez le site. En haut figure qui est de garde en ce moment. La consultation demande le droit de consulter le planning ; la modification, le droit de planifier. L'administrateur donne ces droits sous **Administration**, groupe Accès, tuile **Rôles**.
 
 ## Générer le planning de garde
 

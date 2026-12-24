@@ -37,16 +37,16 @@ Schreef uw bureau een werkinstructie bij de soort survey, dan staat ze als eerst
 Elke regel op een kaart draagt een teken:
 
 - een **vinkje**: het staat bij Quaymark;
-- een **wolk met een pijl** en *nog niet verstuurd*: het staat op uw toestel en vertrekt zodra er bereik is.
+- een **wolk met een pijl** en *nog niet verstuurd*: het staat op uw toestel en vertrekt bij de volgende synchronisatie.
 
-Wat u bewaart, staat meteen op de kaart, ook zonder bereik. Na het bewaren zegt de app *Bewaard op het toestel — wordt verstuurd zodra er bereik is.* → [Zonder bereik](zonder-bereik.md)
+Wat u bewaart, staat meteen op de kaart, ook zonder bereik. Na het bewaren zegt de app *Bewaard op het toestel — wordt verstuurd zodra er bereik is.* Dat gebeurt bij de volgende synchronisatie. → [Zonder bereik](zonder-bereik.md)
 
 ## Het werk starten en afronden
 
 De knop in de kop volgt de stap van het dossier:
 
 1. Bij een **nieuw** of **gepland** dossier staat **Werk ter plaatse starten**. Tik erop wanneer u aan boord begint: het dossier gaat naar **In uitvoering**.
-2. Dan staat er **Klaar ter plaatse → rapportage**. Tik erop wanneer het werk aan boord af is: het dossier gaat naar **Rapportage**, en kantoor ziet dat het rapport aan de beurt is.
+2. Dan staat er **Klaar ter plaatse → rapportage**. Tik erop wanneer het werk aan boord af is: het dossier gaat naar **Rapportage**, en kantoor ziet dat het rapport aan de beurt is. Is een verplicht veld van de soort survey nog leeg, dan gaat de stap toch door: kantoor ziet op het dossier welk veld nog in te vullen is.
 
 De stap staat als label in de kop. Ook een stap gaat via het toestel: zonder bereik vertrekt hij later, in de volgorde waarin u tikte.
 

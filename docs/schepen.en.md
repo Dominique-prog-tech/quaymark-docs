@@ -1,10 +1,10 @@
 ---
-description: "The vessels the office surveys, seagoing and inland."
+description: "The vessels the firm surveys, seagoing and inland."
 ---
 
 # Vessels
 
-The vessels the office surveys, seagoing and inland.
+The vessels the firm surveys, seagoing and inland.
 
 ## Opening the screen
 
@@ -13,7 +13,7 @@ In the menu on the left, click **Vessels**.
 ## The list
 
 - **Number** is the IMO number of a seagoing vessel or the ENI number of an inland vessel.
-- The **search box** searches name, number, kind, ship type, flag and year built.
+- The **search box** searches name, number, kind, vessel type, flag and year built.
 - Double-click a row to open the **record**; the arrow at the start of the row opens it in a new tab. **New vessel** creates one.
 - The **Journal** bar to the right of the list opens the journal of the row you are on: **Notes**, **Tasks**, **Attachments** and **History**, as on the record. Click another row once and the journal follows: no need to open the vessel to see what has been noted on it. The arrow at the top closes it again.
 
@@ -26,11 +26,11 @@ The details of one vessel.
 ![The vessel KAAIMEEUW with its Particulars](images/schip-en.png "A vessel")
 
 - **Vessel**: kind (seagoing or inland), name, IMO number, ENI number and flag. A seagoing vessel has an **IMO number** (7 digits, the last one is a check digit), an inland vessel an **ENI number** (8 digits). Each number occurs only once, the recycle bin included.
-- **Particulars**: ship type, classification society, year built, gross tonnage, deadweight, number of holds and number of tanks. The number of holds or tanks determines how many empty rows a table per hold or tank gets in a file, unless the vessel keeps its holds and tanks (see below).
+- **Particulars**: vessel type, classification society, year built, gross tonnage, deadweight, number of holds and number of tanks. The number of holds or tanks determines how many empty rows a table per hold or tank gets in a file, unless the vessel keeps its holds and tanks (see below).
 - Set a vessel you no longer use to **inactive**: it disappears from the choice list of new files and of a request (unless the number in the request matches). The **Active** column in the list shows it.
 - If you open a vessel that is in the recycle bin (for example from an old file), the record says so at the top and it can only be viewed.
 
-A saved vessel has the **Documents** tab (plans, certificates, tables, in folders) and the journal. These documents also appear on every file of the vessel, under **From the vessel**. **Delete** moves the vessel to the recycle bin. A new vessel gets your [standard folders](standaardmappen.md) at once, also when it is created from a file, a request or a quote.
+A saved vessel has the **Documents** tab (plans, certificates, tables, in folders) and the journal. These documents also appear on every file of the vessel, under **From the vessel**. **Delete** moves the vessel to the recycle bin. The administrator puts it back under **Administration**, **Recycle bin**, with **Restore**. A new vessel gets your [standard folders](standaardmappen.md) at once, also when it is created from a file, a request or a quotation.
 
 The **Survey history** tab shows all files of the vessel, newest first: date, survey type, principal, port and status. An on-hire and its off-hire refer to each other under **Linked file** (see the Conditions and attendance block of a [file](dossiers.md#file)). A click on a row opens the file.
 
@@ -42,7 +42,7 @@ The **Holds and tanks** tab keeps the holds and tanks per vessel, so that a next
 
 - a **Name** (Hold 1, Tank 3P) and a **Type**: hold, cargo tank, ballast tank, fuel tank or other;
 - the **Capacity** with its unit (m³, L, bbl, t, kg, LT or ST);
-- the **Sounding table**: an attachment of the vessel (Documents tab), for example the sounding table of a tank. A click on the name opens it: a PDF in a window, any other file as a download. If the document is in the recycle bin, the list shows **Document no longer available**: restore it or choose another sounding table;
+- the **Sounding table**: an attachment of the vessel (Documents tab), for example the sounding table of a tank. A click on the name opens it: a PDF in a window, any other file as a download. If the document is in the recycle bin, the list shows **Document no longer available**: restore it or choose another sounding table. If the sounding table is not among the documents yet, upload it directly in the window;
 - a **Note**.
 
 **Prefill from the counts** creates Hold 1 up to the number of holds, and Tank 1 up to the number of tanks, as filled in on the General tab. A name that already exists is skipped. Under **⋯** on a row you find **Edit**, **Move up** and **Move down** (one place up or down in the list) and **Delete**; a double-click on a row opens it too.

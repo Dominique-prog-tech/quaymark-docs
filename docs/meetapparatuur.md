@@ -27,7 +27,7 @@ Klik onderaan het menu op **Platformbeheer** en dan op de tegel **Meetapparatuur
 3. Vul eventueel de **Vestiging**, het **Merk**, het **Model**, het **Serienummer** en een **Opmerking** in.
 4. Klik op **Bewaren**. De fiche gaat open op het tabblad **Kalibraties**.
 
-Een dubbelklik op een rij opent de fiche van het toestel. Wat u op het tabblad **Algemeen** wijzigt, staat in de **Historiek**. **Verwijderen** zet het toestel met zijn kalibraties in de prullenbak.
+Een dubbelklik op een rij opent de fiche van het toestel. Wat u op het tabblad **Algemeen** wijzigt, staat in de **Historiek**. **Verwijderen** zet het toestel met zijn kalibraties in de prullenbak (**Platformbeheer**, **Prullenbak**), waar de beheerder het kan herstellen.
 
 ## Kalibraties
 
@@ -57,12 +57,12 @@ Bij de draft survey (onder elke meting) en op het tabblad **Bunker** (voor de pe
 1. Kies het toestel in de lijst. De soorten die bij de meting passen, staan bovenaan (de hydrometer bij de draft survey, de thermometer en het peillint bij de bunker), elk met zijn stand op de dag van de meting.
 2. Klik op **Toestel kiezen**.
 
-Quaymark bewaart het toestel zoals het toen was, met de kalibratie die gold op de dag van de meting: bij de bunker de dag van de peilingen, bij de draft survey de geplande dag van het dossier (anders de dag van het kiezen). Een latere kalibratie of rechtzetting verandert dat niet. Wilt u het vernieuwen, klik dan op **Weghalen** en kies het toestel opnieuw. Zolang het dossier open is, kunt u een toestel weghalen; daarna ligt het vast.
+Quaymark bewaart het toestel zoals het toen was, met de kalibratie die gold op de dag van de meting: bij de bunker de dag van de peilingen, bij de draft survey de **Datum van de meting**, anders de geplande dag van het dossier, en anders de dag van het kiezen. Een latere kalibratie of rechtzetting verandert dat niet. Wilt u het vernieuwen, klik dan op **Weghalen** en kies het toestel opnieuw. Zolang het dossier open is, kunt u een toestel weghalen; daarna ligt het vast.
 
 Was de kalibratie vervallen, of had het toestel er op die dag geen, dan verschijnt een waarschuwing. Quaymark weigert niets: aan boord moet u altijd kunnen meten, en het rapport zegt eerlijk hoe het zat.
 
 - **In het rapport** staat onder de draft survey of de bunker survey een regel per toestel: de soort, de naam, het merk, het model en het serienummer, en de kalibratie met haar geldigheid en certificaatnummer, of dat ze vervallen was. De regel komt mee met de markeringen `{{draftsurvey}}` en `{{bunker}}`: toont uw sjabloon die nog niet, zet ze erin (zie [Sjablonen](sjablonen.md)).
-- **In het bewijspakket** staat de map `meetapparatuur/` met het certificaat (pdf) van elke gebruikte kalibratie, en een overzicht in `meetapparatuur.json` en `meetapparatuur.csv`.
+- **In het bewijspakket** staat de map `meetapparatuur/` met het certificaat (pdf) van elke gebruikte kalibratie, en een overzicht in `meetapparatuur.json` en `meetapparatuur.csv`. De map en de bestanden hebben hun naam in de taal van het dossier: `instruments/` in het Frans en het Engels, `messgeraete/` in het Duits.
 
 ## Het belletje
 
@@ -70,7 +70,7 @@ Wie meetapparatuur beheert, krijgt op het belletje rechtsboven een melding voor 
 
 ## Soorten toestel
 
-Naast de lijst beheert u de **soorten** van het bureau: een code (kleine letters, cijfers en _), de naam in vier talen, actief en de volgorde. De code ligt vast zodra de soort bewaard is, want toestellen verwijzen ernaar. Een tikfout herstelt u met een nieuwe soort, en de foute zet u op niet actief. Een nieuw bureau start met vijf soorten: ultrasone diktemeter, hydrometer/densimeter, thermometer, peillint/ullage-tape en ander toestel.
+Naast de lijst beheert u de **soorten** van het bureau: een code (kleine letters, cijfers en _), de naam per taal (één taal volstaat), actief en de volgorde. De code ligt vast zodra de soort bewaard is, want toestellen verwijzen ernaar. Een tikfout herstelt u met een nieuwe soort, en de foute zet u op niet actief. Een nieuw bureau start met vijf soorten: ultrasone diktemeter, hydrometer/densimeter, thermometer, peillint/ullage-tape en ander toestel. Zonder actieve soort staat **Toestel toevoegen** er niet.
 
 ## Zie ook
 

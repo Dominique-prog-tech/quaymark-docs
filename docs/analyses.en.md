@@ -6,16 +6,16 @@ description: "Damage across all files: by terminal, vessel, cargo, survey type, 
 
 This screen shows where damage piles up: at which terminal, on which vessel or with which cargo a finding is recorded most often, and how severe it is.
 
-![Analyses by terminal: the key figures Files and Findings, the chart by severity and the trend Per month](images/analyses-en.png "Analyses")
+![Analyses by terminal: the key figures Survey files and Findings, the chart by severity and the trend Per month](images/analyses-en.png "Analyses")
 
 ## Opening the screen
 
-Click **Analyses** in the menu. This needs the right to view analyses; the User and Administrator roles have it by default.
+Click **Analyses** in the menu. This requires the right **View analyses**; the User and Administrator roles have it by default. The administrator sets this under **Administration**, **Roles**.
 
 ## Choosing what you see
 
 - **Group by**: terminal, vessel, cargo, survey type, port, principal, category or location. Terminal and cargo are free text on the file: capitals and spaces make no difference, and the analysis shows the spelling used most often.
-- **From** and **To**: the period follows the date of the file. That is the scheduled date, otherwise the date of the assignment, otherwise the day the file was created. By default the last twelve months.
+- **From** and **To**: the period follows the date of the file. That is the scheduled date, otherwise the date of instruction, otherwise the day the file was created. By default the last twelve months.
 - **Office** and **Survey type** limit the files. Empty means all.
 
 ## What counts
@@ -27,7 +27,7 @@ Click **Analyses** in the menu. This needs the right to view analyses; the User 
 
 ## Key figures and charts
 
-At the top are **Files**, **Findings**, the number of severe findings (and in how many files) and the average number of findings per file.
+At the top are **Survey files**, **Findings**, the number of severe findings (and in how many files) and the average number of findings per file.
 
 The **Findings by …** chart shows the number of findings per group, stacked by severity: from grey (none) to red (severe). The fifteen largest groups are shown separately, the rest together as **Other**. The **Per month** chart shows the number of files, findings and severe findings per month of the period, also for a month without files.
 
@@ -49,9 +49,9 @@ The assistant answers four kinds of questions:
 Good to know:
 
 - The language model only chooses the question and the filters; Quaymark does the counting. **Your data does not go to the language model**, only your question.
-- You only get questions about what you may see: invoicing only with the right to view invoices.
+- You only get questions about what you may see: invoicing only with the right **View invoices**.
 - If a name finds nothing, the table says so. If a name matches more than one principal, vessel or surveyor, the table shows the candidates: then ask more precisely.
-- The assistant works with the **company's own AI key**. Ask ADM-Concept how to set it up.
+- The assistant works with the **firm's own AI key**. Ask ADM Concept how to set it up.
 
 ## Deadlines
 
@@ -68,5 +68,5 @@ The export button downloads a table as a file. → [Report deadline](dossiers.md
 The principal sees the same analyses of their own files in the principal portal, under **Analyses**, without grouping by principal.
 
 - A file only counts once its report is available to the principal. If **Company details** says the report only reaches the portal after signing, only a signed version counts. → [Company details](bureaugegevens.md)
-- The principal sees the findings as they stood in that report. What the office adds or corrects afterwards only counts with the next version of the report.
+- The principal sees the findings as they stood in that report. What the firm adds or corrects afterwards only counts with the next version of the report.
 - Below the analysis, the principal sees per survey type how many of their reports came **on time** under the framework agreement, over the same files.

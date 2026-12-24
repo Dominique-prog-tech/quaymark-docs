@@ -32,7 +32,7 @@ Elke soort survey krijgt een **Forfait** (een vast bedrag per dossier) óf een *
 
 ## Per surveyor
 
-Een surveyor kan een eigen **Uurtarief** hebben. Dat gaat voor op het uurtarief van de soort survey. Leeg betekent: het uurtarief van de soort.
+Een surveyor kan een eigen **Uurtarief** hebben. Dat gaat voor op het uurtarief van de soort survey. Leeg betekent: het uurtarief van de soort. Een surveyor die niet meer actief is, staat er enkel nog als er een tarief voor hem ingevuld is.
 
 ## Toeslagen
 

@@ -26,7 +26,7 @@ Installieren Sie die App **Quaymark** aus dem App Store oder von Google Play. Es
 2. Geben Sie unter **Benutzername oder E-Mail** und **Passwort** Ihre Zugangsdaten ein. Das Auge neben dem Passwort zeigt, was Sie getippt haben.
 3. Tippen Sie auf **Anmelden**.
 
-Nutzen Sie die **Zwei-Schritt-Verifizierung**, fragt die App danach einen **Code**: aus Ihrer Authenticator-App oder aus einer E-Mail, die Sie gerade erhalten haben. Haben Sie Ihren Authenticator nicht zur Hand, tippen Sie auf **Ich verwende einen Wiederherstellungscode**. Tippen Sie auf **Bestätigen**. **Zurück zur Anmeldung** beginnt von vorn. → [Zwei-Faktor-Authentifizierung](../aan-de-slag.md#zwei-faktor-authentifizierung)
+Nutzen Sie die **Zwei-Schritt-Verifizierung**, fragt die App danach den **Code** aus Ihrer Authenticator-App ab. Haben Sie Ihren Authenticator nicht zur Hand, tippen Sie auf **Ich verwende einen Wiederherstellungscode**. Tippen Sie auf **Bestätigen**. **Zurück zur Anmeldung** beginnt von vorn. → [Zwei-Faktor-Authentifizierung](../aan-de-slag.md#zwei-faktor-authentifizierung)
 
 Sie bleiben angemeldet. Die App öffnet sich mit [Meine Akten](mijn-dossiers.md).
 
@@ -59,7 +59,7 @@ Unten im Menü stehen **Abmelden** und die Version der App. Fragt das Büro, wel
 
 Tippen Sie auf **Abmelden**, im Menü oder im Profil. Das Abmelden gilt nur für dieses Gerät.
 
-Steht auf dem Gerät noch etwas, das nicht gesendet wurde, sagt die App, wie viel. Es bleibt gespeichert und wird gesendet, sobald **Sie** sich wieder anmelden. Wählen Sie **Abbrechen**, um angemeldet zu bleiben, oder **Trotzdem abmelden**. Meldet sich ein Kollege auf demselben Gerät an, sieht er Ihre Akten nicht, und Ihre Arbeit wird nicht unter seinem Namen gesendet.
+Steht auf dem Gerät noch etwas, das nicht gesendet wurde, sagt die App, wie viel. Es bleibt gespeichert und wird gesendet, sobald **Sie** sich wieder anmelden. Wählen Sie **Abbrechen**, um angemeldet zu bleiben, oder **Trotzdem abmelden**. Meldet sich ein Kollege auf demselben Gerät an, sieht er Ihre Akten nicht, und Ihre Aktionen werden nicht unter seinem Namen gesendet. Geben Sie das Gerät weiter, warten Sie, bis alles gesendet ist, auch die Fotos.
 
 ## Aktualisieren Sie Quaymark
 

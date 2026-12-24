@@ -32,7 +32,7 @@ Chaque type d'expertise reçoit un **Forfait** (un montant fixe par dossier) ou 
 
 ## Par expert
 
-Un expert peut avoir son propre **Tarif horaire**. Il prime sur le tarif horaire du type d'expertise. Vide signifie : le tarif horaire du type.
+Un expert peut avoir son propre **Tarif horaire**. Il prime sur le tarif horaire du type d'expertise. Vide signifie : le tarif horaire du type. Un expert qui n'est plus actif n'y figure encore que si un tarif est rempli pour lui.
 
 ## Suppléments
 
@@ -40,7 +40,7 @@ Un supplément en pourcentage pour le **week-end**, un **jour férié** et la **
 
 ## Accords-cadres
 
-Un donneur d'ordre avec ses propres accords reçoit ses tarifs sur la fiche de la relation, onglet Accords-cadres. Ils priment sur cette grille, y compris sur le tarif d'un expert. → [Accords-cadres](relaties.md#accords-cadres)
+Un donneur d'ordre avec des accords spécifiques reçoit ses tarifs sur la fiche de la relation, onglet Accords-cadres. Ils priment sur cette grille, y compris sur le tarif d'un expert. → [Accords-cadres](relaties.md#accords-cadres)
 
 ## Voir aussi
 

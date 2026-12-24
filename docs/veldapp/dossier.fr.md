@@ -37,16 +37,16 @@ Si votre bureau a écrit des instructions de travail pour le type d'expertise, e
 Chaque ligne d'une carte porte un signe :
 
 - une **coche** : c'est chez Quaymark ;
-- un **nuage avec une flèche** et *pas encore envoyé* : c'est sur votre appareil et part dès qu'il y a du réseau.
+- un **nuage avec une flèche** et *pas encore envoyé* : c'est sur votre appareil et part à la synchronisation suivante.
 
-Ce que vous enregistrez apparaît aussitôt sur la carte, même hors connexion. Après l'enregistrement, l'application dit *Enregistré sur l'appareil — envoyé dès qu'il y a du réseau.* → [Hors connexion](zonder-bereik.md)
+Ce que vous enregistrez apparaît aussitôt sur la carte, même hors connexion. Après l'enregistrement, l'application dit *Enregistré sur l'appareil — envoyé dès qu'il y a du réseau.* L'envoi se fait à la synchronisation suivante. → [Hors connexion](zonder-bereik.md)
 
 ## Commencer et terminer le travail
 
 Le bouton de l'en-tête suit l'étape du dossier :
 
 1. Pour un dossier **nouveau** ou **planifié**, il est écrit **Commencer sur place**. Touchez-le quand vous commencez à bord : le dossier passe à **En cours**.
-2. Il est alors écrit **Terminé sur place → rapport**. Touchez-le quand le travail à bord est terminé : le dossier passe à **Rapport**, et le bureau voit que c'est au tour du rapport.
+2. Il est alors écrit **Terminé sur place → rapport**. Touchez-le quand le travail à bord est terminé : le dossier passe à **Rapport**, et le bureau voit que c'est au tour du rapport. Si un champ obligatoire du type d'expertise est encore vide, l'étape passe quand même : le bureau voit dans le dossier quel champ reste à remplir.
 
 L'étape figure comme étiquette dans l'en-tête. Une étape passe aussi par l'appareil : hors connexion, elle part plus tard, dans l'ordre où vous avez touché.
 

@@ -17,7 +17,7 @@ On the **Conditions and attendance** card you record the conditions of the surve
 3. Under **Attendance**, tap **Add attendee** and fill in the **Name**, and optionally the **Position** and the **Party** the person represents. The cross removes an attendee.
 4. Tap **Save**.
 
-An attendee with a position or a party also needs a name; otherwise the app says *Give every attendee a name, or remove the row.* There can be at most 30 attendees. The office sees and changes the same details on the file. → [Files](../dossiers.md#file)
+An attendee with a position or a party also needs a name; otherwise the app says *Give every attendee a name, or remove the row.* There can be at most 30 attendees. The office sees and changes the same details on the file. → [Survey files](../dossiers.md#file)
 
 ### The office changed it in the meantime
 
@@ -44,7 +44,7 @@ The app says, for example, *Stoppage recorded.*, and the event is on the card st
 
 The choices are: **Arrived at roads**, **NOR tendered**, **NOR accepted**, **All fast**, **Hatches opened**, **Commenced loading**, **Commenced discharging**, **Stoppage**, **Resumed**, **Completed loading**, **Completed discharging**, **Hatches closed**, **Documents on board**, **Sailed** and **Other**.
 
-The card shows the last five events; **Show all** shows all of them. What the office filled in carries *Office*, with the times as the office sees them: in the office's time.
+The card shows the last five events; **Show all** shows all of them. What the office filled in carries *Office*. The app shows what is at Quaymark in the local time of the port, just like the office screens.
 
 In the app you can only add an event. The office corrects a mistake on the **Timeline** tab. → [Timeline](../dossiers.md#timeline)
 
@@ -91,7 +91,7 @@ Record the stowage plan, the cargo manifest, the logbook, a delivery note or a c
     - **Video**: **Record a video** or **Choose a video**.
 3. Tap **Save**.
 
-A photo or pdf can be at most 50 MB, a video at most 200 MB (mp4 or mov). Each file becomes evidence like a photo: with the time, the place and the fingerprint of the moment you add it. The list shows the size and the start of the fingerprint. If you do not save, the app deletes the files from the device again. → [Board documents](../dossiers.md#board-documents)
+A photo or pdf can be at most 50 MB, a video at most 200 MB (mp4 or mov). Each file becomes evidence like a photo: with the time, the place and the fingerprint of the moment you add it. The list shows the size and the start of the fingerprint. If you do not save, the app deletes the files from the device again. At the office they are on the **Ship's documents** tab. → [Ship's documents](../dossiers.md#ships-documents)
 
 ## Bunker survey
 

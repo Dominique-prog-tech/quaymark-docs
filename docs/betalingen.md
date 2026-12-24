@@ -8,13 +8,15 @@ Op dit scherm ziet u welke facturen betaald zijn en wat nog openstaat. De verric
 
 ## Het scherm openen
 
-Klik in het menu op **Betalingen**. Bekijken kan met het recht om facturen te bekijken; koppelen, registreren en herinneren met het recht om facturen te bewerken.
+Klik in het menu op **Betalingen**. Bekijken vraagt het recht **Facturen bekijken**; de bank ophalen, koppelen, registreren en herinneren het recht **Facturen en creditnota's opmaken en uitgeven**. De beheerder regelt die rechten onder **Platformbeheer**, **Rollen**.
+
+![Betalingen met wat nog openstaat en de Herinnering per factuur](images/betalingen.png "De betalingen")
 
 ## De bank koppelen
 
-De beheerder koppelt de bankrekening van het bureau in het portaal van ADM One (Bank). Quaymark hoeft daarvoor niets te doen. Bovenaan het scherm staat de gekoppelde rekening. Vraagt de bank om opnieuw te koppelen (na ongeveer 180 dagen), dan staat dat er ook; tot dan komt er niets nieuws binnen.
+De beheerder koppelt de bankrekening van het bureau in het portaal van ADM One (Bank). Quaymark hoeft daarvoor niets te doen. Bovenaan het scherm staat de gekoppelde rekening, voor wie de bank mag ophalen. Vraagt de bank om opnieuw te koppelen (na ongeveer 180 dagen), dan staat dat er ook; tot dan komt er niets nieuws binnen.
 
-Quaymark haalt de verrichtingen op bij het openen van het scherm, hoogstens om de vijf minuten. **Nu ophalen** doet het meteen.
+Quaymark haalt de verrichtingen op bij het openen van het scherm, hoogstens om de vijf minuten. **Nu ophalen** doet het meteen. Was ADM One niet bereikbaar, dan zegt het scherm het en probeert Quaymark het opnieuw zodra u het scherm weer opent.
 
 ## Automatisch afpunten
 
@@ -22,7 +24,7 @@ Staat de gestructureerde mededeling van een factuur in de verrichting, en is het
 
 ## Te verwerken
 
-De ontvangsten die Quaymark niet zelf afpuntte, met een **Voorstel** waar dat kan:
+De ontvangsten die nog niet volledig afgepunt zijn. Punt u maar een deel af, dan blijft de ontvangst hier staan met de rest als **Bedrag**. Waar het kan, doet Quaymark een **Voorstel**:
 
 - de mededeling klopt, maar het bedrag niet (een deelbetaling, of te veel betaald);
 - het factuurnummer staat in de tekst van de overschrijving;
@@ -39,9 +41,13 @@ De uitgegeven facturen met een saldo, de oudste vervaldag eerst, met de status (
 
 ## Herinneringen
 
-Na het aantal dagen dat in [Bureaugegevens](bureaugegevens.md) staat (standaard 7, 21 en 35 na de vervaldag) verschijnt bij de factuur **Herinnering versturen**, daarna **Tweede herinnering versturen** en **Aanmaning versturen**. Tussen twee stappen zit minstens het verschil tussen hun termijnen (standaard 14 dagen), ook als u laat begint met herinneren. Een herinnering vertrekt nooit vanzelf: enkel met een klik, na een bevestiging. Mag uw bureau nog niet extern mailen, dan zegt Quaymark dat de herinnering tegengehouden is.
+Na het aantal dagen dat in [Bureaugegevens](bureaugegevens.md) staat (standaard 7, 21 en 35 na de vervaldag) verschijnt bij de factuur **Herinnering versturen**, daarna **Tweede herinnering versturen** en **Aanmaning versturen**. Tussen twee stappen zit minstens het verschil tussen hun termijnen (standaard 14 dagen), ook als u laat begint met herinneren. Een herinnering vertrekt nooit vanzelf: enkel met een klik en daarna **Verzenden** in het venster. Mag uw bureau nog niet extern mailen, dan zegt Quaymark dat de herinnering tegengehouden is.
 
-De mail gaat via ADM One naar het e-mailadres op de factuur (anders dat van de relatie), in de taal van de factuur, met de factuur als PDF, het openstaande bedrag, de rekening en de gestructureerde mededeling. Hij komt ook in het journaal van de relatie. Elke stap kan één keer per factuur.
+Het venster toont bij **Naar** het adres; u kunt het wijzigen. Quaymark neemt het adres waar de factuur of haar herinnering het laatst heen ging, anders **E-mail voor facturen** op de [relatiefiche](relaties.md), anders het gewone adres. Kwam de laatste mail aan een adres terug, dan stelt Quaymark een ander bekend adres voor.
+
+De mail gaat via ADM One, in de taal van de factuur, met de factuur als PDF, het openstaande bedrag, de rekening en de gestructureerde mededeling. Elke stap kan één keer per factuur.
+
+In de kolom **Herinnering** staat de laatste stap, met de datum, het adres en de stand bij de ontvanger, bijvoorbeeld **Afgeleverd** of **Teruggekaatst**. De mail staat ook op de relatie, onder **Journaal**, tabblad **Mails**.
 
 ## Verwerkt
 

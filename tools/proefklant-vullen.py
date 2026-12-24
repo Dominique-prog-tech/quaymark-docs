@@ -173,7 +173,7 @@ eigen_dossiers = [vid(f'dossier/{i}') for i in range(3, 19)] + [vid('dossier/zb1
 lijst = ', '.join(lit(i) for i in eigen_dossiers)
 for t in ['dossiers.handtekeningen', 'dossiers.notitie_plaatsingen', 'dossiers.spraaknotities', 'dossiers.gezamenlijke_antwoorden', 'dossiers.gezamenlijke_verzoeken', 'dossiers.gezamenlijke_vastleggingen', 'dossiers.gezamenlijke_surveys',
           'dossiers.vergelijking_oordelen', 'dossiers.bewijs_annotaties', 'dossiers.boorddocumenten', 'dossiers.scan_codes', 'dossiers.bericht_lezingen', 'dossiers.bericht_bijlagen', 'dossiers.berichten', 'dossiers.bewijs_zichtbaarheid', 'dossiers.bewijsstukken', 'dossiers.checklist_antwoorden',
-          'dossiers.vaststellingen', 'dossiers.dossier_partijen', 'rapporten.rubriek_teksten', 'dossiers.blokkeringen', 'rapporten.rapportversies',
+          'dossiers.vaststellingen', 'dossiers.dossier_partijen', 'rapporten.rubriek_teksten', 'dossiers.blokkeringen', 'rapporten.ondertekenresultaten', 'rapporten.ondertekenverzoeken', 'rapporten.rapportversies',
           'dossiers.bevestiging_verantwoordingen',   # 19/11/2026: de film rapport-uitgeven laat er een achter (geen vreemde sleutel naar het dossier)
           'berekeningen.gebeurtenissen', 'berekeningen.bunker_peilingen', 'berekeningen.bunker_bdns', 'financieel.kosten', 'berekeningen.draft_metingen', 'berekeningen.ijk_metingen', 'rapporten.documenten',
           'berekeningen.meting_toestellen']:   # P6 stap 2 (22/11/2026)
@@ -192,7 +192,7 @@ sql.append(f"delete from rapporten.woordenlijst where id in ({', '.join(lit(vid(
 # ── Een tweede vestiging. ──
 ZB = vid('vestiging/zb')
 sql.append(f'delete from dossiers.vestigingen where id = {lit(ZB)} and not exists (select 1 from dossiers.dossiers where vestiging_id = {lit(ZB)});')
-sql.append(f"insert into dossiers.vestigingen (id, code, naam, land, tijdzone, actief) values ({lit(ZB)}, 'ZB', 'Zeebrugge', 'BE', 'Europe/Brussels', true) "
+sql.append(f"insert into dossiers.vestigingen (id, code, naam, land, tijdzone, actief) values ({lit(ZB)}, 'ZB', {lit(json.dumps(dict(nl='Zeebrugge', fr='Zeebruges', en='Zeebrugge', de='Zeebrugge')))}::jsonb, 'BE', 'Europe/Brussels', true) "
            'on conflict (id) do nothing;')
 
 # ── Relaties: verzonnen bedrijven. (sleutel, naam, rollen, land, gemeente, contactpersonen) ──
@@ -543,16 +543,32 @@ sql.append(rij_tenzij_vast('financieel.facturen', dict(id=KLAD, soort='factuur',
            gecorrigeerde_factuur_id=None, forfait=True, regels=REGELS, totaal_excl=488.50, btw=102.59, totaal_incl=591.09, mededeling=None, verkoper=None, koper=None,
            iban=None, bic=None, pdf_storage_key=None, pdf_sha256=None, pdf_grootte=None, momentopname=None, momentopname_sha256=None,
            uitgegeven_op=None, uitgegeven_door=None, created_at=om(0))))
-# Betalingen (18/11/2026, visuele ronde rij 51): zonder betaling toonde de lijst Facturen nooit Betaald of een deel open. De facturen zelf komen uit de
-# app (zie boven), dus op NUMMER: bestaat de factuur niet, dan komt er geen betaling (geen fout: een verse proefklant heeft nog geen uitgegeven factuur).
-# F-HQ-2026-0002 volledig betaald (haar eigen totaal), F-ZB-2026-0001 voor een deel. Handmatig: zonder verrichting in de bankfeed.
-BETALINGEN = [(1, 'F-HQ-2026-0002', None, -3, 'Bank transfer, full amount'), (2, 'F-ZB-2026-0001', 1000.00, -1, 'Bank transfer, first instalment')]
-sql.append(f"delete from financieel.betalingen where id in ({', '.join(lit(vid(f'betaling/{k}')) for k, *_ in BETALINGEN)});")
-for k, nummer, bedrag, dagen, opm in BETALINGEN:
-    sql.append(f"insert into financieel.betalingen (id, factuur_id, verrichting_id, bedrag, datum, soort, opmerking, door, op, ongedaan_op, ongedaan_door) "
-               f"select {lit(vid(f'betaling/{k}'))}, f.id, NULL, {lit(bedrag) if bedrag is not None else 'f.totaal_incl'}, "
-               f"{lit(VANDAAG + dt.timedelta(days=dagen))}, 'handmatig', {lit(opm)}, {lit(SURVEYOR_NAAM)}, {lit(om(dagen, 10))}, NULL, NULL "
-               f"from financieel.facturen f where f.nummer = {lit(nummer)} and f.status = 'uitgegeven' and f.soort = 'factuur';")
+# Uitgegeven facturen en hun betalingen (24/12/2026, QM-270): tot dan kwamen die enkel uit de app en verdwenen ze bij het opnieuw laden van de demo. De lijst
+# Facturen toonde dan één klad, en Betalingen niets. Nu drie verzonnen facturen van HQ zonder dossier: deels betaald, volledig betaald, en vervallen (daar mag een
+# herinnering vertrekken). De pdf is een verzonnen blad (zoals bij de offertes), met haar echte vingerafdruk; er is geen momentopname.
+def ogm(n):
+    return f"{n:010d}{(n % 97) or 97:02d}"
+
+
+FACTUREN = [
+    # (sleutel, volgnummer, relatie, taal, dag, termijn, referentie, regel, bedrag excl., (dag en bedrag van de betaling; None = alles))
+    (1, 1, 10, 'nl', -45, 30, 'SB-2026-101', 'Forfait: draft survey', 650.00, None),
+    (2, 2, 1, 'nl', -24, 30, 'KM-OPS-2198', 'Forfait: luikdekseltest met ultrasoon', 1450.00, (-3, None, 'Bank transfer, full amount')),
+    (3, 3, 2, 'nl', -9, 30, 'POL-2026-7741', 'Schadesurvey, 9 uren', 1125.00, (-1, 500.00, 'Bank transfer, first instalment')),
+]
+VERKOPER = dict(naam='Noordkaai Surveys (demo)', btwnummer='BE 0123.456.749', straat='Noordkaai 12', postcode='2000', gemeente='Antwerpen', land='BE', email='facturatie@noordkaai.example')
+sql.append(f"delete from financieel.betalingen where id in ({', '.join(lit(vid(f'betaling/{k}')) for k, *_ in FACTUREN)});")
+sql.append(f"delete from financieel.facturen where id in ({', '.join(lit(vid(f'factuur/uit-{k}')) for k, *_ in FACTUREN)});")
+UITGEGEVEN = []   # de pdf's komen verderop, waar bestand() en een_blad_pdf() bestaan
+for k, volg, rel, taal, dag, termijn, ref, oms, excl, betaald in FACTUREN:
+    datum, btw = VANDAAG + dt.timedelta(days=dag), round(excl * .21, 2)
+    nummer = f'F-HQ-{datum.year}-{volg:04d}'
+    naam, land, pc, gem, straat = next((n, l, p, g, st) for r, n, _, l, p, g, st, *_ in RELATIES if r == rel)
+    UITGEGEVEN.append((dict(id=vid(f'factuur/uit-{k}'), soort='factuur', status='uitgegeven', nummer=nummer, vestiging_id=HQ, dossier_id=None, klant_id=REL[rel], datum=datum,
+               vervaldatum=datum + dt.timedelta(days=termijn), taal=taal, munt='EUR', referentie=ref, opmerking=None, gecorrigeerde_factuur_id=None, forfait=True,
+               regels=[dict(omschrijving=oms, aantal=1, eenheid='C62', eenheidsprijs=excl, btwCategorie='S', btwProcent=21)], totaal_excl=excl, btw=btw, totaal_incl=round(excl + btw, 2),
+               mededeling=ogm(9026000000 + volg), verkoper=VERKOPER, koper=dict(naam=naam, straat=straat, postcode=pc, gemeente=gem, land=land), iban='BE68 5390 0754 7034', bic=None,
+               momentopname=None, momentopname_sha256=None, uitgegeven_op=om(dag, 11), uitgegeven_door=SURVEYOR_NAAM, created_at=om(dag, 10)), k, betaald))
 
 # ── Ruimen en tanks (B5) van de KAAIMEEUW, en een tijdlijn (B3) voor ZB-2026-0003, de staalname tijdens het laden. Vaste id's. ──
 KAAIMEEUW = vid('schip/1')
@@ -794,6 +810,23 @@ sql.append(rij('rapporten.rapportversies', dict(id=vid('rapportversie/11'), doss
            pdf_storage_key=f"bureau-{TENANT_N}/rapporten/{D11.replace('-', '')}/HQ-2018-0042 - Report version 1.pdf", pdf_sha256=sha, pdf_grootte=grootte,
            momentopname=MOMENT11, momentopname_sha256=hashlib.sha256(MOMENT11.encode()).hexdigest(), sjabloon_versie_id=None, reden=None, vorige_id=None,
            door_id=SURVEYOR_ID, door_naam=SURVEYOR_NAAM, uitgegeven_op=dt.datetime(2018, 3, 14, 15, 0, tzinfo=dt.timezone.utc))))
+# 24/12/2026: het beeld rapport-ondertekening leunde op een dossier dat enkel in één proefdatabank stond en verdween. Nu hier: HQ-2026-0007 met twee
+# uitgegeven versies, waarvan de tweede ondertekend. De bestanden zijn plaatshouders; niets gaat naar OKSign.
+D9 = vid('dossier/9')
+for nr, reden, dag in [(1, None, -11), (2, 'Berth corrected', -10)]:
+    sleutel = f"bureau-{TENANT_N}/rapporten/{D9.replace('-', '')}/HQ-2026-0007 - Report version {nr}.pdf"
+    sha9, g9 = bestand(sleutel, f'%PDF-1.4\n% Quaymark demo: rapport HQ-2026-0007 versie {nr} (verzonnen)\n%%EOF\n'.encode())
+    m9 = json.dumps(dict(soort='quaymark-rapport', formaat=1, dossier=dict(id=D9, nummer='HQ-2026-0007'), versie=nr, taal='en', rubrieken={}), separators=(',', ':'))
+    sql.append(rij('rapporten.rapportversies', dict(id=vid(f'rapportversie/9/{nr}'), dossier_id=D9, nummer=nr, taal='en', pdf_storage_key=sleutel, pdf_sha256=sha9,
+               pdf_grootte=g9, momentopname=m9, momentopname_sha256=hashlib.sha256(m9.encode()).hexdigest(), sjabloon_versie_id=None, reden=reden,
+               vorige_id=vid('rapportversie/9/1') if nr == 2 else None, door_id=SURVEYOR_ID, door_naam=SURVEYOR_NAAM, uitgegeven_op=om(dag))))
+teken9 = f"bureau-{TENANT_N}/rapporten/{D9.replace('-', '')}/HQ-2026-0007 - Report version 2 - signed.pdf"
+sha_t, g_t = bestand(teken9, b'%PDF-1.4\n% Quaymark demo: ondertekend rapport (verzonnen)\n%%EOF\n')
+sql.append(rij('rapporten.ondertekenverzoeken', dict(id=vid('ondertekenverzoek/9'), dossier_id=D9, versie_id=vid('rapportversie/9/2'), versie_nummer=2, versie_sha256=sha9,
+           request_id=vid('ondertekenrequest/9'), ondertekenaars=json.dumps([dict(gebruikerId=SURVEYOR_ID, naam=SURVEYOR_NAAM, email='surveyor@noordkaai.example',
+           gsm='', taal='nl', rol='surveyor', url=None)]), te_tekenen_storage_key=teken9, te_tekenen_sha256=sha_t, op=om(-10), door_id=SURVEYOR_ID, door_naam=SURVEYOR_NAAM)))
+sql.append(rij('rapporten.ondertekenresultaten', dict(id=vid('ondertekenresultaat/9'), verzoek_id=vid('ondertekenverzoek/9'), dossier_id=D9, uitkomst='getekend',
+           pdf_storage_key=teken9, pdf_sha256=sha_t, pdf_grootte=g_t, op=om(-9), door_naam=SURVEYOR_NAAM)))
 sql.append(f"delete from journaal.adm_log_entries where owner_id = {lit(D11)}; delete from journaal.adm_attachments where owner_id = {lit(D11)};")
 sql.append(rij('journaal.adm_log_entries', dict(id=vid('notitie/11'), herkomst=None, kind='Notitie', owner_type='dossier', owner_id=D11, owner_ref=None,
            owner_label='HQ-2018-0042', subject='Telephone call', body='Receivers confirm the bags were sold as damaged cargo.', type_code=None,
@@ -943,6 +976,17 @@ for k, nummer, status, vest, rel, soort, taal, munt, dag, geldig, schip, haven, 
                omschrijving=None, regels=[dict(omschrijving=o, aantal=a, eenheid=e, eenheidsprijs=p) for o, a, e, p in regels], status=status,
                pdf_storage_key=sleutel, pdf_sha256=sha, verstuurd_op=verstuurd, beslist_op=beslist[1] if beslist else None,
                beslist_door=beslist[0] if beslist else None, reden=reden, dossier_id=dossier, created_at=om(dag, 10))))
+# De pdf's en de rijen van de uitgegeven facturen (hierboven opgebouwd), en hun betalingen.
+for w, k, betaald in UITGEGEVEN:
+    sleutel = f"bureau-{TENANT_N}/facturen/{w['datum'].year}/{w['id'].replace('-', '')}_{w['nummer']}.pdf"
+    sha, grootte = bestand(sleutel, een_blad_pdf([f"Factuur {w['nummer']}", w['koper']['naam'], f"Totaal {w['totaal_incl']:,.2f} EUR".translate(str.maketrans(',.', '.,')), '(demo, verzonnen)']))
+    sql.append(rij('financieel.facturen', dict(w, pdf_storage_key=sleutel, pdf_sha256=sha, pdf_grootte=grootte)))
+    if betaald:
+        dag, bedrag, opm = betaald
+        sql.append(rij('financieel.betalingen', dict(id=vid(f'betaling/{k}'), factuur_id=w['id'], verrichting_id=None, bedrag=bedrag or w['totaal_incl'],
+                   datum=VANDAAG + dt.timedelta(days=dag), soort='handmatig', opmerking=opm, door=SURVEYOR_NAAM, op=om(dag, 10), ongedaan_op=None, ongedaan_door=None)))
+sql.append(f"insert into financieel.adm_nummer_tellers (id, reeks, jaar, laatste_nummer) select {lit(vid('teller/factuur-hq'))}, {lit('factuur:' + HQ.replace('-', ''))}, {VANDAAG.year}, 3 "
+           f"where not exists (select 1 from financieel.adm_nummer_tellers where reeks = {lit('factuur:' + HQ.replace('-', ''))} and jaar = {VANDAAG.year});")
 # De nummerteller van de offertes (Offerteregels.Reeks): de volgende offerte die de app verstuurt, mag niet botsen met deze nummers.
 for vest, laatste in [(HQ, 3), (ZB, 1)]:
     reeks = f"offerte:{vest.replace('-', '')}"

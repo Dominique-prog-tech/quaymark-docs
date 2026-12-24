@@ -94,6 +94,10 @@ const SCHOTEN = () => [
   { naam: 'relatie', route: '/relaties', verwacht: Q('adres_contact'), na: async p => openRij(p, 'Kaaimeeuw Rederij NV') },
   { naam: 'schepen-lijst', route: '/schepen', verwacht: /JOHANNA-W/ },
   { naam: 'planning', route: '/planning?weergave=werkweek', verwacht: Q('te_plannen_uitleg') },
+  // QM-270 (24/12/2026): deze drie hadden nog geen beeld. De facturen en betalingen zet proefklant-vullen.py.
+  { naam: 'aanvragen', route: '/aanvragen', hoogte: 700, verwacht: /POLDERWIND/, magKortZijn: 'twee aanvragen die wachten' },
+  { naam: 'offertes', route: '/offertes', hoogte: 700, verwacht: /O-HQ-2026-0003/ },
+  { naam: 'betalingen', route: '/betalingen', verwacht: /F-HQ-\d{4}-0001/ },
   { naam: 'facturen', route: '/facturen', verwacht: /HQ-2026-0007/ },
   // K3 (15/11/2026): het gesprek op HQ-2026-0003 (verzonnen, alles gelezen) en het overzicht van de gesprekken.
   { naam: 'berichten', route: '/dossiers', hoogte: 1000, verwacht: /May we expect the updated report/, na: dossier('HQ-2026-0003', 'berichten') },
@@ -117,10 +121,9 @@ const SCHOTEN = () => [
     na: async p => { await dossier('HQ-2026-0003', 'rapport')(p); await p.locator('[data-spraaknotities]').scrollIntoViewIfNeeded(); await p.waitForTimeout(400); } },
   { naam: 'dossier-gezamenlijk', route: '/dossiers', hoogte: 1100, verwacht: /Hold 3 and hatch cover 3/, na: dossier('HQ-2026-0003', 'gezamenlijk') },
   // V5 (14/11/2026): de handtekeningen (een handtekening en een weigering uit de demodata) en de pagina om te laten tekenen, met een naam ingevuld.
-  // R7 (14/11/2026): het deel Ondertekening op het tabblad Rapport (HQ-2026-0001: versie 2 ondertekend, versie 1 nog te ondertekenen).
-  //    Afgesloten, dus niet in de lijst: een rechtstreekse route (het dossier staat in de proefdatabank, niet in proefklant-vullen.py).
-  // 19/11/2026: het tabblad Rapport heeft sinds 17/11 vier tabjes; de ondertekening staat onder Uitgifte (?deel=uitgifte).
-  { naam: 'rapport-ondertekening', route: '/dossiers/01a1ca92-792f-7ee9-98b6-8e47fcc8571a?tab=rapport&deel=uitgifte', verwacht: Q('laten_ondertekenen'),
+  // R7: het deel Ondertekening (HQ-2026-0007: versie 2 ondertekend, versie 1 nog te ondertekenen; proefklant-vullen.py zet ze). Afgesloten, dus niet
+  //    in de standaardlijst: rechtstreeks, met de vaste id van het vulscript (vid('dossier/9')). Onder Uitgifte (?deel=uitgifte).
+  { naam: 'rapport-ondertekening', route: '/dossiers/7b7debda-ae44-5311-802e-00d5758aec05?tab=rapport&deel=uitgifte', verwacht: Q('laten_ondertekenen'),
     na: async p => { await p.locator('[data-ondertekening]').evaluate(e => e.scrollIntoView({ block: 'center' })); } },
   // V8 (15/11/2026): de documenten van boord op HQ-2026-0003 (een stuwplan als pagina en een cargo manifest als pdf, verzonnen).
   { naam: 'dossier-boorddocumenten', route: '/dossiers', hoogte: 900, verwacht: /Departure condition/, na: dossier('HQ-2026-0003', 'boorddocumenten') },

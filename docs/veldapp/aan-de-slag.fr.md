@@ -26,7 +26,7 @@ Installez l'application **Quaymark** depuis l'App Store ou Google Play. Il y a u
 2. Indiquez votre **Identifiant ou e-mail** et votre **Mot de passe**. L'œil à côté du mot de passe affiche ce que vous avez tapé.
 3. Touchez **Se connecter**.
 
-Si vous utilisez la **vérification en deux étapes**, l'application demande ensuite un **Code** : de votre application d'authentification, ou d'un e-mail que vous venez de recevoir. Vous n'avez pas votre authentificateur sous la main ? Touchez **J'utilise un code de récupération**. Touchez **Confirmer**. **Retour à la connexion** recommence depuis le début. → [Double authentification](../aan-de-slag.md#double-authentification)
+Si vous utilisez la **vérification en deux étapes**, l'application demande ensuite le **Code** de votre application d'authentification. Vous n'avez pas votre authentificateur sous la main ? Touchez **J'utilise un code de récupération**. Touchez **Confirmer**. **Retour à la connexion** recommence depuis le début. → [Vérification en deux étapes](../aan-de-slag.md#verification-en-deux-etapes)
 
 Vous restez connecté. L'application s'ouvre sur [Mes dossiers](mijn-dossiers.md).
 
@@ -59,7 +59,7 @@ En bas du menu figurent **Se déconnecter** et la version de l'application. Si l
 
 Touchez **Se déconnecter**, dans le menu ou sur le profil. La déconnexion ne vaut que pour cet appareil.
 
-S'il reste sur l'appareil quelque chose qui n'a pas été envoyé, l'application dit combien. Cela reste enregistré et part dès que **vous** vous reconnectez. Choisissez **Annuler** pour rester connecté, ou **Se déconnecter quand même**. Si un collègue se connecte sur le même appareil, il ne voit pas vos dossiers, et votre travail ne part pas sous son nom.
+S'il reste sur l'appareil quelque chose qui n'a pas été envoyé, l'application dit combien. Cela reste enregistré et part dès que **vous** vous reconnectez. Choisissez **Annuler** pour rester connecté, ou **Se déconnecter quand même**. Si un collègue se connecte sur le même appareil, il ne voit pas vos dossiers, et vos actions ne partent pas sous son nom. Si vous passez l'appareil à quelqu'un d'autre, attendez que tout soit envoyé, photos comprises.
 
 ## Mettez Quaymark à jour
 

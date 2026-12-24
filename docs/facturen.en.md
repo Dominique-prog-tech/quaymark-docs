@@ -4,7 +4,7 @@ description: "Invoices and credit notes: propose an invoice from a file, adjust 
 
 # Invoices
 
-All invoices and credit notes of the office. An invoice is usually made from the file, from the time and expenses recorded on it.
+All invoices and credit notes of the firm. An invoice is usually made from the file, from the time and expenses recorded on it.
 
 ## Opening the screen
 
@@ -16,9 +16,9 @@ Click **Invoices** in the menu on the left. The list shows the newest first. The
 - **Paid**: fully paid (see [Payments](betalingen.md));
 - **Credited**: corrected with a credit note.
 
-A credit note itself is **Issued**, with a minus sign before the amount: that way an export adds up to what was actually invoiced. The **Outstanding** column shows what is still to be paid on an invoice. Choose **Unpaid** under **Status** to see only the open and overdue invoices. The same status appears on the invoice itself and on the **Time and expenses** tab of the file.
+A credit note itself is **Issued**, with a minus sign before the amount: that way an export adds up to what was actually invoiced. The **Outstanding** column shows what is still to be paid on an invoice. Choose **Unpaid** under **Status** to see only the open and overdue invoices. Choose a year under **Year** to see only the invoices of that year: the revenue of that year, excluding VAT, then appears above the list. It is the same amount as on the revenue card of the dashboard, and a click on that card opens the list with that year. The same status appears on the invoice itself and on the **Time and expenses** tab of the file.
 
-Every user of the office sees the invoices; drafting and issuing them requires a separate permission.
+By default every member of staff sees the invoices; a freelancer does not. Drafting, issuing and sending them requires the right **Draft and issue invoices and credit notes**. The administrator sets these rights under **Administration**, **Roles**.
 
 ![Invoices with New invoice and a Draft for HQ-2026-0007](images/facturen-en.png "The invoices")
 
@@ -35,9 +35,18 @@ Quaymark creates a draft for the principal of the file:
 
 Anything already on another invoice is left out. The rates come from [Rates](tarieven.md). If an hourly rate is missing, the line is at 0.00 and Quaymark says so.
 
+If Quaymark says **There is nothing to invoice**, the survey type has no fixed fee, the file has no open time entries and no expense is set to **Recharge**. Fill in the fixed fee under [Rates](tarieven.md), enter the time, or set an expense to **Recharge**, and propose the invoice again.
+
 ## Adjusting the draft
 
 A draft has no number yet and can be changed freely: customer, office, date, date of supply, language, reference and lines. **Add line** adds a line. You choose the **currency** from the same list as on the file. A draft you do not need is discarded with **Delete**, on the right in red.
+
+After a change, click **Save** first: **Preview (PDF)**, **Issue** and **Delete** then appear again. A line you are still working on is saved too.
+
+If you remove a line that came from the file, Quaymark asks what to do with it when you save, in the window **No longer on this invoice**:
+
+- **Invoice later**: the work returns to [To invoice](#to-invoice) and to the next proposal for this file;
+- **Do not recharge**: the work no longer appears under To invoice. An expense is set to Do not recharge; time entries stay with this invoice.
 
 The **date of supply** is the day the work was delivered. An invoice from **Propose invoice** gets the last day of the time entries on it; without time entries the field stays empty. The date appears on the invoice and is sent along via Peppol.
 
@@ -45,7 +54,7 @@ The **date of supply** is the day the work was delivered. An invoice from **Prop
 
 **VAT** is proposed according to the customer:
 
-- the same country as the office: the normal rate;
+- the same country as the firm: the normal rate;
 - another EU country, with a VAT number: **reverse charge** (the customer pays the VAT);
 - another EU country, without a VAT number: the normal rate;
 - a country outside the EU: **outside scope**.
@@ -56,23 +65,29 @@ If needed, adjust it per line. The legal statement for reverse charge or outside
 
 ## Issuing
 
+This requires the [company details](bureaugegevens.md) (name, address, VAT number and IBAN) and the customer's country on their [contact record](relaties.md). With reverse charge, their VAT number must be on that record too.
+
 Click **Issue** and confirm. The invoice then gets:
 
 - its **number**, per office and per year (F-HQ-2026-0001);
-- its **due date** according to the principal's payment term (on the relation's record), otherwise the office's;
+- its **due date** according to the principal's payment term (on the contact record), otherwise the firm's;
 - a **structured payment reference** and a **payment QR code** a banking app can scan.
 
-The PDF is recorded with its fingerprint (SHA-256). After that the invoice can no longer be changed or deleted. An invoice cannot be dated in the future, nor earlier than the last issued invoice of the same office.
+The PDF is recorded with its fingerprint (SHA-256). After that the invoice can no longer be changed or deleted. An invoice cannot be dated in the future, nor earlier than the last issued invoice of the same office. If a colleague changed the draft in the meantime, Quaymark issues nothing and shows the new state: check it and click again.
 
 ## Sending by email
 
-An issued invoice or credit note is emailed with **Send by email** in the **By email** block. The address is already filled in: the customer's address on the invoice; you can change it. The PDF goes along as an attachment, with a short text in the language of the invoice: the number and the date, and for an invoice the amount, the due date and the payment reference. Every email stays in the block, with the address and how far it got.
+An issued invoice or credit note is emailed with **Send by email** in the **By email** block. There is already an address under **To**; you can change it. Quaymark takes the address this invoice last went to, otherwise **Email for invoices** on the customer's contact record, otherwise their ordinary address. If the last email to an address bounced, Quaymark suggests another known address.
 
-A trial version does not email outside the office; the window then says so.
+The PDF goes along as an attachment, with a short text in the language of the invoice: the number and the date, and for an invoice what is **still due**, the due date and the payment reference. If it has been paid or credited, the email says nothing remains to be paid. The window shows that sentence before you send.
+
+Every email stays in the block, with the address and its status at the recipient: for example **Sent**, **Delivered** or **Bounced**. If it bounced, the email did not arrive: check the address and send it again.
+
+A trial version does not email outside the firm; the window then says so.
 
 ## Sending via Peppol
 
-An issued invoice or credit note can be sent electronically to the customer's accounting with **Send via Peppol**. Quaymark first checks that the customer is on the Peppol network. Their VAT number is needed for that: fill it in on their [relation record](relaties.md).
+An issued invoice or credit note can be sent electronically to the customer's accounting with **Send via Peppol**. Quaymark first checks that the customer is on the Peppol network. Their VAT number is needed for that: fill it in on their [contact record](relaties.md).
 
 Every attempt is listed in the **Peppol** block of the invoice:
 
@@ -86,7 +101,7 @@ If the customer is not on Peppol, send the invoice [by email](#sending-by-email)
 
 An invoice takes the currency of the [file](dossiers.md). If that is not the euro:
 
-- the **proposal** converts the [rates](tarieven.md), which are in euros, into the currency of the file, at the reference rate of the European Central Bank (ECB). Quaymark tells you which rate it used. Costs are entered in the currency of the file: they are not converted;
+- the **proposal** converts the [rates](tarieven.md), which are in euros, into the currency of the file, at the reference rate of the European Central Bank (ECB). Quaymark tells you which rate it used. Expenses are entered in the currency of the file: they are not converted;
 - on **issuing**, Quaymark fixes the rate of the invoice date: the last one the ECB published on or before that day. The invoice states the **equivalent in euros**: excluding VAT, the VAT and including VAT, with the rate and its date. The rate and the equivalent also appear on the invoice in Quaymark;
 - the **revenue** on the home page counts in euros, at the rate of each invoice;
 - the invoice can also go through **Peppol**: the VAT is then also sent in euros, at the rate shown on the invoice. That is the same amount as the equivalent on the invoice.

@@ -10,11 +10,15 @@ Wie welk dossier doet, en wanneer: een kolom per surveyor, met de dossiers als b
 
 Klik in het menu links op **Planning**. U ziet de dag van vandaag; rechtsboven kiest u een dag, een werkweek of een week, en met de pijlen bladert u.
 
+Plannen en afwezigheden ingeven vraagt het recht **Plannen en afwezigheden ingeven**; wie enkel **Planning bekijken** heeft, kijkt mee. De beheerder regelt die rechten onder **Platformbeheer**, **Rollen**.
+
+Het planbord ververst zichzelf elke minuut. Verplaatst u een dossier dat een collega intussen al verplaatste, dan gebeurt er niets: Quaymark toont de nieuwe planning en vraagt u opnieuw te slepen als u dat nog wilt.
+
 ![Planning met Te plannen, Afwezigheid toevoegen en de kolom van Demo Surveyor](images/planning.png "De planning")
 
 ## Te plannen
 
-Links staan de open dossiers zonder surveyor of zonder tijdstip, met hun nummer, status, soort survey, schip, haven en surveyor (als die al gekozen is), en het tijdstip als dat al gekend is. Dubbelklik op een kaart om het dossier te openen.
+Links staan de open dossiers zonder surveyor of zonder tijdstip, met hun nummer, status, soort survey, schip, haven en surveyor (als die al gekozen is), en het tijdstip als dat al gekend is. Dubbelklik op een kaart om het dossier te openen. Vanaf zes kaarten staat er een zoekveld boven: op nummer, schip, soort survey, haven of surveyor.
 
 ## Een dossier inplannen
 
@@ -30,11 +34,21 @@ U kunt het tijdstip ook op de fiche van het dossier invullen: **Gepland op** en 
 
 Elk dossier staat in de tijd van zijn vestiging, zoals op de fiche.
 
+Volgt de opdrachtgever zijn dossiers in het portaal, dan krijgt hij een mail over het geplande uur, tien minuten na uw laatste wijziging. Zo schuift u gerust nog wat: hij krijgt hoogstens één mail, met het verschil tegenover het uur dat hij het laatst kreeg. Verplaatst u een dossier, haalt u het van de planning of annuleert u het, dan zegt de mail dat ook. → [Meldingen aan de opdrachtgever](aanvragen.md#meldingen-aan-de-opdrachtgever)
+
 De planning toont de uren van 06:00 tot 20:00. Staat er in de getoonde dagen iets vroeger of later, zoals een schip dat 's nachts binnenloopt of een wachtdienst, dan toont ze die uren erbij, in het grijs; loopt het over middernacht, dan de hele dag.
+
+## Kolommen
+
+Elke gebruiker van het bureau heeft een kolom. Met **Kolommen kiezen** haalt u wie nooit ter plaatse gaat, zoals de administratie, van het bord. Dat geldt voor het hele bureau. Staat er toch een opdracht of wachtdienst op zijn naam, dan verschijnt de kolom vanzelf weer.
+
+Een dossier van iemand wiens account uitgezet is, staat in de kolom **Niet toegewezen**. Sleep het naar de kolom van een collega.
 
 ## Afwezigheden
 
-**Afwezigheid toevoegen** geeft verlof, ziekte, opleiding of een andere afwezigheid in, voor een gebruiker, van een dag tot en met een dag. Ze staat bovenaan de kolom van die gebruiker. Klik erop en kies **Afwezigheid bewerken** om ze te wijzigen of te verwijderen; een verwijderde afwezigheid staat in de prullenbak. Ziekte is een gezondheidsgegeven: collega's die niet plannen, zien enkel **Afwezig**, zonder opmerking. De gebruiker zelf en wie plant, zien de soort en de opmerking.
+**Afwezigheid toevoegen** geeft verlof, ziekte, opleiding of een andere afwezigheid in, voor een gebruiker, van een dag tot en met een dag. Ze staat bovenaan de kolom van die gebruiker. Klik erop en kies **Afwezigheid bewerken** om ze te wijzigen of te verwijderen; een verwijderde afwezigheid staat in de prullenbak (**Platformbeheer**, **Prullenbak**), met de naam, de soort en de dagen. Ziekte is een gezondheidsgegeven: collega's die niet plannen, zien enkel **Afwezig**, zonder opmerking. De gebruiker zelf en wie plant, zien de soort en de opmerking.
+
+Vallen er in die dagen al opdrachten, dan noemt een melding bovenaan ze na het bewaren. Een klik op een opdracht toont haar dag.
 
 ## Feestdagen
 
@@ -45,6 +59,8 @@ De wettelijke feestdagen van het land van uw vestigingen staan er vanzelf, boven
 Valt een dossier op een afwezigheid van de surveyor, op een feestdag of over een ander dossier van dezelfde surveyor, dan mag het: een schip wacht niet op een feestdag, en twee korte opdrachten in dezelfde haven gaan samen. Het blok kleurt dan rood, en de planning zegt waarom.
 
 Vraagt het soort survey een bevoegdheid die de surveyor op die dag niet geldig heeft, dan waarschuwt de planning op dezelfde manier. Zie [Bevoegdheden](bevoegdheden.md).
+
+U krijgt dezelfde waarschuwingen op de fiche van een dossier en bij het aanvaarden van een aanvraag, zodra u een surveyor en een tijdstip kiest.
 
 ## Mijn agenda
 

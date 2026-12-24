@@ -10,6 +10,10 @@ Die Seite eines **freiberuflichen Sachverständigen**. Mit der Rolle Freiberufle
 
 Melden Sie sich an: Quaymark öffnet **Meine Arbeit** sofort. Im Menü steht sie als **Meine Arbeit**.
 
+## Zu unterschreiben
+
+Bittet das Büro Sie, einen Bericht zu unterschreiben, steht er oben unter **Zu unterschreiben**, und die Anfrage erscheint bei der Glocke. Klicken Sie auf **Jetzt unterschreiben**: OKSign öffnet sich in einem neuen Tab, wo Sie mit eID oder itsme unterschreiben. Gibt es nichts zu unterschreiben, erscheint dieser Block nicht.
+
 ## Meine Akten
 
 Die Ihnen zugewiesenen Akten, mit ihrem Status als farbigem Etikett (blau, was noch kommt, orange, was läuft, grün, was erledigt ist), dem geplanten Zeitpunkt und dem Hafen. Sie öffnen sie in der Außendienst-App.
@@ -32,7 +36,7 @@ Hat das Büro Ihr Freiberufler-Datenblatt noch nicht angelegt, sagt die Seite da
 
 ## Meine Abrechnungen
 
-Die Abrechnungen, die das Büro für Sie ausgestellt hat (Gutschrift), mit Nummer, Datum, Zeitraum und Summe. Klicken Sie auf **PDF**, um sie zu öffnen.
+Die Abrechnungen, die das Büro für Sie ausgestellt hat (Gutschrift), mit Nummer, Datum, Zeitraum (**Von**, **Bis**) und Summe. Klicken Sie auf **PDF**, um sie zu öffnen.
 
 ## Siehe auch
 
