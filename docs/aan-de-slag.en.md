@@ -64,7 +64,7 @@ At the bottom of the menu, **Administration** opens all the firm's settings, as 
 
 - You only see the tiles you have the right for.
 - Hover over a tile for a short explanation; a click opens the screen.
-- **Roles** (Access group): which rights a role carries in your firm. This is where you give a colleague a right mentioned in this manual.
+- **Roles** (Access group): which rights a role carries in your firm. This is where you give a colleague a right mentioned in this manual. At the top is what every staff member can always do. Your firm starts with two roles that you adjust or delete yourself: **Surveyor** (issue and send reports, letters and certificates) and **Office staff** (the same, plus view invoices). Depending on your firm, the second one may be called **Kantoor**. For each role, tick the colleagues who get it; without a role, a colleague does not see invoices and does not issue reports. A change applies to that colleague after signing in again.
 - **Recycle bin** (Data group): what you delete is here. Find the row and click **Restore** to put it back. By default only the firm's administrator sees this tile.
 - **Audit log** (Data group): who did what and when.
 

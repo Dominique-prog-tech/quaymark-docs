@@ -64,7 +64,7 @@ En bas du menu, **Administration** ouvre tous les paramètres du bureau, sous fo
 
 - Vous ne voyez que les tuiles pour lesquelles vous avez le droit.
 - Survolez une tuile pour une courte explication ; un clic ouvre l'écran.
-- **Rôles** (groupe Accès) : les droits que donne chaque rôle dans votre bureau. C'est ici que vous donnez à un collègue un droit mentionné dans ce manuel.
+- **Rôles** (groupe Accès) : les droits que donne chaque rôle dans votre bureau. C'est ici que vous donnez à un collègue un droit mentionné dans ce manuel. En haut figure ce que chaque collaborateur peut toujours faire. Votre bureau commence avec deux rôles que vous adaptez ou supprimez vous-même : **Expert** (émettre et envoyer rapports, lettres et certificats) et **Bureau** (la même chose, plus voir les factures). Selon le bureau, ils peuvent aussi s'appeler **Surveyor** et **Kantoor**. Cochez pour chaque rôle les collègues qui le reçoivent ; sans rôle, on ne voit pas les factures et on n'émet pas de rapport. Une modification vaut pour ce collègue après une nouvelle connexion.
 - **Corbeille** (groupe Données) : ce que vous supprimez s'y trouve. Cherchez la ligne et cliquez sur **Restaurer** pour la remettre en place. Par défaut, seul l'administrateur du bureau voit cette tuile.
 - **Journal d'audit** (groupe Données) : qui a fait quoi et quand.
 

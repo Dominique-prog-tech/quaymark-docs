@@ -18,7 +18,7 @@ Klicken Sie im Menü links auf **Rechnungen**. Die Liste zeigt die neuesten oben
 
 Eine Rechnungskorrektur selbst steht auf **Ausgestellt**, mit einem Minuszeichen vor dem Betrag: So kommt ein Export auf den tatsächlich berechneten Betrag. Die Spalte **Offen** zeigt, was von einer Rechnung noch zu zahlen ist. Wählen Sie bei **Status** die Option **Unbezahlt**, um nur die offenen und überfälligen Rechnungen zu sehen. Wählen Sie bei **Jahr** ein Jahr, um nur die Rechnungen dieses Jahres zu sehen: Über der Liste steht dann der Umsatz dieses Jahres, netto. Es ist derselbe Betrag wie auf der Karte mit dem Umsatz in der Übersicht, und ein Klick auf diese Karte öffnet die Liste mit diesem Jahr. Derselbe Status steht auf der Rechnung selbst und auf der Registerkarte **Zeit und Kosten** der Akte.
 
-Standardmäßig sieht jeder Mitarbeiter die Rechnungen; ein Freiberufler sieht sie nicht. Erstellen, Ausstellen und Senden erfordert das Recht **Rechnungen und Rechnungskorrekturen erstellen und ausstellen**. Diese Rechte regelt der Administrator unter **Verwaltung**, **Rollen**.
+Rechnungen ansehen erfordert das Recht **Rechnungen ansehen**; die Rolle **Büro** gibt es. Erstellen, Ausstellen und Senden erfordert das Recht **Rechnungen und Rechnungskorrekturen erstellen und ausstellen**. Diese Rechte regelt der Administrator unter **Verwaltung**, **Rollen**.
 
 ![Rechnungen mit Neue Rechnung und einem Entwurf für HQ-2026-0007](images/facturen-de.png "Die Rechnungen")
 

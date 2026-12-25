@@ -18,7 +18,7 @@ Cliquez sur **Factures** dans le menu de gauche. La liste montre les plus récen
 
 Une note de crédit elle-même est **Émise**, avec un signe moins devant le montant : ainsi, un export totalise ce qui a réellement été facturé. La colonne **Solde dû** montre ce qui reste à payer sur une facture. Choisissez **À payer** dans **Statut** pour ne voir que les factures ouvertes et échues. Choisissez une année dans **Année** pour ne voir que les factures de cette année : le chiffre d'affaires de l'année, hors TVA, figure alors au-dessus de la liste. C'est le même montant que sur la carte du chiffre d'affaires du tableau de bord, et un clic sur cette carte ouvre la liste sur cette année. Le même statut figure sur la facture elle-même et dans l'onglet **Temps et frais** du dossier.
 
-Par défaut, chaque collaborateur voit les factures ; un freelance ne les voit pas. Les établir, les émettre et les envoyer demande le droit **Établir et émettre factures et notes de crédit**. L'administrateur règle ces droits sous **Administration**, **Rôles**.
+Consulter les factures demande le droit **Voir les factures** ; le rôle **Bureau** le donne. Les établir, les émettre et les envoyer demande le droit **Établir et émettre factures et notes de crédit**. L'administrateur règle ces droits sous **Administration**, **Rôles**.
 
 ![Factures avec Nouvelle facture et un Brouillon pour HQ-2026-0007](images/facturen-fr.png "Les factures")
 

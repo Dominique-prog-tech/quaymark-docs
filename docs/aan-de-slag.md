@@ -64,7 +64,7 @@ Onderaan het menu opent **Platformbeheer** alle instellingen van het bureau, als
 
 - U ziet enkel de tegels waarvoor u het recht hebt.
 - Ga met de muis over een tegel voor een korte uitleg; een klik opent het scherm.
-- **Rollen** (groep Toegang): welke rechten een rol draagt in uw bureau. Hier geeft u een collega een recht dat in deze handleiding genoemd wordt.
+- **Rollen** (groep Toegang): welke rechten een rol draagt in uw bureau. Hier geeft u een collega een recht dat in deze handleiding genoemd wordt. Bovenaan staat wat elke medewerker altijd mag. Uw bureau begint met twee rollen die u zelf aanpast of verwijdert: **Surveyor** (rapporten, brieven en certificaten uitgeven en verzenden) en **Kantoor** (dat, en facturen bekijken). Vink bij een rol de collega's aan die ze krijgen; wie geen rol heeft, ziet geen facturen en geeft geen rapport uit. Een wijziging geldt voor die collega nadat hij zich opnieuw aanmeldt.
 - **Prullenbak** (groep Gegevens): wat u verwijdert, staat hier. Zoek de rij en klik op **Herstellen** om ze terug te zetten. Standaard ziet enkel de beheerder van het bureau deze tegel.
 - **Actielogboek** (groep Gegevens): wie wat wanneer gedaan heeft.
 

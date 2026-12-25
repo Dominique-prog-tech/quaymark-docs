@@ -64,7 +64,7 @@ Unten im Menü öffnet **Verwaltung** alle Einstellungen des Büros, als Kacheln
 
 - Sie sehen nur die Kacheln, für die Sie das Recht haben.
 - Fahren Sie mit der Maus über eine Kachel für eine kurze Erklärung; ein Klick öffnet den Bildschirm.
-- **Rollen** (Gruppe Zugang): welche Rechte eine Rolle in Ihrem Büro hat. Hier geben Sie einem Kollegen ein Recht, das in diesem Handbuch genannt wird.
+- **Rollen** (Gruppe Zugang): welche Rechte eine Rolle in Ihrem Büro hat. Hier geben Sie einem Kollegen ein Recht, das in diesem Handbuch genannt wird. Oben steht, was jeder Mitarbeiter immer darf. Ihr Büro beginnt mit zwei Rollen, die Sie selbst anpassen oder löschen: **Sachverständiger** (Berichte, Schreiben und Bescheinigungen herausgeben und versenden) und **Büro** (dasselbe, und Rechnungen ansehen). Je nach Büro können sie auch **Surveyor** und **Kantoor** heißen. Kreuzen Sie bei jeder Rolle die Kollegen an, die sie erhalten; ohne Rolle sieht man keine Rechnungen und gibt keinen Bericht heraus. Eine Änderung gilt für den Kollegen nach einer erneuten Anmeldung.
 - **Papierkorb** (Gruppe Daten): Was Sie löschen, steht hier. Suchen Sie die Zeile und klicken Sie auf **Wiederherstellen**, um sie zurückzuholen. Standardmäßig sieht nur der Administrator des Büros diese Kachel.
 - **Aktionsprotokoll** (Gruppe Daten): wer was wann getan hat.
 

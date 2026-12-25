@@ -18,7 +18,7 @@ Click **Invoices** in the menu on the left. The list shows the newest first. The
 
 A credit note itself is **Issued**, with a minus sign before the amount: that way an export adds up to what was actually invoiced. The **Outstanding** column shows what is still to be paid on an invoice. Choose **Unpaid** under **Status** to see only the open and overdue invoices. Choose a year under **Year** to see only the invoices of that year: the revenue of that year, excluding VAT, then appears above the list. It is the same amount as on the revenue card of the dashboard, and a click on that card opens the list with that year. The same status appears on the invoice itself and on the **Time and expenses** tab of the file.
 
-By default every member of staff sees the invoices; a freelancer does not. Drafting, issuing and sending them requires the right **Draft and issue invoices and credit notes**. The administrator sets these rights under **Administration**, **Roles**.
+Viewing invoices requires the right **View invoices**; the role **Office staff** grants it. Drafting, issuing and sending them requires the right **Draft and issue invoices and credit notes**. The administrator sets these rights under **Administration**, **Roles**.
 
 ![Invoices with New invoice and a Draft for HQ-2026-0007](images/facturen-en.png "The invoices")
 

@@ -18,7 +18,7 @@ Klik in het menu links op **Facturen**. De lijst toont de nieuwste bovenaan. De 
 
 Een creditnota zelf staat op **Uitgegeven**, met een minteken voor het bedrag: zo telt een export op tot wat er werkelijk gefactureerd is. De kolom **Openstaand** toont wat er van een factuur nog betaald moet worden. Kies bij **Status** voor **Nog te betalen** om enkel de open en vervallen facturen te zien. Kies bij **Jaar** één jaar om enkel de facturen van dat jaar te zien: boven de lijst staat dan de omzet van dat jaar, zonder btw. Het is hetzelfde bedrag als op de kaart met de omzet op het dashboard, en een klik op die kaart opent de lijst met dat jaar. Dezelfde status staat op de factuur zelf en op het tabblad **Tijd en kosten** van het dossier.
 
-Standaard ziet elke medewerker de facturen; een freelancer ziet ze niet. Opmaken, uitgeven en versturen vraagt het recht **Facturen en creditnota's opmaken en uitgeven**. De beheerder regelt die rechten onder **Platformbeheer**, **Rollen**.
+Facturen bekijken vraagt het recht **Facturen bekijken**; de rol **Kantoor** geeft het. Opmaken, uitgeven en versturen vraagt het recht **Facturen en creditnota's opmaken en uitgeven**. De beheerder regelt die rechten onder **Platformbeheer**, **Rollen**.
 
 ![Facturen met Nieuwe factuur en een Klad voor HQ-2026-0007](images/facturen.png "De facturen")
 
