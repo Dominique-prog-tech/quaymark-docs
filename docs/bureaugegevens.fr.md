@@ -25,6 +25,15 @@ En bas du menu, cliquez sur **Administration**, puis sur la tuile **Données du 
 - Dans le cadre **Rapport et portail des donneurs d'ordre** : **Portail des donneurs d'ordre**, avec **Rapport dans le portail seulement après signature via OKSign**, le donneur d'ordre ne voit un rapport émis qu'une fois signé. → [Faire signer le rapport](dossiers.md#faire-signer-le-rapport)
 - Dans le même cadre : **Photos du rapport**, avec **Date et heure sur les photos du rapport**, chaque photo de l'annexe photographique reçoit la date et l'heure dans l'image. Uniquement sur la copie du rapport : l'original reste intact. → [Photos chargées au bureau](dossiers.md#photos-chargees-au-bureau)
 
+## Logo
+
+Dans le cadre **Logo**, vous chargez le logo de votre bureau avec **Choisir un fichier** : PNG ou JPEG, 2 Mo maximum. Il est enregistré immédiatement, sans cliquer sur **Enregistrer**.
+
+- Le logo figure automatiquement sur vos factures, offres, lettres, certificats, statement of facts, draft survey, expertises contradictoires et les décomptes des freelances. Il fait 18 mm de haut au maximum, 10 mm dans l'en-tête d'une page.
+- **Dans deux cas, vous l'insérez vous-même**, avec le champ **Logo du bureau** : dans un modèle de rapport que vous aviez déjà, et dans chaque modèle que vous avez adapté. → [Comment mettre notre logo dans le rapport ?](hoe/logo-in-rapport.md)
+- Un nouveau logo vaut pour chaque document suivant. Ce qui est déjà émis ne change pas.
+- **Supprimer** retire le logo : les nouveaux documents partent alors sans logo.
+
 Le **pays** détermine le taux de TVA et la règle pour les clients étrangers (voir [Factures](facturen.md)).
 
 Sans nom, rue et numéro de TVA, aucune facture ne peut être émise ; sans IBAN non plus. S'il manque quelque chose, un message en haut de l'écran le dit. **Annuler** et le lien **Administration** vous ramènent aux tuiles.

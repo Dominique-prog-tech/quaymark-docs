@@ -25,6 +25,15 @@ At the bottom of the menu, click **Administration**, then the **Company details*
 - In the **Report and principal portal** box: **Principal portal**, with **Report in the portal only after signing via OKSign**, the principal only sees an issued report once it has been signed. → [Signing the report](dossiers.md#signing-the-report)
 - In the same box: **Photos in the report**, with **Date and time on the photos in the report**, every photo in the photo appendix gets the date and time in the image. Only on the copy in the report: the original stays untouched. → [Photos added at the office](dossiers.md#photos-added-at-the-office)
 
+## Logo
+
+In the **Logo** box you upload your firm's logo with **Choose file**: PNG or JPEG, 2 MB at most. It is saved at once, without clicking **Save**.
+
+- The logo appears automatically on your invoices, quotations, letters, certificates, statement of facts, draft survey, joint surveys and freelancer statements. It is 18 mm high at most, 10 mm in the header of a page.
+- **In two cases you insert it yourself**, with the field **Company logo**: in a report template you already had, and in every template you have customised. → [How do I put our logo in the report?](hoe/logo-in-rapport.md)
+- A new logo applies to every next document. What has already been issued does not change.
+- **Delete** removes the logo: new documents then go out without one.
+
 The **country** determines the VAT rate and the rule for foreign customers (see [Invoices](facturen.md)).
 
 Without a name, street and VAT number no invoice can be issued; without an IBAN neither. If something is missing, a message at the top of the screen says what. **Cancel** and the **Administration** link take you back to the tiles.

@@ -25,6 +25,15 @@ Klicken Sie unten im Menü auf **Verwaltung** und dann auf die Kachel **Firmenda
 - Im Feld **Bericht und Auftraggeberportal**: **Auftraggeberportal**, mit **Bericht erst nach der Unterzeichnung über OKSign im Portal** sieht der Auftraggeber einen herausgegebenen Bericht erst, wenn er unterschrieben ist. → [Bericht unterschreiben lassen](dossiers.md#bericht-unterschreiben-lassen)
 - Im selben Feld: **Fotos im Bericht**, mit **Datum und Uhrzeit auf den Fotos im Bericht** erhält jedes Foto im Fotoanhang Datum und Uhrzeit im Bild. Nur auf der Kopie im Bericht: Das Original bleibt unverändert. → [Fotos aus dem Büro](dossiers.md#fotos-aus-dem-buro)
 
+## Logo
+
+Im Feld **Logo** laden Sie mit **Datei auswählen** das Logo Ihres Büros hoch: PNG oder JPEG, höchstens 2 MB. Es wird sofort gespeichert, ohne Klick auf **Speichern**.
+
+- Das Logo erscheint automatisch auf Ihren Rechnungen, Angeboten, Schreiben, Bescheinigungen, Statement of Facts, Draft Survey, gemeinsamen Besichtigungen und den Abrechnungen der Freiberufler. Es ist höchstens 18 mm hoch, in der Kopfzeile einer Seite 10 mm.
+- **In zwei Fällen fügen Sie es selbst ein**, mit dem Feld **Firmenlogo**: in eine Berichtsvorlage, die Sie schon hatten, und in jede Vorlage, die Sie selbst angepasst haben. → [Wie setze ich unser Logo in den Bericht?](hoe/logo-in-rapport.md)
+- Ein neues Logo gilt für jedes weitere Dokument. Bereits Herausgegebenes ändert sich nicht.
+- **Löschen** entfernt das Logo: Neue Dokumente gehen dann ohne Logo hinaus.
+
 Das **Land** bestimmt den USt.-Satz und die Regel für ausländische Kunden (siehe [Rechnungen](facturen.md)).
 
 Ohne Name, Straße und USt-IdNr. kann keine Rechnung ausgestellt werden; ohne IBAN auch nicht. Fehlt etwas, sagt eine Meldung oben auf der Seite, was. **Abbrechen** und der Link **Verwaltung** bringen Sie zurück zu den Kacheln.
