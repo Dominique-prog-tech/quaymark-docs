@@ -51,6 +51,7 @@ Le **Journal**, **Temps et frais**, les **réclamations** de l'onglet Dommages e
 - Si vous quittez un dossier avec des modifications non enregistrées, Quaymark vous le demande d'abord.
 - Si un collègue travaille en même temps sur le même dossier, Quaymark n'enregistre que ce que vous avez modifié. Ce que l'autre a modifié est conservé et le message le cite. Si vous avez tous deux modifié le même champ, rien n'est enregistré : notez votre modification, rechargez la page et refaites-la.
 - Quaymark garde toutes les trente secondes un brouillon du texte du rapport, d'une mesure du draft survey et des sondages de l'expertise de soutes. Si votre navigateur ou votre connexion s'est interrompu, l'écran indique à votre retour qu'il reste du travail non enregistré. **Récupérer** le remet en place, **Supprimer** l'efface. Un brouillon n'est pas encore enregistré : cliquez ensuite sur **Enregistrer**. Vous seul voyez votre brouillon.
+- **Si l'internet se coupe un instant** pendant que vous tapez, Quaymark transmet quand même votre texte et vos chiffres dès que la connexion revient. S'il n'est pas certain que tout est arrivé, une barre en haut vous demande de vérifier ce que vous avez saisi ces trente dernières secondes. Si vous avez cliqué sur un bouton pendant ce temps, la barre le nomme : vérifiez si l'action a eu lieu et, sinon, cliquez à nouveau.
 
 ### Instructions de travail et statut opérationnel
 

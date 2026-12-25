@@ -24,7 +24,7 @@ De lijst toont de afgesloten dossiers waarvan de termijn voorbij is, de oudste e
 
 Niets verdwijnt vanzelf. Vink de dossiers aan die weg mogen en kies **Definitief verwijderen**. Quaymark vraagt een bevestiging en kijkt op dat moment opnieuw na of de termijn echt voorbij is.
 
-Definitief verwijderen wist het dossier met alles wat erbij hoort: vaststellingen, bewijs en foto's, rapporten, brieven en certificaten, het journaal met notities, taken, mails en bijlagen, de tijdlijn, claims en de schadebegroting. Ook de historiek ervan gaat mee. Dit kan niet ongedaan gemaakt worden.
+Definitief verwijderen wist het dossier met alles wat erbij hoort: vaststellingen, bewijs en foto's, rapporten, brieven en certificaten, het journaal met notities, taken, mails en bijlagen, de tijdlijn, claims en de schadebegroting. Ook de historiek ervan gaat mee, ook die van wat iemand al eerder uit het dossier verwijderde. Dit kan niet ongedaan gemaakt worden.
 
 Wat blijft:
 

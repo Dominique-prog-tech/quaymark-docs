@@ -45,7 +45,7 @@ With two-step verification the application asks, when you sign in, for a **code 
 
 - Scan the **QR code** with an authenticator app.
 - Enter the **code** the app shows to confirm and click **Verify and enable**.
-- The screen then shows your **recovery codes**. Keep them somewhere other than on your phone: with such a code you can sign in if you lose your phone. Each code works once.
+- The screen then shows your **recovery codes**. Keep them somewhere other than on your phone: with such a code you can sign in if you lose your phone. Each code works once. **Copy codes** copies them all at once. Then click **Continue**.
 - Nearly out of codes, or lost them? **New recovery codes** gives you a new set; the old ones then stop working.
 - You can switch it off here later; the screen then first asks for your **password**.
 

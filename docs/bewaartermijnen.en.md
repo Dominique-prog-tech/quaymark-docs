@@ -24,7 +24,7 @@ The list shows the closed files whose period has passed, oldest first. A file un
 
 Nothing disappears by itself. Tick the files that may go and choose **Delete permanently**. Quaymark asks for confirmation and checks again at that moment that the period has really passed.
 
-Deleting permanently removes the file with everything that belongs to it: findings, evidence and photos, reports, letters and certificates, the journal with notes, tasks, emails and attachments, the timeline, claims and the damage estimate. Their history goes too. This cannot be undone.
+Deleting permanently removes the file with everything that belongs to it: findings, evidence and photos, reports, letters and certificates, the journal with notes, tasks, emails and attachments, the timeline, claims and the damage estimate. Their history goes too, including that of anything already deleted from the file earlier. This cannot be undone.
 
 What remains:
 

@@ -51,6 +51,7 @@ Het **Journaal**, **Tijd en kosten**, de **claims** op het tabblad Schade en het
 - Gaat u weg van een dossier met wijzigingen die nog niet bewaard zijn, dan vraagt Quaymark eerst.
 - Werkt een collega tegelijk op hetzelfde dossier, dan bewaart Quaymark enkel wat u wijzigde. Wat de ander wijzigde, blijft behouden en de melding noemt het. Wijzigden u en uw collega hetzelfde veld, dan wordt er niets bewaard: noteer uw wijziging, herlaad de pagina en doe ze opnieuw.
 - Van de rapporttekst, een meting van de draft survey en de peilingen van de bunker survey houdt Quaymark elke halve minuut een klad bij. Viel uw browser of verbinding weg, dan zegt het scherm bij het terugkomen dat er nog werk is dat u niet bewaarde. **Terughalen** zet het terug, **Weggooien** wist het. Een klad is nog niet bewaard: klik daarna op **Bewaren**. Enkel u ziet uw klad.
+- **Hapert het internet** terwijl u typt, dan geeft Quaymark uw tekst en cijfers alsnog door zodra de verbinding terug is. Is Quaymark niet zeker dat alles aankwam, dan vraagt een balk bovenaan om na te kijken wat u de laatste halve minuut typte. Klikte u in die tijd op een knop, dan noemt de balk die knop: kijk na of het gebeurd is, en klik anders opnieuw.
 
 ### Werkinstructie en operationele status
 

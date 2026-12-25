@@ -52,7 +52,7 @@ If surveys are already scheduled on those days, a message at the top lists them 
 
 ## Public holidays
 
-The public holidays of the country of your offices appear automatically, at the top of each column. If Quaymark does not know the holidays of a country, the schedule says so above the calendar.
+The public holidays of the country of your offices appear automatically, at the top of each column. If Quaymark does not know the holidays of a country, the schedule says so above the calendar. If they arrive later, it says that too, and fills itself in.
 
 ## Warnings
 

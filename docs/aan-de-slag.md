@@ -45,7 +45,7 @@ Met tweestapsverificatie vraagt de toepassing bij het aanmelden naast uw wachtwo
 
 - Scan de **QR-code** met een authenticator-app.
 - Vul ter bevestiging de **code** in die de app toont en klik op **Verifiëren en inschakelen**.
-- Daarna toont het scherm uw **herstelcodes**. Bewaar ze ergens anders dan op uw telefoon: met zo'n code meldt u zich aan als u uw telefoon kwijt bent. Elke code werkt één keer.
+- Daarna toont het scherm uw **herstelcodes**. Bewaar ze ergens anders dan op uw telefoon: met zo'n code meldt u zich aan als u uw telefoon kwijt bent. Elke code werkt één keer. Met **Codes kopiëren** neemt u ze in één keer over. Klik daarna op **Verder**.
 - Zijn de codes bijna op of kwijt? Met **Nieuwe herstelcodes** krijgt u een nieuwe reeks; de oude werken dan niet meer.
 - U kunt het hier later weer uitschakelen; daarvoor vraagt het scherm eerst uw **wachtwoord**.
 

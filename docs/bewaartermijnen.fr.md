@@ -24,7 +24,7 @@ La liste affiche les dossiers clôturés dont le délai est passé, les plus anc
 
 Rien ne disparaît tout seul. Cochez les dossiers qui peuvent partir et choisissez **Supprimer définitivement**. Quaymark demande une confirmation et vérifie à ce moment que le délai est vraiment écoulé.
 
-La suppression définitive efface le dossier et tout ce qui s'y rattache : constatations, preuves et photos, rapports, lettres et certificats, le journal avec notes, tâches, e-mails et pièces jointes, la chronologie, les réclamations et l'estimation des dommages. Leur historique part aussi. C'est irréversible.
+La suppression définitive efface le dossier et tout ce qui s'y rattache : constatations, preuves et photos, rapports, lettres et certificats, le journal avec notes, tâches, e-mails et pièces jointes, la chronologie, les réclamations et l'estimation des dommages. Leur historique part aussi, y compris celui de ce qui avait déjà été supprimé du dossier. C'est irréversible.
 
 Ce qui reste :
 

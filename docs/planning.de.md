@@ -52,7 +52,7 @@ Fallen auf diese Tage schon Aufträge, nennt eine Meldung oben sie nach dem Spei
 
 ## Feiertage
 
-Die gesetzlichen Feiertage des Landes Ihrer Niederlassungen erscheinen von selbst, oben in jeder Spalte. Kennt Quaymark die Feiertage eines Landes nicht, sagt die Planung das über dem Kalender.
+Die gesetzlichen Feiertage des Landes Ihrer Niederlassungen erscheinen von selbst, oben in jeder Spalte. Kennt Quaymark die Feiertage eines Landes nicht, sagt die Planung das über dem Kalender. Kommen sie später an, steht auch das dort, und die Planung ergänzt sich von selbst.
 
 ## Warnungen
 

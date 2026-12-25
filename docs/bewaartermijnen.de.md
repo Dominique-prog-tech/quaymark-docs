@@ -24,7 +24,7 @@ Die Liste zeigt die abgeschlossenen Akten, deren Frist vorbei ist, die ältesten
 
 Nichts verschwindet von selbst. Haken Sie die Akten an, die gelöscht werden dürfen, und wählen Sie **Endgültig löschen**. Quaymark bittet um Bestätigung und prüft in diesem Moment erneut, ob die Frist wirklich abgelaufen ist.
 
-Endgültig löschen entfernt die Akte mit allem, was dazugehört: Feststellungen, Beweise und Fotos, Berichte, Schreiben und Bescheinigungen, das Journal mit Notizen, Aufgaben, E-Mails und Anhängen, die Zeitleiste, Ansprüche und die Schadenschätzung. Auch ihr Verlauf wird gelöscht. Das lässt sich nicht rückgängig machen.
+Endgültig löschen entfernt die Akte mit allem, was dazugehört: Feststellungen, Beweise und Fotos, Berichte, Schreiben und Bescheinigungen, das Journal mit Notizen, Aufgaben, E-Mails und Anhängen, die Zeitleiste, Ansprüche und die Schadenschätzung. Auch ihr Verlauf wird gelöscht, auch der Verlauf dessen, was schon früher aus der Akte gelöscht wurde. Das lässt sich nicht rückgängig machen.
 
 Was bleibt:
 

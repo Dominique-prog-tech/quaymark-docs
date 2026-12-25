@@ -51,6 +51,7 @@ Eine **abgeschlossene** oder **stornierte** Akte ist festgelegt. Ein Kasten oben
 - Verlassen Sie eine Akte mit noch nicht gespeicherten Änderungen, fragt Quaymark zuerst.
 - Arbeitet ein Kollege gleichzeitig an derselben Akte, speichert Quaymark nur, was Sie geändert haben. Was der andere geändert hat, bleibt erhalten, und die Meldung nennt es. Haben Sie beide dasselbe Feld geändert, wird nichts gespeichert: Notieren Sie Ihre Änderung, laden Sie die Seite neu und nehmen Sie sie erneut vor.
 - Vom Berichtstext, von einer Messung des Draft Survey und von den Peilungen des Bunker Survey hält Quaymark jede halbe Minute einen Entwurf fest. Fiel Ihr Browser oder Ihre Verbindung aus, sagt der Bildschirm bei der Rückkehr, dass es noch Arbeit gibt, die Sie nicht gespeichert haben. **Zurückholen** stellt sie wieder her, **Verwerfen** löscht sie. Ein Entwurf ist noch nicht gespeichert: Klicken Sie danach auf **Speichern**. Nur Sie sehen Ihren Entwurf.
+- **Stockt das Internet**, während Sie tippen, gibt Quaymark Ihren Text und Ihre Zahlen doch noch weiter, sobald die Verbindung zurück ist. Ist nicht sicher, dass alles angekommen ist, bittet eine Leiste oben Sie zu prüfen, was Sie in der letzten halben Minute eingegeben haben. Haben Sie in dieser Zeit auf eine Schaltfläche geklickt, nennt die Leiste sie: Prüfen Sie, ob es geschehen ist, und klicken Sie sonst erneut.
 
 ### Arbeitsanweisung und Betriebsstatus
 

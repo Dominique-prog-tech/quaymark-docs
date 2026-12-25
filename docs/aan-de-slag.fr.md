@@ -45,7 +45,7 @@ Avec la vérification en deux étapes, l'application demande à la connexion, en
 
 - Scannez le **code QR** avec une application d'authentification.
 - Saisissez, pour confirmer, le **code** affiché par l'application et cliquez sur **Vérifier et activer**.
-- L'écran affiche ensuite vos **codes de récupération**. Conservez-les ailleurs que sur votre téléphone : un tel code vous permet de vous connecter si vous perdez votre téléphone. Chaque code fonctionne une seule fois.
+- L'écran affiche ensuite vos **codes de récupération**. Conservez-les ailleurs que sur votre téléphone : un tel code vous permet de vous connecter si vous perdez votre téléphone. Chaque code fonctionne une seule fois. **Copier les codes** les copie en une fois. Cliquez ensuite sur **Continuer**.
 - Vos codes sont presque épuisés ou perdus ? **Nouveaux codes de récupération** vous donne une nouvelle série ; les anciens ne fonctionnent alors plus.
 - Vous pouvez la désactiver ici plus tard ; l'écran demande alors d'abord votre **mot de passe**.
 

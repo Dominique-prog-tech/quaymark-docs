@@ -52,7 +52,7 @@ Vallen er in die dagen al opdrachten, dan noemt een melding bovenaan ze na het b
 
 ## Feestdagen
 
-De wettelijke feestdagen van het land van uw vestigingen staan er vanzelf, bovenaan elke kolom. Kent Quaymark de feestdagen van een land niet, dan zegt de planning dat boven de kalender.
+De wettelijke feestdagen van het land van uw vestigingen staan er vanzelf, bovenaan elke kolom. Kent Quaymark de feestdagen van een land niet, dan zegt de planning dat boven de kalender. Komen ze later binnen, dan staat dat er ook, en vult de planning zich vanzelf aan.
 
 ## Waarschuwingen
 

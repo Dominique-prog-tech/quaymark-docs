@@ -52,7 +52,7 @@ Si des missions tombent déjà ces jours-là, un message en haut les cite après
 
 ## Jours fériés
 
-Les jours fériés légaux du pays de vos sites y figurent d'office, en haut de chaque colonne. Si Quaymark ne connaît pas les jours fériés d'un pays, le planning l'indique au-dessus du calendrier.
+Les jours fériés légaux du pays de vos sites y figurent d'office, en haut de chaque colonne. Si Quaymark ne connaît pas les jours fériés d'un pays, le planning l'indique au-dessus du calendrier. S'ils arrivent plus tard, il l'indique aussi et se complète tout seul.
 
 ## Avertissements
 

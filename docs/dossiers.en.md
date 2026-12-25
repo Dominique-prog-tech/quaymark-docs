@@ -51,6 +51,7 @@ The **Journal**, **Time and expenses**, the **claims** on the Damage tab and the
 - If you leave a file with changes that are not saved yet, Quaymark asks first.
 - If a colleague works on the same file at the same time, Quaymark only saves what you changed. What the other person changed is kept, and the message names it. If you both changed the same field, nothing is saved: note your change, reload the page and make it again.
 - Quaymark keeps a draft every half minute of the report text, of a survey in the draft survey and of the soundings of the bunker survey. If your browser or connection dropped, the screen says when you come back that there is work you did not save. **Restore** puts it back, **Discard** removes it. A draft is not saved yet: click **Save** afterwards. Only you see your draft.
+- **If the internet falters** while you type, Quaymark still passes on your text and figures as soon as the connection is back. If it is not certain that everything arrived, a bar at the top asks you to check what you typed in the last half minute. If you clicked a button in that time, the bar names it: check whether it happened, and if not, click again.
 
 ### Work instructions and operational status
 

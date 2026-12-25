@@ -45,7 +45,7 @@ Mit der Zwei-Faktor-Authentifizierung fragt die Anwendung bei der Anmeldung nebe
 
 - Scannen Sie den **QR-Code** mit einer Authenticator-App.
 - Geben Sie zur Bestätigung den **Code** ein, den die App anzeigt, und klicken Sie auf **Bestätigen und aktivieren**.
-- Danach zeigt der Bildschirm Ihre **Wiederherstellungscodes**. Bewahren Sie sie woanders als auf Ihrem Telefon auf: Mit einem solchen Code melden Sie sich an, wenn Sie Ihr Telefon verloren haben. Jeder Code funktioniert einmal.
+- Danach zeigt der Bildschirm Ihre **Wiederherstellungscodes**. Bewahren Sie sie woanders als auf Ihrem Telefon auf: Mit einem solchen Code melden Sie sich an, wenn Sie Ihr Telefon verloren haben. Jeder Code funktioniert einmal. Mit **Codes kopieren** übernehmen Sie alle auf einmal. Klicken Sie danach auf **Weiter**.
 - Sind die Codes fast aufgebraucht oder verloren? Mit **Neue Wiederherstellungscodes** erhalten Sie eine neue Reihe; die alten funktionieren dann nicht mehr.
 - Sie können sie hier später wieder ausschalten; dafür fragt der Bildschirm zuerst Ihr **Passwort**.
 
