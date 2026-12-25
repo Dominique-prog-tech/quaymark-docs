@@ -68,6 +68,16 @@ En bas du menu, **Administration** ouvre tous les paramètres du bureau, sous fo
 - **Corbeille** (groupe Données) : ce que vous supprimez s'y trouve. Cherchez la ligne et cliquez sur **Restaurer** pour la remettre en place. Par défaut, seul l'administrateur du bureau voit cette tuile.
 - **Journal d'audit** (groupe Données) : qui a fait quoi et quand.
 
+## Collaborateurs
+
+Quand quelqu'un quitte votre bureau, vous suspendez vous-même son accès en tant qu'administrateur : **Administration**, groupe Accès, **Collaborateurs**.
+
+- Faites-lui d'abord envoyer le contenu de son **application de terrain** : ce qui s'y trouve encore après la suspension n'arrive plus.
+- Cliquez sur sa ligne sur **Suspendre l'accès**. La connexion et l'application de terrain ne fonctionnent plus tout de suite. Si la personne est déjà connectée dans le navigateur, sa session se ferme dans les cinq minutes.
+- Ses dossiers, ses tâches et son planning restent à son nom. Attribuez-les ensuite à un collègue.
+- Avec **Autoriser à nouveau**, il peut revenir, avec le même mot de passe et les mêmes rôles.
+- Vous ne pouvez suspendre ni votre propre accès, ni celui du dernier administrateur. Un nouveau collaborateur ou une nouvelle vérification en deux étapes se demande à ADM Concept.
+
 ## Portail client
 
 **Portail client**, juste au-dessus de Déconnexion, ouvre dans un nouvel onglet votre portail chez ADM Concept : les factures de votre abonnement, vos tickets et les annonces de Quaymark. C'est autre chose que le **portail des donneurs d'ordre**, où vos donneurs d'ordre suivent leurs dossiers.

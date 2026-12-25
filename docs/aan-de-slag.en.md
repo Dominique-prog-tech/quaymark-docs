@@ -68,6 +68,16 @@ At the bottom of the menu, **Administration** opens all the firm's settings, as 
 - **Recycle bin** (Data group): what you delete is here. Find the row and click **Restore** to put it back. By default only the firm's administrator sees this tile.
 - **Audit log** (Data group): who did what and when.
 
+## Staff
+
+When someone leaves your firm, you as administrator suspend their access yourself: **Administration**, Access group, **Staff**.
+
+- First have them send what is on their **field app**: anything still on it after access is suspended no longer arrives.
+- Click **Suspend access** on their row. Signing in and the field app stop working at once. Anyone already signed in in the browser is signed out within five minutes.
+- Their files, tasks and planning stay under their name. Assign them to a colleague afterwards.
+- With **Allow again** they can come back in, with the same password and the same roles.
+- You cannot suspend your own access, nor that of the last administrator. Ask ADM Concept for a new staff member or a new two-step verification.
+
 ## Customer portal
 
 **Customer portal**, just above Sign out, opens your portal at ADM Concept in a new tab: the invoices of your subscription, your tickets and the Quaymark announcements. It is not the same as the **principal portal**, where your principals follow their files.

@@ -68,6 +68,16 @@ Unten im Menü öffnet **Verwaltung** alle Einstellungen des Büros, als Kacheln
 - **Papierkorb** (Gruppe Daten): Was Sie löschen, steht hier. Suchen Sie die Zeile und klicken Sie auf **Wiederherstellen**, um sie zurückzuholen. Standardmäßig sieht nur der Administrator des Büros diese Kachel.
 - **Aktionsprotokoll** (Gruppe Daten): wer was wann getan hat.
 
+## Mitarbeiter
+
+Verlässt jemand Ihr Büro, sperren Sie als Administrator den Zugang selbst: **Verwaltung**, Gruppe Zugang, **Mitarbeiter**.
+
+- Lassen Sie zuerst die **Außendienst-App** senden, was noch darauf steht: Nach der Sperre kommt es nicht mehr an.
+- Klicken Sie in der Zeile auf **Zugang sperren**. Die Anmeldung und die Außendienst-App funktionieren sofort nicht mehr. Wer zu diesem Zeitpunkt schon im Browser angemeldet ist, wird innerhalb von fünf Minuten abgemeldet.
+- Akten, Aufgaben und Planung bleiben auf dem Namen der Person. Weisen Sie sie danach einem Kollegen zu.
+- Mit **Wieder zulassen** kann die Person zurückkehren, mit demselben Passwort und denselben Rollen.
+- Ihren eigenen Zugang und den des letzten Administrators können Sie nicht sperren. Einen neuen Mitarbeiter oder eine neue Zwei-Faktor-Authentifizierung fragen Sie bei ADM Concept an.
+
 ## Kundenportal
 
 **Kundenportal**, direkt über Abmelden, öffnet in einem neuen Browser-Tab Ihr Portal bei ADM Concept: die Rechnungen Ihres Abonnements, Ihre Tickets und die Ankündigungen von Quaymark. Es ist etwas anderes als das **Auftraggeberportal**, in dem Ihre Auftraggeber ihre Akten verfolgen.

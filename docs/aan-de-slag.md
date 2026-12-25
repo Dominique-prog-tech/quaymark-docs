@@ -68,6 +68,16 @@ Onderaan het menu opent **Platformbeheer** alle instellingen van het bureau, als
 - **Prullenbak** (groep Gegevens): wat u verwijdert, staat hier. Zoek de rij en klik op **Herstellen** om ze terug te zetten. Standaard ziet enkel de beheerder van het bureau deze tegel.
 - **Actielogboek** (groep Gegevens): wie wat wanneer gedaan heeft.
 
+## Medewerkers
+
+Gaat iemand weg bij uw bureau, dan zet u als beheerder zelf zijn toegang stop: **Platformbeheer**, groep Toegang, **Medewerkers**.
+
+- Laat hem eerst zijn **veldapp** versturen: wat er na het stopzetten nog op staat, komt niet meer binnen.
+- Klik op zijn rij op **Toegang stopzetten**. Aanmelden en de veldapp werken meteen niet meer. Wie op dat moment al in de browser aangemeld is, valt er binnen vijf minuten uit.
+- Zijn dossiers, taken en planning blijven op zijn naam staan. Wijs ze daarna toe aan een collega.
+- Met **Weer toelaten** kan hij opnieuw binnen, met hetzelfde wachtwoord en dezelfde rollen.
+- Uw eigen toegang kunt u niet stopzetten, en die van de laatste beheerder ook niet. Een nieuwe medewerker of een nieuwe tweestapsverificatie vraagt u aan ADM Concept.
+
 ## Klantenportaal
 
 **Klantenportaal**, pal boven Afmelden, opent in een nieuw tabblad uw portaal bij ADM Concept: de facturen van uw abonnement, uw tickets en de aankondigingen van Quaymark. Het is iets anders dan het **opdrachtgeversportaal**, waarin uw opdrachtgevers hun dossiers volgen.
