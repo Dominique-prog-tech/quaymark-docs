@@ -114,6 +114,8 @@ Is er geen koers (de ECB-koers is even niet beschikbaar), dan geeft Quaymark de 
 
 Een fout op een uitgegeven factuur zet u recht met **Creditnota maken**. Er komt een klad-creditnota voor het volledige bedrag. Pas na het uitgeven van de creditnota is de factuur gecrediteerd, en komen haar prestaties en kosten weer vrij voor een nieuwe factuur.
 
+De creditnota krijgt de datum van vandaag. U kunt die wijzigen, maar niet naar een dag vóór de datum van de factuur. Dezelfde dag mag.
+
 ## Een losse factuur
 
 Met **Nieuwe factuur** in de lijst maakt u een factuur zonder tijd of kosten, bijvoorbeeld voor een voorschot.

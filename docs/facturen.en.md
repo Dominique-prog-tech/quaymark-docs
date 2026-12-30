@@ -114,6 +114,8 @@ Without a rate (the ECB rate is temporarily unavailable), Quaymark does not issu
 
 An error on an issued invoice is corrected with **Create credit note**. A draft credit note is created for the full amount. Only once it is issued is the invoice credited, and are its time entries and expenses released for a new invoice.
 
+The credit note is dated today. You can change the date, but not to a day before the date of the invoice. The same day is allowed.
+
 ## A separate invoice
 
 **New invoice** in the list creates an invoice without time or expenses, for example for an advance.

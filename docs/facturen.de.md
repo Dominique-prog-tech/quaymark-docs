@@ -114,6 +114,8 @@ Ohne Kurs (der EZB-Kurs ist vorübergehend nicht verfügbar) stellt Quaymark die
 
 Einen Fehler auf einer ausgestellten Rechnung berichtigen Sie mit **Rechnungskorrektur erstellen**. Es entsteht ein Entwurf über den vollen Betrag. Erst nach dessen Ausstellung ist die Rechnung storniert, und ihre Leistungen und Kosten werden für eine neue Rechnung wieder frei.
 
+Die Rechnungskorrektur erhält das heutige Datum. Sie können es ändern, aber nicht auf einen Tag vor dem Rechnungsdatum. Derselbe Tag ist erlaubt.
+
 ## Eine separate Rechnung
 
 **Neue Rechnung** in der Liste erstellt eine Rechnung ohne Zeit oder Kosten, zum Beispiel für eine Anzahlung.

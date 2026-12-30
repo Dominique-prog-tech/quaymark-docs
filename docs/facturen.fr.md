@@ -114,6 +114,8 @@ Sans taux (le taux de la BCE est momentanément indisponible), Quaymark n'émet 
 
 Une erreur sur une facture émise se corrige avec **Créer une note de crédit**. Un brouillon de note de crédit est créé pour le montant total. Ce n'est qu'après son émission que la facture est créditée et que ses prestations et frais sont libérés pour une nouvelle facture.
 
+La note de crédit porte la date d'aujourd'hui. Vous pouvez la modifier, mais pas choisir un jour antérieur à la date de la facture. Le même jour est accepté.
+
 ## Une facture indépendante
 
 **Nouvelle facture** dans la liste crée une facture sans temps ni frais, par exemple pour un acompte.
