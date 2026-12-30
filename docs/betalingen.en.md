@@ -20,7 +20,7 @@ Quaymark fetches the transactions when the screen opens, at most every five minu
 
 ## Automatic matching
 
-If the structured reference of an invoice is in the transaction and the amount is exactly what is outstanding on that invoice, the invoice is paid immediately. The invoice then shows **Fully paid**, with the payment underneath.
+If the structured reference of an invoice is in the transaction and the amount is exactly what is outstanding on that invoice, the invoice is paid immediately. The invoice then shows **Fully paid**, with the payment underneath. If you already recorded the same amount by hand on that invoice, Quaymark does not match by itself: the transaction is then under **To process**.
 
 ## To process
 
@@ -29,6 +29,7 @@ The receipts that are not fully matched yet. If you match only part of one, the 
 - the reference matches, but the amount does not (a partial payment, or paid too much);
 - the invoice number is in the text of the transfer;
 - the amount is exactly the balance of one invoice of a customer with that name;
+- the same amount has already been recorded by hand on that invoice. If it is the same payment, choose **Set aside**. If it is a second payment, choose **Match**; the window reminds you once more;
 - the reference points to an invoice in another currency. Matching is then not possible: record the payment on that invoice with **Record payment**, in the invoice currency, and then set the transaction aside.
 
 **Match** allocates the transaction to the chosen invoice. You can also allocate part of the amount and the rest to another invoice. Matching only works with an invoice in the same currency as the transaction; the **Currency** column shows it. **Set aside** removes a transaction that is not a customer payment, for example a refund or a transfer between your own accounts. Quaymark asks first. With **Also show items set aside** you see it again, and **Restore** puts it back under To process.
@@ -38,6 +39,8 @@ The receipts that are not fully matched yet. If you match only part of one, the 
 The issued invoices with a balance, oldest due date first, with the status (**Open** or **Overdue**, as in the [Invoices](facturen.md) list) and the days overdue for an overdue invoice. A credit note on an invoice counts in the balance.
 
 **Record payment** is for a payment not in the bank feed: cash, another account or set off. Say under **Note** how it was paid.
+
+If a colleague recorded something on the same invoice in the meantime, Quaymark saves nothing and the window shows the new balance. What you typed stays. Check whether it is the same payment: if so, choose **Cancel**; if not, save again. **Match** works the same way.
 
 ## Reminders
 
@@ -52,6 +55,8 @@ The **Reminder** column shows the last step, with the date, the address and the 
 ## Processed
 
 The matched payments, with the customer, the currency, the note and who matched them. A double-click opens the invoice. With more than 200, the list shows the latest 200 and the title says so. **Undo** reverses a wrong match: the payment no longer counts and the transaction returns under To process. The payment stays on record, with who undid it.
+
+Is the same payment on an invoice twice? Search for the invoice number under **Processed** and choose **Undo** for the payment entered by hand. Leave the one that came from the bank.
 
 ## See also
 

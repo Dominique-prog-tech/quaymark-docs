@@ -20,7 +20,7 @@ Quaymark haalt de verrichtingen op bij het openen van het scherm, hoogstens om d
 
 ## Automatisch afpunten
 
-Staat de gestructureerde mededeling van een factuur in de verrichting, en is het bedrag precies wat er van die factuur openstaat, dan is de factuur meteen betaald. Op de factuur staat dan **Volledig betaald**, met de betaling eronder.
+Staat de gestructureerde mededeling van een factuur in de verrichting, en is het bedrag precies wat er van die factuur openstaat, dan is de factuur meteen betaald. Op de factuur staat dan **Volledig betaald**, met de betaling eronder. Boekte u hetzelfde bedrag al met de hand op die factuur, dan punt Quaymark niet vanzelf af: de verrichting staat dan onder **Te verwerken**.
 
 ## Te verwerken
 
@@ -29,6 +29,7 @@ De ontvangsten die nog niet volledig afgepunt zijn. Punt u maar een deel af, dan
 - de mededeling klopt, maar het bedrag niet (een deelbetaling, of te veel betaald);
 - het factuurnummer staat in de tekst van de overschrijving;
 - het bedrag is precies het saldo van één factuur van een klant met die naam;
+- hetzelfde bedrag is al met de hand geboekt op die factuur. Is het dezelfde betaling, kies dan **Opzij zetten**. Is het een tweede betaling, kies dan **Koppelen**; het venster herinnert u er nog eens aan;
 - de mededeling wijst een factuur in een andere munt aan. Koppelen kan dan niet: registreer de betaling op die factuur met **Betaling registreren**, in de munt van de factuur, en zet de verrichting daarna opzij.
 
 **Koppelen** punt de verrichting af op de gekozen factuur. U kunt ook een deel van het bedrag afpunten en de rest op een andere factuur. Koppelen kan enkel met een factuur in dezelfde munt als de verrichting; de kolom **Munt** toont ze. **Opzij zetten** haalt een verrichting weg die geen betaling van een klant is, bijvoorbeeld een terugbetaling of een overboeking tussen eigen rekeningen. Quaymark vraagt eerst. Met **Ook opzijgezette tonen** ziet u ze terug, en **Terugzetten** brengt ze terug onder Te verwerken.
@@ -38,6 +39,8 @@ De ontvangsten die nog niet volledig afgepunt zijn. Punt u maar een deel af, dan
 De uitgegeven facturen met een saldo, de oudste vervaldag eerst, met de status (**Open** of **Vervallen**, zoals in de lijst [Facturen](facturen.md)) en de dagen te laat bij een vervallen factuur. Een creditnota op een factuur telt mee in het saldo.
 
 **Betaling registreren** is voor een betaling die niet in de bankfeed staat: contant, op een andere rekening of verrekend. Zeg bij **Opmerking** hoe er betaald werd.
+
+Boekte een collega intussen iets op dezelfde factuur, dan bewaart Quaymark niets en toont het venster het nieuwe saldo. Wat u typte, blijft staan. Kijk na of het dezelfde betaling is: zo ja, kies **Annuleren**; zo nee, bewaar opnieuw. Bij **Koppelen** werkt het net zo.
 
 ## Herinneringen
 
@@ -52,6 +55,8 @@ In de kolom **Herinnering** staat de laatste stap, met de datum, het adres en de
 ## Verwerkt
 
 De afgepunte betalingen, met de klant, de munt, de opmerking en wie ze afpuntte. Een dubbelklik opent de factuur. Zijn er meer dan 200, dan toont de lijst de laatste 200 en zegt de titel dat. **Ongedaan maken** zet een verkeerde koppeling terug: de betaling telt niet meer mee en de verrichting komt terug onder Te verwerken. De betaling blijft bewaard, met wie ze ongedaan maakte.
+
+Staat dezelfde betaling twee keer op een factuur? Zoek dan het factuurnummer onder **Verwerkt** en kies **Ongedaan maken** bij de betaling met de hand. Wat van de bank komt, laat u staan.
 
 ## Zie ook
 

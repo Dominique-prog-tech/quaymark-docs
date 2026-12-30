@@ -20,7 +20,7 @@ Quaymark ruft die Buchungen beim Öffnen der Seite ab, höchstens alle fünf Min
 
 ## Automatisch zuordnen
 
-Steht der strukturierte Verwendungszweck einer Rechnung in der Buchung und ist der Betrag genau der offene Betrag dieser Rechnung, ist die Rechnung sofort bezahlt. Auf der Rechnung steht dann **Vollständig bezahlt**, mit der Zahlung darunter.
+Steht der strukturierte Verwendungszweck einer Rechnung in der Buchung und ist der Betrag genau der offene Betrag dieser Rechnung, ist die Rechnung sofort bezahlt. Auf der Rechnung steht dann **Vollständig bezahlt**, mit der Zahlung darunter. Haben Sie denselben Betrag bereits von Hand auf dieser Rechnung gebucht, ordnet Quaymark nicht von selbst zu: Die Buchung steht dann unter **Zu bearbeiten**.
 
 ## Zu bearbeiten
 
@@ -29,6 +29,7 @@ Die Eingänge, die noch nicht vollständig zugeordnet sind. Ordnen Sie nur einen
 - der Verwendungszweck stimmt, der Betrag aber nicht (eine Teilzahlung oder zu viel bezahlt);
 - die Rechnungsnummer steht im Text der Überweisung;
 - der Betrag ist genau der Saldo einer einzigen Rechnung eines Kunden mit diesem Namen;
+- derselbe Betrag ist bereits von Hand auf dieser Rechnung gebucht. Ist es dieselbe Zahlung, wählen Sie **Beiseitelegen**. Ist es eine zweite Zahlung, wählen Sie **Zuordnen**; das Fenster erinnert Sie noch einmal daran;
 - der Verwendungszweck weist auf eine Rechnung in einer anderen Währung. Zuordnen geht dann nicht: Erfassen Sie die Zahlung auf dieser Rechnung mit **Zahlung erfassen**, in der Rechnungswährung, und legen Sie die Buchung danach beiseite.
 
 **Zuordnen** verbucht die Buchung auf die gewählte Rechnung. Sie können auch einen Teil des Betrags zuordnen und den Rest einer anderen Rechnung. Zuordnen geht nur mit einer Rechnung in derselben Währung wie die Buchung; die Spalte **Währung** zeigt sie. **Beiseitelegen** entfernt eine Buchung, die keine Kundenzahlung ist, zum Beispiel eine Rückzahlung oder eine Überweisung zwischen eigenen Konten. Quaymark fragt zuerst. Mit **Auch beiseitegelegte anzeigen** sehen Sie sie wieder, und **Zurückholen** bringt sie zurück unter Zu bearbeiten.
@@ -38,6 +39,8 @@ Die Eingänge, die noch nicht vollständig zugeordnet sind. Ordnen Sie nur einen
 Die ausgestellten Rechnungen mit einem Saldo, die älteste Fälligkeit zuerst, mit dem Status (**Offen** oder **Überfällig**, wie in der Liste [Rechnungen](facturen.md)) und den Tagen Verzug bei einer überfälligen Rechnung. Eine Rechnungskorrektur zu einer Rechnung zählt im Saldo mit.
 
 **Zahlung erfassen** ist für eine Zahlung, die nicht im Bankfeed steht: bar, auf ein anderes Konto oder verrechnet. Geben Sie unter **Bemerkung** an, wie bezahlt wurde.
+
+Hat jemand anders inzwischen etwas auf derselben Rechnung gebucht, speichert Quaymark nichts und das Fenster zeigt den neuen Saldo. Ihre Eingaben bleiben stehen. Prüfen Sie, ob es dieselbe Zahlung ist: Wenn ja, wählen Sie **Abbrechen**; wenn nein, speichern Sie erneut. Bei **Zuordnen** ist es genauso.
 
 ## Erinnerungen
 
@@ -52,6 +55,8 @@ Die Spalte **Erinnerung** zeigt die letzte Stufe, mit Datum, Adresse und dem Sta
 ## Bearbeitet
 
 Die zugeordneten Zahlungen, mit dem Kunden, der Währung, der Bemerkung und dem Namen der Person, die sie zugeordnet hat. Ein Doppelklick öffnet die Rechnung. Bei mehr als 200 zeigt die Liste die letzten 200, und der Titel sagt das. **Rückgängig machen** macht eine falsche Zuordnung rückgängig: Die Zahlung zählt nicht mehr und die Buchung erscheint wieder unter Zu bearbeiten. Die Zahlung bleibt gespeichert, mit dem Namen der Person, die sie rückgängig gemacht hat.
+
+Steht dieselbe Zahlung zweimal auf einer Rechnung? Suchen Sie die Rechnungsnummer unter **Bearbeitet** und wählen Sie **Rückgängig machen** bei der von Hand erfassten Zahlung. Die Zahlung von der Bank lassen Sie stehen.
 
 ## Siehe auch
 
