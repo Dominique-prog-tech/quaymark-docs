@@ -32,7 +32,7 @@ Een nieuw schip zonder IMO- of ENI-nummer houdt de offerte tegen: de opdrachtgev
 
 ## Opnieuw mailen
 
-Vertrekt de mail niet, dan zegt Quaymark waarom, bijvoorbeeld een fout e-mailadres. Kaatst hij terug, dan ziet u dat op de offerte. De offerte ligt dan wel vast, met haar nummer en haar PDF. Bij een verstuurde offerte die nog geldig is, staat de knop **Opnieuw mailen**. Gebruik hem ook als de opdrachtgever de mail kwijt is.
+Vertrekt de mail niet, dan zegt Quaymark waarom, bijvoorbeeld een fout e-mailadres. Kaatst hij terug, dan ziet u dat op de offerte. De offerte ligt dan wel vast, met haar nummer en haar PDF. Bij een verstuurde offerte die nog geldig is, staat de knop **Opnieuw mailen**. Gebruik hem ook als de opdrachtgever de mail kwijt is. Is het niet zeker of de mail vertrok, mail dan opnieuw naar hetzelfde adres: was hij al vertrokken, dan krijgt de opdrachtgever geen tweede.
 
 1. Klik op **Opnieuw mailen**.
 2. Kijk het adres bij **Aan** na en verbeter het zo nodig. Quaymark vult het e-mailadres van de opdrachtgever in.

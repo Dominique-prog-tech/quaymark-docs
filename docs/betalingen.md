@@ -52,6 +52,8 @@ De mail gaat via ADM One, in de taal van de factuur, met de factuur als PDF, het
 
 In de kolom **Herinnering** staat de laatste stap, met de datum, het adres en de stand bij de ontvanger, bijvoorbeeld **Afgeleverd** of **Teruggekaatst**. De mail staat ook op de relatie, onder **Journaal**, tabblad **Mails**.
 
+Antwoordt ADM One niet, dan is het niet zeker of de herinnering vertrok en blijft de knop staan. Open het venster later opnieuw: het noemt de vorige poging en stelt hetzelfde adres voor. Verstuurt u naar dat adres, dan krijgt de klant de mail geen tweede keer. Zegt het venster dat de herinnering al vertrok, dan bewaart **Verzenden** enkel de stap.
+
 ## Verwerkt
 
 De afgepunte betalingen, met de klant, de munt, de opmerking en wie ze afpuntte. Een dubbelklik opent de factuur. Zijn er meer dan 200, dan toont de lijst de laatste 200 en zegt de titel dat. **Ongedaan maken** zet een verkeerde koppeling terug: de betaling telt niet meer mee en de verrichting komt terug onder Te verwerken. De betaling blijft bewaard, met wie ze ongedaan maakte.

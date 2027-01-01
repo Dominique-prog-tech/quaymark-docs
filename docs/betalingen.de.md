@@ -52,6 +52,8 @@ Die E-Mail geht über ADM One, in der Sprache der Rechnung, mit der Rechnung als
 
 Die Spalte **Erinnerung** zeigt die letzte Stufe, mit Datum, Adresse und dem Stand beim Empfänger, zum Beispiel **Zugestellt** oder **Abgewiesen**. Die E-Mail steht auch beim Geschäftspartner, unter **Journal**, Registerkarte **E-Mails**.
 
+Antwortet ADM One nicht, ist es nicht sicher, ob die Erinnerung gesendet wurde, und die Schaltfläche bleibt stehen. Öffnen Sie das Fenster später erneut: Es nennt den vorigen Versuch und schlägt dieselbe Adresse vor. Senden Sie an diese Adresse, erhält der Kunde die E-Mail kein zweites Mal. Sagt das Fenster, dass die Erinnerung schon gesendet wurde, speichert **Senden** nur den Schritt.
+
 ## Bearbeitet
 
 Die zugeordneten Zahlungen, mit dem Kunden, der Währung, der Bemerkung und dem Namen der Person, die sie zugeordnet hat. Ein Doppelklick öffnet die Rechnung. Bei mehr als 200 zeigt die Liste die letzten 200, und der Titel sagt das. **Rückgängig machen** macht eine falsche Zuordnung rückgängig: Die Zahlung zählt nicht mehr und die Buchung erscheint wieder unter Zu bearbeiten. Die Zahlung bleibt gespeichert, mit dem Namen der Person, die sie rückgängig gemacht hat.

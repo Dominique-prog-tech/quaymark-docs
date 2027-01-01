@@ -85,6 +85,8 @@ Le PDF est joint, avec un court texte dans la langue de la facture : le numéro 
 
 Chaque e-mail reste dans le bloc, avec l'adresse et le statut chez le destinataire : par exemple **Envoyé**, **Remis** ou **Rejeté**. S'il est rejeté, l'e-mail n'est pas arrivé : vérifiez l'adresse et renvoyez-le.
 
+S'il n'est **pas certain** qu'un e-mail soit parti, parce qu'ADM One n'a pas répondu ou que Quaymark a redémarré pendant l'envoi, le bloc vous avertit. Renvoyez-le à la même adresse : s'il était déjà parti, le client n'en reçoit pas un deuxième. À une autre adresse, c'est un nouvel e-mail. Si vous n'avez pas besoin de le savoir, par exemple parce que l'adresse était erronée, cliquez sur **Fermer l'avertissement**. L'e-mail reste dans la liste avec la mention **Envoi incertain**.
+
 Une version d'essai n'envoie pas d'e-mail à l'extérieur ; la fenêtre le signale alors.
 
 ## Envoyer via Peppol
@@ -96,6 +98,7 @@ Chaque tentative figure dans le bloc **Peppol** de la facture :
 - **Acceptée** : la facture est partie. **Demander le statut** indique si elle a été livrée.
 - **Refusée** : la raison est indiquée. Corrigez-la et renvoyez.
 - **Inconnu** : pas de réponse claire. La facture est peut-être partie. Demandez le statut, ou renvoyez sans crainte : la même facture ne part pas deux fois.
+- **Pas certain qu'elle soit partie** : ADM One n'a pas répondu, ou Quaymark a redémarré pendant l'envoi. Cliquez à nouveau sur **Envoyer via Peppol** et choisissez **Présenter à nouveau**. Si la facture était déjà partie, elle ne part pas une deuxième fois et vous le voyez dans le bloc.
 
 Si le client n'est pas sur Peppol, envoyez la facture [par e-mail](#envoyer-par-e-mail).
 

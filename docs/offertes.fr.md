@@ -32,7 +32,7 @@ Un nouveau navire sans numéro OMI ou ENI bloque l'offre : le donneur d'ordre pe
 
 ## Renvoyer par e-mail
 
-Si l'e-mail ne part pas, Quaymark indique pourquoi, par exemple une adresse e-mail erronée. S'il est rejeté, vous le voyez sur l'offre. L'offre est alors bien figée, avec son numéro et son PDF. Pour une offre envoyée et encore valable, le bouton **Renvoyer par e-mail** est affiché. Utilisez-le aussi si le donneur d'ordre a perdu l'e-mail.
+Si l'e-mail ne part pas, Quaymark indique pourquoi, par exemple une adresse e-mail erronée. S'il est rejeté, vous le voyez sur l'offre. L'offre est alors bien figée, avec son numéro et son PDF. Pour une offre envoyée et encore valable, le bouton **Renvoyer par e-mail** est affiché. Utilisez-le aussi si le donneur d'ordre a perdu l'e-mail. S'il n'est pas certain que l'e-mail soit parti, renvoyez-le à la même adresse : s'il était déjà parti, le donneur d'ordre n'en reçoit pas un deuxième.
 
 1. Cliquez sur **Renvoyer par e-mail**.
 2. Vérifiez l'adresse sous **À** et corrigez-la si nécessaire. Quaymark remplit l'adresse e-mail du donneur d'ordre.

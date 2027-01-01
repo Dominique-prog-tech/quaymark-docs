@@ -52,6 +52,8 @@ L'e-mail part via ADM One, dans la langue de la facture, avec la facture en PDF,
 
 La colonne **Rappel** montre la dernière étape, avec la date, l'adresse et le statut chez le destinataire, par exemple **Remis** ou **Rejeté**. L'e-mail figure aussi sur la relation, sous **Journal**, onglet **E-mails**.
 
+Si ADM One ne répond pas, il n'est pas certain que le rappel soit parti et le bouton reste affiché. Rouvrez la fenêtre plus tard : elle mentionne la tentative précédente et propose la même adresse. Si vous envoyez à cette adresse, le client ne reçoit pas l'e-mail une deuxième fois. Si la fenêtre indique que le rappel est déjà parti, **Envoyer** enregistre seulement l'étape.
+
 ## Traité
 
 Les paiements lettrés, avec le client, la devise, la remarque et le nom de la personne qui les a lettrés. Un double-clic ouvre la facture. Au-delà de 200, la liste affiche les 200 derniers et le titre le dit. **Défaire le lettrage** corrige un mauvais lettrage : le paiement ne compte plus et l'opération revient sous À traiter. Le paiement reste conservé, avec le nom de la personne qui l'a défait.

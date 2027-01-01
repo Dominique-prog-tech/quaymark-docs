@@ -85,6 +85,8 @@ De PDF gaat als bijlage mee, met een korte tekst in de taal van de factuur: het 
 
 Elke mail blijft in het blok staan, met het adres en de stand bij de ontvanger: bijvoorbeeld **Verstuurd**, **Afgeleverd** of **Teruggekaatst**. Bij teruggekaatst kwam de mail niet aan: kijk het adres na en verstuur opnieuw.
 
+Is het **niet zeker** of een mail vertrok, omdat ADM One niet antwoordde of Quaymark herstartte tijdens het versturen, dan waarschuwt het blok. Verstuur opnieuw naar hetzelfde adres: was de mail al vertrokken, dan krijgt de klant geen tweede. Naar een ander adres is het een nieuwe mail. Hoeft u het niet meer te weten, bijvoorbeeld omdat het adres fout was, klik dan op **Waarschuwing afsluiten**. De mail blijft in de lijst staan als **Niet zeker verstuurd**.
+
 Een proefversie mailt niet naar buiten; het venster zegt het dan.
 
 ## Versturen via Peppol
@@ -96,6 +98,7 @@ Elke poging staat in het blok **Peppol** van de factuur:
 - **Aanvaard**: de factuur is vertrokken. Met **Status opvragen** ziet u of ze afgeleverd is.
 - **Geweigerd**: de reden staat erbij. Zet ze recht en verstuur opnieuw.
 - **Onbekend**: er kwam geen duidelijk antwoord. De factuur kan vertrokken zijn. Vraag de status op, of verstuur gerust opnieuw: dezelfde factuur vertrekt geen twee keer.
+- **Niet zeker of ze vertrok**: er kwam geen antwoord van ADM One, of Quaymark herstartte tijdens het versturen. Klik opnieuw op **Via Peppol versturen** en kies **Opnieuw aanbieden**. Was de factuur al vertrokken, dan vertrekt ze geen tweede keer en ziet u dat in het blok.
 
 Staat de klant niet op Peppol, verstuur de factuur dan [per mail](#versturen-per-mail).
 

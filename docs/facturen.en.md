@@ -85,6 +85,8 @@ The PDF goes along as an attachment, with a short text in the language of the in
 
 Every email stays in the block, with the address and its status at the recipient: for example **Sent**, **Delivered** or **Bounced**. If it bounced, the email did not arrive: check the address and send it again.
 
+If it is **not certain** whether an email was sent, because ADM One did not answer or Quaymark restarted while sending, the block warns you. Send it again to the same address: if the email had already been sent, the customer does not get a second one. To another address it is a new email. If you do not need to know, for example because the address was wrong, click **Dismiss the warning**. The email stays in the list as **Not certain if sent**.
+
 A trial version does not email outside the firm; the window then says so.
 
 ## Sending via Peppol
@@ -96,6 +98,7 @@ Every attempt is listed in the **Peppol** block of the invoice:
 - **Accepted**: the invoice has been sent. **Check status** shows whether it was delivered.
 - **Refused**: the reason is shown. Correct it and send again.
 - **Unknown**: no clear answer came back. The invoice may have been sent. Check the status, or simply send again: the same invoice is never sent twice.
+- **Not certain whether it was sent**: ADM One did not answer, or Quaymark restarted while sending. Click **Send via Peppol** again and choose **Submit again**. If the invoice had already been sent, it is not sent a second time and you see that in the block.
 
 If the customer is not on Peppol, send the invoice [by email](#sending-by-email).
 

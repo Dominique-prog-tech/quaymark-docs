@@ -32,7 +32,7 @@ Ein neues Schiff ohne IMO- oder ENI-Nummer hält das Angebot auf: Der Auftraggeb
 
 ## Erneut mailen
 
-Geht die E-Mail nicht hinaus, sagt Quaymark warum, zum Beispiel wegen einer falschen E-Mail-Adresse. Wird sie abgewiesen, sehen Sie das im Angebot. Das Angebot ist dann trotzdem fest, mit seiner Nummer und seinem PDF. Bei einem gesendeten, noch gültigen Angebot steht die Schaltfläche **Erneut mailen**. Verwenden Sie sie auch, wenn der Auftraggeber die E-Mail verloren hat.
+Geht die E-Mail nicht hinaus, sagt Quaymark warum, zum Beispiel wegen einer falschen E-Mail-Adresse. Wird sie abgewiesen, sehen Sie das im Angebot. Das Angebot ist dann trotzdem fest, mit seiner Nummer und seinem PDF. Bei einem gesendeten, noch gültigen Angebot steht die Schaltfläche **Erneut mailen**. Verwenden Sie sie auch, wenn der Auftraggeber die E-Mail verloren hat. Ist es nicht sicher, ob die E-Mail gesendet wurde, mailen Sie erneut an dieselbe Adresse: War sie schon gesendet, erhält der Auftraggeber keine zweite.
 
 1. Klicken Sie auf **Erneut mailen**.
 2. Prüfen Sie die Adresse bei **An** und korrigieren Sie sie bei Bedarf. Quaymark trägt die E-Mail-Adresse des Auftraggebers ein.

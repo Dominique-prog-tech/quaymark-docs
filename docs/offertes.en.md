@@ -32,7 +32,7 @@ A new vessel without an IMO or ENI number stops the quotation: the principal can
 
 ## Email again
 
-If the email does not go out, Quaymark tells you why, for example a wrong email address. If it bounces, you see that on the quotation. The quotation itself can no longer be changed, and has its number and its PDF. A quotation that was sent and is still valid has the **Email again** button. Use it too if the principal has lost the email.
+If the email does not go out, Quaymark tells you why, for example a wrong email address. If it bounces, you see that on the quotation. The quotation itself can no longer be changed, and has its number and its PDF. A quotation that was sent and is still valid has the **Email again** button. Use it too if the principal has lost the email. If it is not certain whether the email was sent, email it again to the same address: if it had already been sent, the principal does not get a second one.
 
 1. Click **Email again**.
 2. Check the address under **To** and correct it if needed. Quaymark fills in the principal's email address.

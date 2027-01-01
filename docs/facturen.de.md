@@ -85,6 +85,8 @@ Das PDF wird angehängt, mit einem kurzen Text in der Sprache der Rechnung: Numm
 
 Jede E-Mail bleibt im Block stehen, mit der Adresse und dem Stand beim Empfänger: zum Beispiel **Versendet**, **Zugestellt** oder **Abgewiesen**. Wurde sie abgewiesen, kam die E-Mail nicht an: Prüfen Sie die Adresse und senden Sie sie erneut.
 
+Ist es **nicht sicher**, ob eine E-Mail gesendet wurde, weil ADM One nicht geantwortet hat oder Quaymark während des Sendens neu gestartet wurde, warnt der Block. Senden Sie sie erneut an dieselbe Adresse: War sie schon gesendet, erhält der Kunde keine zweite. An eine andere Adresse ist es eine neue E-Mail. Müssen Sie es nicht wissen, zum Beispiel weil die Adresse falsch war, klicken Sie auf **Warnung schließen**. Die E-Mail bleibt in der Liste als **Versand unsicher** stehen.
+
 Eine Testversion mailt nicht nach außen; das Fenster sagt es dann.
 
 ## Über Peppol senden
@@ -96,6 +98,7 @@ Jeder Versuch steht im Block **Peppol** der Rechnung:
 - **Angenommen**: Die Rechnung ist verschickt. **Status abfragen** zeigt, ob sie zugestellt wurde.
 - **Abgelehnt**: Der Grund steht dabei. Beheben Sie ihn und senden Sie erneut.
 - **Unbekannt**: Es kam keine klare Antwort. Die Rechnung ist vielleicht verschickt. Fragen Sie den Status ab oder senden Sie einfach erneut: Dieselbe Rechnung geht nie zweimal raus.
+- **Nicht sicher, ob gesendet**: ADM One hat nicht geantwortet, oder Quaymark wurde während des Sendens neu gestartet. Klicken Sie erneut auf **Über Peppol senden** und wählen Sie **Erneut anbieten**. War die Rechnung schon gesendet, geht sie kein zweites Mal raus, und Sie sehen das im Block.
 
 Ist der Kunde nicht bei Peppol, senden Sie die Rechnung [per E-Mail](#per-e-mail-senden).
 

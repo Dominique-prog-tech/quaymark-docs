@@ -52,6 +52,8 @@ The email goes through ADM One, in the language of the invoice, with the invoice
 
 The **Reminder** column shows the last step, with the date, the address and the status at the recipient, for example **Delivered** or **Bounced**. The email is also on the contact, under **Journal**, **Emails** tab.
 
+If ADM One does not answer, it is not certain whether the reminder was sent and the button stays. Open the window again later: it mentions the previous attempt and suggests the same address. If you send to that address, the customer does not get the email a second time. If the window says the reminder was already sent, **Send** only saves the step.
+
 ## Processed
 
 The matched payments, with the customer, the currency, the note and who matched them. A double-click opens the invoice. With more than 200, the list shows the latest 200 and the title says so. **Undo** reverses a wrong match: the payment no longer counts and the transaction returns under To process. The payment stays on record, with who undid it.
