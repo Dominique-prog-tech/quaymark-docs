@@ -50,7 +50,7 @@ If you remove a line that came from the file, Quaymark asks what to do with it w
 - **Invoice later**: the work returns to [To invoice](#to-invoice) and to the next proposal for this file;
 - **Do not recharge**: the work no longer appears under To invoice. An expense is set to Do not recharge; time entries stay with this invoice.
 
-The **date of supply** is the day the work was delivered. An invoice from **Propose invoice** gets the last day of the time entries on it; without time entries the field stays empty. The date appears on the invoice and is sent along via Peppol.
+The **date of supply** is the day the work was delivered. An invoice from **Propose invoice** gets the last day of the time entries on it; without time entries the field stays empty. The date appears on the invoice and is sent along via Peppol. If the field is empty, Quaymark warns you on the draft, and before issuing and sending. Fill in the date before you issue the invoice; afterwards it is no longer possible. Leave the field empty for an advance payment.
 
 ![A Draft with Customer, Office, Lines and Add line](images/factuur-en.png "A draft invoice")
 

@@ -52,7 +52,7 @@ De mail gaat via ADM One, in de taal van de factuur, met de factuur als PDF, het
 
 In de kolom **Herinnering** staat de laatste stap, met de datum, het adres en de stand bij de ontvanger, bijvoorbeeld **Afgeleverd** of **Teruggekaatst**. De mail staat ook op de relatie, onder **Journaal**, tabblad **Mails**.
 
-Antwoordt ADM One niet, dan is het niet zeker of de herinnering vertrok en blijft de knop staan. Open het venster later opnieuw: het noemt de vorige poging en stelt hetzelfde adres voor. Verstuurt u naar dat adres, dan krijgt de klant de mail geen tweede keer. Zegt het venster dat de herinnering al vertrok, dan bewaart **Verzenden** enkel de stap.
+Antwoordt ADM One niet, dan is het niet zeker of de herinnering vertrok en blijft de knop staan. Open het venster later opnieuw: het noemt de vorige poging en stelt hetzelfde adres voor. Klik op **Verzenden**: Quaymark kijkt eerst bij ADM One na of de herinnering al vertrok. Is dat zo, dan bewaart het enkel de stap en krijgt de klant geen tweede mail. Kan ADM One dat niet zeggen, dan vertrekt er niets en probeert u het later opnieuw. Zegt het venster dat de herinnering al vertrok, dan bewaart **Verzenden** enkel de stap.
 
 ## Verwerkt
 

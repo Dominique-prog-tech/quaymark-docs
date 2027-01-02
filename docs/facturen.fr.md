@@ -50,7 +50,7 @@ Si vous retirez une ligne qui vient du dossier, Quaymark demande à l'enregistre
 - **Facturer plus tard** : le travail revient dans [À facturer](#a-facturer) et dans la prochaine proposition de ce dossier ;
 - **Ne pas refacturer** : le travail ne revient plus dans À facturer. Des frais passent sur Ne pas refacturer ; des prestations restent liées à cette facture.
 
-La **date de la prestation** est le jour où le travail a été fourni. Une facture issue de **Proposer une facture** reçoit le dernier jour des prestations qui y figurent ; sans prestations, le champ reste vide. La date figure sur la facture et est transmise via Peppol.
+La **date de la prestation** est le jour où le travail a été fourni. Une facture issue de **Proposer une facture** reçoit le dernier jour des prestations qui y figurent ; sans prestations, le champ reste vide. La date figure sur la facture et est transmise via Peppol. Si le champ est vide, Quaymark vous avertit sur le brouillon, puis avant l'émission et avant l'envoi. Complétez la date avant d'émettre la facture ; ensuite, ce n'est plus possible. Pour un acompte, laissez le champ vide.
 
 ![Un Brouillon avec Client, Site, Lignes et Ajouter une ligne](images/factuur-fr.png "Un brouillon de facture")
 

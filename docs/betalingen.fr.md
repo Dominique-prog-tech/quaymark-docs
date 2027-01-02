@@ -52,7 +52,7 @@ L'e-mail part via ADM One, dans la langue de la facture, avec la facture en PDF,
 
 La colonne **Rappel** montre la dernière étape, avec la date, l'adresse et le statut chez le destinataire, par exemple **Remis** ou **Rejeté**. L'e-mail figure aussi sur la relation, sous **Journal**, onglet **E-mails**.
 
-Si ADM One ne répond pas, il n'est pas certain que le rappel soit parti et le bouton reste affiché. Rouvrez la fenêtre plus tard : elle mentionne la tentative précédente et propose la même adresse. Si vous envoyez à cette adresse, le client ne reçoit pas l'e-mail une deuxième fois. Si la fenêtre indique que le rappel est déjà parti, **Envoyer** enregistre seulement l'étape.
+Si ADM One ne répond pas, il n'est pas certain que le rappel soit parti et le bouton reste affiché. Rouvrez la fenêtre plus tard : elle mentionne la tentative précédente et propose la même adresse. Cliquez sur **Envoyer** : Quaymark vérifie d'abord auprès d'ADM One si le rappel est déjà parti. Si c'est le cas, il enregistre seulement l'étape et le client ne reçoit pas de deuxième e-mail. Si ADM One ne peut pas le dire, rien ne part et vous réessayez plus tard. Si la fenêtre indique que le rappel est déjà parti, **Envoyer** enregistre seulement l'étape.
 
 ## Traité
 

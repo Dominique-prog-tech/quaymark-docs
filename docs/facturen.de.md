@@ -50,7 +50,7 @@ Entfernen Sie eine Zeile, die aus der Akte kam, fragt Quaymark beim Speichern, w
 - **Später abrechnen**: Die Arbeit erscheint wieder unter [Zu fakturieren](#zu-fakturieren) und im nächsten Vorschlag dieser Akte;
 - **Nicht weiterberechnen**: Die Arbeit erscheint nicht mehr unter Zu fakturieren. Kosten werden auf Nicht weiterberechnen gesetzt; Leistungen bleiben dieser Rechnung zugeordnet.
 
-Das **Leistungsdatum** ist der Tag, an dem die Arbeit erbracht wurde. Eine Rechnung aus **Rechnung vorschlagen** erhält den letzten Tag der Leistungen darauf; ohne Leistungen bleibt das Feld leer. Das Datum steht auf der Rechnung und wird über Peppol mitgesendet.
+Das **Leistungsdatum** ist der Tag, an dem die Arbeit erbracht wurde. Eine Rechnung aus **Rechnung vorschlagen** erhält den letzten Tag der Leistungen darauf; ohne Leistungen bleibt das Feld leer. Das Datum steht auf der Rechnung und wird über Peppol mitgesendet. Ist das Feld leer, warnt Quaymark Sie im Entwurf sowie vor dem Ausstellen und vor dem Senden. Tragen Sie das Datum ein, bevor Sie die Rechnung ausstellen; danach geht es nicht mehr. Bei einer Anzahlung lassen Sie das Feld leer.
 
 ![Ein Entwurf mit Kunde, Niederlassung, Zeilen und Zeile hinzufügen](images/factuur-de.png "Ein Rechnungsentwurf")
 

@@ -52,7 +52,7 @@ The email goes through ADM One, in the language of the invoice, with the invoice
 
 The **Reminder** column shows the last step, with the date, the address and the status at the recipient, for example **Delivered** or **Bounced**. The email is also on the contact, under **Journal**, **Emails** tab.
 
-If ADM One does not answer, it is not certain whether the reminder was sent and the button stays. Open the window again later: it mentions the previous attempt and suggests the same address. If you send to that address, the customer does not get the email a second time. If the window says the reminder was already sent, **Send** only saves the step.
+If ADM One does not answer, it is not certain whether the reminder was sent and the button stays. Open the window again later: it mentions the previous attempt and suggests the same address. Click **Send**: Quaymark first checks with ADM One whether the reminder was already sent. If so, it only saves the step and the customer does not get a second email. If ADM One cannot say, nothing is sent and you try again later. If the window says the reminder was already sent, **Send** only saves the step.
 
 ## Processed
 

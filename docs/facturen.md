@@ -50,7 +50,7 @@ Haalt u een regel weg die uit het dossier kwam, dan vraagt Quaymark bij het bewa
 - **Later factureren**: het werk komt opnieuw bij [Te factureren](#te-factureren) en in een volgend voorstel van dit dossier;
 - **Niet doorrekenen**: het werk komt niet meer bij Te factureren. Een kost komt op Niet doorrekenen te staan; prestaties blijven bij deze factuur horen.
 
-De **datum van de dienst** is de dag waarop het werk geleverd werd. Een factuur uit **Factuur voorstellen** krijgt de laatste dag van de prestaties die erop staan; zonder prestaties blijft het veld leeg. De datum staat op de factuur en gaat mee via Peppol.
+De **datum van de dienst** is de dag waarop het werk geleverd werd. Een factuur uit **Factuur voorstellen** krijgt de laatste dag van de prestaties die erop staan; zonder prestaties blijft het veld leeg. De datum staat op de factuur en gaat mee via Peppol. Is het veld leeg, dan waarschuwt Quaymark op het klad en voor het uitgeven en het versturen. Vul de datum in vóór u de factuur uitgeeft; daarna kan het niet meer. Bij een voorschot laat u het veld leeg.
 
 ![Een Klad met Klant, Vestiging, Regels en Regel toevoegen](images/factuur.png "Een klad-factuur")
 

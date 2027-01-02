@@ -52,7 +52,7 @@ Die E-Mail geht über ADM One, in der Sprache der Rechnung, mit der Rechnung als
 
 Die Spalte **Erinnerung** zeigt die letzte Stufe, mit Datum, Adresse und dem Stand beim Empfänger, zum Beispiel **Zugestellt** oder **Abgewiesen**. Die E-Mail steht auch beim Geschäftspartner, unter **Journal**, Registerkarte **E-Mails**.
 
-Antwortet ADM One nicht, ist es nicht sicher, ob die Erinnerung gesendet wurde, und die Schaltfläche bleibt stehen. Öffnen Sie das Fenster später erneut: Es nennt den vorigen Versuch und schlägt dieselbe Adresse vor. Senden Sie an diese Adresse, erhält der Kunde die E-Mail kein zweites Mal. Sagt das Fenster, dass die Erinnerung schon gesendet wurde, speichert **Senden** nur den Schritt.
+Antwortet ADM One nicht, ist es nicht sicher, ob die Erinnerung gesendet wurde, und die Schaltfläche bleibt stehen. Öffnen Sie das Fenster später erneut: Es nennt den vorigen Versuch und schlägt dieselbe Adresse vor. Klicken Sie auf **Senden**: Quaymark prüft zuerst bei ADM One, ob die Erinnerung schon gesendet ist. Wenn ja, speichert es nur den Schritt und der Kunde erhält keine zweite E-Mail. Kann ADM One das nicht sagen, wird nichts gesendet und Sie versuchen es später erneut. Sagt das Fenster, dass die Erinnerung schon gesendet wurde, speichert **Senden** nur den Schritt.
 
 ## Bearbeitet
 
